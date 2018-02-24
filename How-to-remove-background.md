@@ -11,5 +11,12 @@ and press ok, before you can change the name if you want.
 4. Now you should do al the actions you would do with one picture.
 That is to say, 
 * Unlock the layer
-* Go to selection-> color range
+* Go to selection-> color range->select:Green
+![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto2.png?raw=true)
+* Press delete
+* And finally, save as PNG
+5. Once you are done stop recording the actions.
+![StopRecording](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto3.png?raw=true) 
+
+
 
