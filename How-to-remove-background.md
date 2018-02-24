@@ -9,11 +9,12 @@ In this page, we'll explain how to eliminate green background that we get from t
     ![NewActionSymbol](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto.png?raw=true)
 
 and press ok, before you can change the name if you want. 
-4. Now you should do al the actions you would do with one picture.
+
+4. Now you should do all the actions you would do with one picture.
 That is to say, 
 * Unlock the layer
 * Go to selection-> color range->select:Green
-
+_Delete with range of color preserve the transparensy_
 ![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto2.png?raw=true)
 * Press delete
 * And finally, save as PNG.
