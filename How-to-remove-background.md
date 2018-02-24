@@ -11,5 +11,5 @@ and press ok, before you can change the name if you want.
 4. Now you should do al the actions you would do with one picture.
 That is to say, 
 * Unlock the layer
-*Go to selection-> color range
+* Go to selection-> color range
 
