@@ -1,6 +1,8 @@
-_(Landing page) Welcome page (5%):_
+ # Welcome:
+![GameTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/LastResortGameTitle.png?raw=true)
 
-_- Game title and a short description with a screenshot._
+Last Resort is an arcade shoot 'em up video game by SNK released in 1992.Its gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship.
+
 
 _- The students involved (names and github accounts) and their responsibilities._
 
