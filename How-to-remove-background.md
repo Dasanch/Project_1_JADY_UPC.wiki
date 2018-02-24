@@ -14,7 +14,7 @@ That is to say,
 * Go to selection-> color range->select:Green
 ![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto2.png?raw=true)
 * Press delete
-* And finally, save as PNG
+* And finally, save as PNG.
 5.Once you are done stop recording the actions.
 ![StopRecording](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto3.png?raw=true) 
 
