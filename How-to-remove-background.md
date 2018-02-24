@@ -16,6 +16,7 @@ That is to say,
 * Go to selection-> color range->select:Green
 
 _Delete with range of color preserve the transparensy_
+
 ![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Imageswiki/Howto2.png?raw=true)
 * Press delete
 * And finally, save as PNG.
