@@ -53,5 +53,7 @@ Youtube video in Spanish:
 https://www.youtube.com/watch?v=xzhDHoRD52c&t=398s
 
 _It doesn't explain this exact same prosses but you can get an idea_
+### See also 
+[How to extract sprites](https://github.com/dusthandler/CITM_Proyecto_1/wiki/HowTo)
 
 
