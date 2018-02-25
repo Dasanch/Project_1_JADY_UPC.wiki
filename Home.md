@@ -16,7 +16,8 @@ _- The students involved (names and github accounts) and their responsibilities.
 
 _- And the index of sections (right bar does not count)._
 
-_- Team photo._
+## Team photo
+![TeamPhoto](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/TeamPhoto.jpg?raw=true)
 
 
 
