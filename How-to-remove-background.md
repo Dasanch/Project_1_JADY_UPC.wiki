@@ -3,6 +3,7 @@
 In this page, we'll explain how to eliminate green background that we get from the prosses of extracting sprites with actions in photoshop.
 ### Process:
 1. Open photoshop, then open the first image from the series. 
+_watch out! You should have nearest neighbour(preserve hard edges) option activated _
 2. Go to windows ->actions. 
 3. In the action's window click on the new action symbol. 
 
