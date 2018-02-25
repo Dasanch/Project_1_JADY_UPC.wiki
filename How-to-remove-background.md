@@ -16,7 +16,9 @@ and press ok, before you can change the name if you want.
 4. Now you should do all the actions you would do with one picture.
 That is to say, 
 * Unlock the layer
+
 ![Unlock](https://www.wonderfulshare.net/wp-content/uploads/2017/12/can-not-unlock-the-index-layer.png)
+
 * Go to selection-> color range->select:Green
 
 _Delete with range of color preserve the transparensy_
