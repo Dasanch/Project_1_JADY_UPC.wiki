@@ -12,6 +12,7 @@ The history of Last Resort takes us to a distant future, where humanity has made
 * Code: [Yessica Servin Dominguez](https://github.com/YessicaSD)
 * QA: [Daniel Sanchez Flores](https://github.com/Dasanch)
 
+## Index
 
 _- And the index of sections (right bar does not count)._
 
