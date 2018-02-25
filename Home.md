@@ -18,7 +18,7 @@ The history of Last Resort takes us to a distant future, where humanity has made
 * [Design](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design)
 * [General analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis)
 * [How to remove background](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/How-to-remove-background)
-_- And the index of sections (right bar does not count)._
+
 
 ## Team photo
 ![TeamPhoto](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/TeamPhoto.jpg?raw=true)
