@@ -15,6 +15,7 @@ The game has the following menus;
 - HIGHSCORES SCREEN
 
 All this screens transition betwen each other in the follwing way:
+
 In the tiltle screen, pressing any the start button having inserted credits will bring the player to the game screen.
 In the game screeen, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
 In the game screeen, in two player mode, if both reach die with 0 lives, the game will transition to the continue screen.
