@@ -6,6 +6,37 @@ Description of the background storyline for the game_
 
 Difficulty, items / powerups, enemies / bosses. Collision layout._
 
+## Level 1
+
+- Level 1 items:
+
+- Level 1 enemies;
+
+
+## Level 2
+
+- Level 2 items:
+
+- Level 2 enemies:
+
+## Level 3
+
+- Level 3 items:
+
+- Level 3 enemies:
+
+## Level 4
+
+- Level 4 items:
+
+- Level 4 enemies:
+
+## Level 5
+
+- Level 5 items:
+
+- Level 5 enemies:
+
 # Gameplay:
 
 Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc._
