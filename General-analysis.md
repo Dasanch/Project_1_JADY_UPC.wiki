@@ -1,8 +1,11 @@
 
-# Page index
+## Page index
 > [Genre](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#genre)
 
 > [Similar games](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#similar-games)
+
+> [Webgraphy](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#webgraphy)
+
 ## Genre
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
@@ -21,6 +24,6 @@ _- Technical profile: hardware used (spu, memory), original resolution, fps, etc
 
 _- History of the game: Original creators, date of release, hardware, history of versions, etc._
 
-## Webgrafy
+## Webgraphy
 http://www.cs.northwestern.edu/~hunicke/MDA.pdf
 https://en.wikipedia.org/wiki/R-Type#Gameplay
