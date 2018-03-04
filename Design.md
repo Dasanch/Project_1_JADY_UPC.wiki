@@ -4,38 +4,48 @@ Description of the background storyline for the game_
 
 # Analysis of each level:
 
-Difficulty, items / powerups, enemies / bosses. Collision layout._
+Difficulty. Collision layout.
+
+## Enemies:
+
+## Powerups:
 
 ## Level 1
 
-- Level 1 powerups:
+All names have been created by us because the real names aren't public.
 
-- Level 1 enemies;
+- Enemies that appear:
 
+| Reference name  | Hit points | Score value | Levels in which appears |
+| --- | --- |
+| Enemy 01  | ?  |
+| Enemy 02  | ?  |
+
+- Powerups that appear:
 
 ## Level 2
 
-- Level 2 powerups:
+- Enemies that appear:
 
-- Level 2 enemies:
+- Powerups that appear:
 
 ## Level 3
 
-- Level 3 powerups:
+- Enemies that appear:
 
-- Level 3 enemies:
+- Powerups that appear:
 
 ## Level 4
 
-- Level 4 powerups:
+- Enemies that appear:
 
-- Level 4 enemies:
+- Powerups that appear:
 
 ## Level 5
 
-- Level 5 powerups:
+- Enemies that appear:
 
-- Level 5 enemies:
+- Powerups that appear:
 
 # Gameplay:
 
