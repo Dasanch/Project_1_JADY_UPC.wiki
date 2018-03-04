@@ -8,32 +8,32 @@ Difficulty, items / powerups, enemies / bosses. Collision layout._
 
 ## Level 1
 
-- Level 1 items:
+- Level 1 powerups:
 
 - Level 1 enemies;
 
 
 ## Level 2
 
-- Level 2 items:
+- Level 2 powerups:
 
 - Level 2 enemies:
 
 ## Level 3
 
-- Level 3 items:
+- Level 3 powerups:
 
 - Level 3 enemies:
 
 ## Level 4
 
-- Level 4 items:
+- Level 4 powerups:
 
 - Level 4 enemies:
 
 ## Level 5
 
-- Level 5 items:
+- Level 5 powerups:
 
 - Level 5 enemies:
 
