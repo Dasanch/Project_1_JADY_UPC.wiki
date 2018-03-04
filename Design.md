@@ -4,20 +4,20 @@ Description of the background storyline for the game_
 
 # Analysis of each level:
 
-Difficulty. Collision layout.
+_Difficulty. Collision layout._
+
+We've created reference names for each enemy, as the real names aren't public.
 
 ## Enemies:
 
-| Reference name  | Hit points | Score value | Appears in levels |
-| --- | --- |  --- |  --- |
-| Enemy 01  | ?  | ?  | ?  |
-| Enemy 02  | ?  | ?  | ?  |
+| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| --- | --- | --- | --- | --- |  --- |
+| ? | Enemy 01  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
 
 ## Powerups:
 
 ## Level 1
-
-All names have been created by us because the real names aren't public.
 
 - Enemies that appear:
 
