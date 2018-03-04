@@ -20,9 +20,9 @@ But the way there are other games like X-Multiplay that has almost the same mech
 ![X-Multiplay](https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg)
 
 ## Market positioning
-_- Technical profile: hardware used (spu, memory), original resolution, fps, etc._
+## Technical profile: hardware used (spu, memory), original resolution, fps, etc
 
-_- History of the game: Original creators, date of release, hardware, history of versions, etc._
+## History of the game: Original creators, date of release, hardware, history of versions, etc
 
 ## Webgraphy
 http://www.cs.northwestern.edu/~hunicke/MDA.pdf
