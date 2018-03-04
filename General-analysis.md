@@ -11,7 +11,7 @@ During the game, the player can obtain an auxiliary device called a Force. This 
 
 But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter  and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
 
-![X-Multiplay](https://hg101.kontek.net/xmultiply/xmultiply-6.png)
+![X-Multiplay](https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg)
 
 ## Market positioning
 _- Technical profile: hardware used (spu, memory), original resolution, fps, etc._
