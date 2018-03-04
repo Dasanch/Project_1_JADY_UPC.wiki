@@ -14,6 +14,14 @@ We've created reference names for each enemy, as the real names aren't public.
 | --- | --- | --- | --- | --- |  --- |
 | ? | Enemy 01  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
+
 
 ## Powerups:
 
