@@ -7,7 +7,7 @@ This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a 
 Last Resort's gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship. As Last Resort, it is a side scrolling shoot-em-up arcade game produced by Irem in 1987. The player controls a space fighter named the R-9 to defend humanity against a mysterious powerful alien life-form, "Bydo".
 During the game, the player can obtain an auxiliary device called a Force. This resembles a glowing orange ball can be attached to the front or back of the player's spacecraft or detached to fly freely, the Force has a secondary use as a shield; it is completely indestructible and can block most things fired at it, as well as damage or destroy enemies on contact. This Force is just the same as the pod of Last Resort. 
 
-![R-Type](http://www.arcade-museum.com/images/118/1181242155167.png)
+![R-Type](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_wii_u_7/H2x1_WiiUVC_RType_image1600w.jpg)
 
 But the way there are other games like X-Multiplay that has almost the same mechanics, that as Last Resort, it has 2 pods almost tentacle with which you can attack.
 
