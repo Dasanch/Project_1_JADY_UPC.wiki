@@ -1,3 +1,5 @@
+[Return to home](Home)
+
 # Narrative structure:
 
 Description of the background storyline for the game_
