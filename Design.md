@@ -1,5 +1,3 @@
-[Return to home](Home)
-
 # Narrative structure:
 
 Description of the background storyline for the game_
@@ -86,3 +84,5 @@ Describe the mechanics of how the player actually plays the game. What rules doe
 ## Controls:
 
 Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)_
+
+[Return to home](Home)
