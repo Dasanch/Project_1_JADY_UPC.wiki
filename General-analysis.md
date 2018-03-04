@@ -9,7 +9,7 @@ During the game, the player can obtain an auxiliary device called a Force. This 
 
 ![R-Type](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_wii_u_7/H2x1_WiiUVC_RType_image1600w.jpg)
 
-But the way there are other games like X-Multiplay that has almost the same mechanics, that as Last Resort, it has 2 pods almost tentacle with which you can attack.
+But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter  and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
 
 ![X-Multiplay](https://hg101.kontek.net/xmultiply/xmultiply-6.png)
 
