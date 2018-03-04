@@ -38,6 +38,15 @@ We've created reference names for each enemy, as the real names aren't public.
 
 ## Powerups:
 
+
+| Image | Reference name  | Dropped by | Score value | Description | Appears in levels |
+| --- | --- | --- | --- | --- |  --- |
+| ? | Powerup 01  | ?  | ?  | ?  |  ?  |
+| ? | Powerup 02  | ?  | ?  | ?  |  ?  |
+| ? | Powerup 03  | ?  | ?  | ?  |  ?  |
+| ? | Powerup 04  | ?  | ?  | ?  |  ?  |
+
+
 ## Level 1
 
 - Enemies that appear:
