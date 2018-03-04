@@ -1,5 +1,28 @@
 # Workflow of menus
 
+The game has the following menus;
+
+- TITLE SCREEN
+
+- GAME SCREEN
+
+- READY SCREEN
+
+- CONTINUE SCREEN
+
+- GAME OVER SCREEN
+
+- HIGHSCORES SCREEN
+
+All this screens transition betwen each other in the follwing way:
+In the tiltle screen, pressing any the start button having inserted credits will bring the player to the game screen.
+In the game screeen, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
+In the game screeen, in two player mode, if both reach die with 0 lives, the game will transition to the continue screen.
+If the timer on the continue screen runs out, it will transition to the game over screen.
+After some seconds, it will transition to the highscores screen.
+
+(Diagram)
+
 # HUD Analysis
 
 (Image)
