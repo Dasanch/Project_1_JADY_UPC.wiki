@@ -25,6 +25,8 @@ But the way there are other games like X-Multiplay that has almost the same mech
 
 ## History of the game: Original creators, date of release, hardware, history of versions, etc
 
-## Webgraphy
+## Sources
 http://www.cs.northwestern.edu/~hunicke/MDA.pdf
 https://en.wikipedia.org/wiki/R-Type#Gameplay
+
+[Return to home](Home)
