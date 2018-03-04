@@ -1,6 +1,6 @@
-_- General analysis (15%):_
 
-## _- Genre, similar games, market positioning._
+
+## Genre, similar games, market positioning
 
 _- Technical profile: hardware used (spu, memory), original resolution, fps, etc._
 
