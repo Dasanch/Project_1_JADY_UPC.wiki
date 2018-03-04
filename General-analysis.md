@@ -1,7 +1,7 @@
 
 
 ## Genre
-This game is a futuristic arcade shoot 'em up, it is considered a scrolling shooter because it develops by an automatically side-scrolling(Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is also classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
+This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
 ## Similar games
 There is a tone of similar games but Last Resort's gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship. 
