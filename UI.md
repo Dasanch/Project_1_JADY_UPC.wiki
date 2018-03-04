@@ -8,7 +8,7 @@ The HUD had the following parts.
 
 1- Player's 1 current score.
 
-2- Player's 1 number of lives.
+2- Player's 2 number of lives.
 
 3- Top score.
 
