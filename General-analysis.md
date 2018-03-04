@@ -20,3 +20,4 @@ _- History of the game: Original creators, date of release, hardware, history of
 
 ## Webgrafy
 http://www.cs.northwestern.edu/~hunicke/MDA.pdf
+https://en.wikipedia.org/wiki/R-Type#Gameplay
