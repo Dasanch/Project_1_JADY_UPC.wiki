@@ -16,15 +16,10 @@ All names have been created by us because the real names aren't public.
 
 - Enemies that appear:
 
-
 | Reference name  | Hit points | Score value | Levels in which appears |
-
 | --- | --- |
-
 | Enemy 01  | ?  |
-
 | Enemy 02  | ?  |
-
 
 - Powerups that appear:
 
