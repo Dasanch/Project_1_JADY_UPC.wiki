@@ -96,5 +96,20 @@ Original creators, date of release, hardware, history of versions, etc
 * https://en.wikipedia.org/wiki/R-Type#Gameplay
 * https://vandal.elespanol.com/retro/last-resort
 * https://en.wikipedia.org/wiki/Neo_Geo_(system)
+* https://www.satakore.com/snk-neo-geo-aes-video-game-store,,51,,75,,Last-Resort-JP.html
+* https://fr.wikipedia.org/wiki/Last_Resort_(jeu_vidéo)
+* http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=lresortp&lang=en
+* https://store.playstation.com/es-es/product/EP8908-CUSA06727_00-HAMPRDC000000001
+* https://www.microsoft.com/es-es/store/p/aca-neogeo-last-resort/bqkgwtlsz4c7
+* https://www.nintendo.com/games/detail/aca-neogeo-last-resort-switch#game-info
+* http://www.mediavida.com/foro/juegos/neo-geo-mvs-dudas-y-respuestas-537258
+* https://es.wikipedia.org/wiki/Neo-Geo#Sistema_AES
+* https://en.wikipedia.org/wiki/SNK
+* http://www.culturaneogeo.com/reviews/lastresortrev.htm
+* https://vandal.elespanol.com/retro/last-resort
+* http://www.neo-geo.com/reviews/neo-reviews/last-resort/LastResort.htm
+* http://www.neogeoforlife.com/viewpage.php?page_id=64
+* https://en.wikipedia.org/wiki/Last_Resort_(video_game)
+
 
 [Return to home](Home)
