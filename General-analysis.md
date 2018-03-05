@@ -84,7 +84,7 @@ Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (a
 
 In 1990, the Neo Geo family was created, when the company released a home version of the MVS, a single cartridge unit called the Neo Geo Advanced Entertainment System, or more simply, the Neo Geo AES. Initially, the AES was only available for rent or for use in hotel settings, but SNK quickly began selling the system through stores when customer response indicated that people were willing to spend the money. Several franchises of games derived from it, including Sengoku, The King of Fighters, The Last Blade, Super Sidekicks, Art of Fighting, Metal Slug, Burning Fight, Samurai Shodown and Fatal Fury (the King of Fighters and Metal Slug series are still continued on newer consoles). SNK also helped publish third-party Neo-Geo games including ADK's World Heroes, Noise Factory's Rage of the Dragons and Sengoku 3, Sunsoft's Galaxy Fight: Universal Warriors and Waku Waku 7, and Technōs Japan's 1995 Double Dragon arcade game and Voltage Fighter Gowcaizer. Besides the Neo Geo series of games, it is notable for some stand-alone arcade games and home console ports of them, including Vanguard, Athena, Ikari Warriors, Psycho Soldier, Touch Down Fever, P.O.W.: Prisoners of War and Street Smart.
 
--Versions:
+**Versions**
 
 SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 
@@ -102,7 +102,7 @@ SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 Xbox One (Xbox Live) and PS4 (PSN). May, 02, 2017; "ACA Neo-Geo Last Resort (Publisher Hamster Corp.) 
 Nintendo Switch (eShop). June, 01, 2017; "ACA Neo-Geo Last Resort (Publisher Hamster Corp.)
 
--Staff:
+**Staff**
 Producer : Yasumi Tozono
 Designers : Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh, Eri Kohjitani
 Sound : Toshio Shimizm, Tate Norio (Yamate)
