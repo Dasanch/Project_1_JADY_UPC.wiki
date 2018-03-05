@@ -86,6 +86,8 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 
 **Versions**
 
+DO TABLE(?)
+
 SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 
 [JP] SNK Neo-Geo AES. April 24, 1992; "Last Resort [Model NGH-024]"
@@ -103,6 +105,9 @@ Xbox One (Xbox Live) and PS4 (PSN). May, 02, 2017; "ACA Neo-Geo Last Resort (Pub
 Nintendo Switch (eShop). June, 01, 2017; "ACA Neo-Geo Last Resort (Publisher Hamster Corp.)
 
 **Staff**
+
+DO TABLE(?)
+
 Producer : Yasumi Tozono
 Designers : Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khozoh Nagashima, Hajime Itoh, Senaroh Hotta, Sahori Etoh, Eri Kohjitani
 Sound : Toshio Shimizm, Tate Norio (Yamate)
