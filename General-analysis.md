@@ -32,7 +32,7 @@ But the way there are other games like X-Multiplay that has almost the same mech
 ## Market positioning
 Neo Geo, the most expensive console in history, the "console for the rich". These and many other labels accompanied the machine that brought the recreational to our homes, as long as we could let it clear. The Megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting. In each and every one of his cartridges, no expense was spared or what was left out of a world in two dimensions which, for many years, seemed to have no ceiling. I this image of high-quality product is reflected in their ads and in which it was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
 
-<img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="401" height="491" />
+<img align="left" img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="401" height="491" />
 <img src="https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg" width="394" height="491" />
 
 
@@ -81,6 +81,8 @@ Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEI
 ## History of the game
 <img align="left" width="200" height="200" src="https://www.pachinkovillage.com/news/wp-content/uploads/2015/08/snk_logo-200x200.png">
 Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like an arcade game.
+
+In 1990, the Neo Geo family was created, when the company released a home version of the MVS, a single cartridge unit called the Neo Geo Advanced Entertainment System, or more simply, the Neo Geo AES. Initially, the AES was only available for rent or for use in hotel settings, but SNK quickly began selling the system through stores when customer response indicated that people were willing to spend the money. Several franchises of games derived from it, including Sengoku, The King of Fighters, The Last Blade, Super Sidekicks, Art of Fighting, Metal Slug, Burning Fight, Samurai Shodown and Fatal Fury (the King of Fighters and Metal Slug series are still continued on newer consoles). SNK also helped publish third-party Neo-Geo games including ADK's World Heroes, Noise Factory's Rage of the Dragons and Sengoku 3, Sunsoft's Galaxy Fight: Universal Warriors and Waku Waku 7, and Technōs Japan's 1995 Double Dragon arcade game and Voltage Fighter Gowcaizer. Besides the Neo Geo series of games, it is notable for some stand-alone arcade games and home console ports of them, including Vanguard, Athena, Ikari Warriors, Psycho Soldier, Touch Down Fever, P.O.W.: Prisoners of War and Street Smart.
 
 
 
