@@ -113,6 +113,7 @@ Designers : Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khoz
 Sound : Toshio Shimizm, Tate Norio (Yamate)
 Programmer : Takefumi Yamamoto (Syndicate)
 
+>  Producer: [Yasumi Tozono]
 
 
 ## Sources
