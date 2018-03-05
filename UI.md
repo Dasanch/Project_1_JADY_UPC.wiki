@@ -26,7 +26,7 @@ After some seconds, it will transition to the highscores screen.
 
 # HUD Analysis
 
-(Image)
+![Last Resort HUD](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/HUD.jpg)
 
 The HUD had the following parts.
 
