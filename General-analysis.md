@@ -62,6 +62,11 @@ On-board ROM: 512 KB
 
 ### Display
 The SNK custom video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall; it can draw up to 96 sprites per scanline for a total of 380 sprites on the screen at a time. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. Instead, it has a single non-scrolling tilemap layer called the fix layer, while any scrolling layers rely exclusively on drawing sprites to create the scrolling backgrounds (like the Sega Y Board). By laying multiple sprites side by side, the system can simulate a tilemap background layer. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
+
+Display resolution: 320×224 px
+Minimum sprite size: 16×16 px
+Maximum sprite size: 16×512 px
+Static tilemap plane: 1 (512×256 px fix layer)
 ### Sound
 Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 
