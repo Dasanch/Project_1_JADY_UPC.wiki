@@ -11,6 +11,10 @@
 
 > [Technical profile](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#technical-profile)
 
+> [History of the game](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+
+> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#sources)
+
 ## Genre
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
