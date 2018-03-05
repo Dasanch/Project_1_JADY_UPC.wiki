@@ -51,4 +51,7 @@ If there isn't a player 2, a "Insert coin" message will appear blinking, instead
 
 # Spritesheet of all the UI elements
 
-[Return to home](Home)
+| [Previous page](Home) | [Return to home](Home) |  [Next page](Home)  |
+
+
+
