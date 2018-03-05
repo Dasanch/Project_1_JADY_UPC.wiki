@@ -30,7 +30,8 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 <img src="https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg" width="394" height="491" />
 
 
-## Technical profile: hardware used (spu, memory), original resolution, fps, etc
+## Technical profile
+hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game: Original creators, date of release, hardware, history of versions, etc
 
