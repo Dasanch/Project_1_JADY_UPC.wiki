@@ -1,6 +1,6 @@
  # Welcome:
  <p align="center">
-<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/LastResortGameTitle.png?raw=true" width="404" height="252" />
+<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/LastResortGameTitle.png?raw=true" width="304" height="152" />
 </p>
 Last Resort is an arcade shoot 'em up video game by SNK released in 1992.
 The history of Last Resort takes us to a distant future, where humanity has made a large number of technological procedures that have allowed the colonization of space. A large space station is built, but once finished, a mysterious virus infected by the central computer that controls this colony, heavily armed, and takes control of all the offensive and defensive forces of that station. In addition, its occupants have taken the side of the computer in their intention to invade the planet Earth. While humanity, aware that it faces a tough threat, launches two combat ships in order to reach the powerful computer and destroy it. Of course, before it means ending an army of invading forces that can do everything to turn them into smoky scrap.
