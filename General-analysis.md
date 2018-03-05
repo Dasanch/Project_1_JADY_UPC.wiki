@@ -88,6 +88,7 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 **Versions**
 
 DO TABLE(?)
+             > SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 
 SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 
