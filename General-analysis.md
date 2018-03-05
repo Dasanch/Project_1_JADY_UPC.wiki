@@ -114,6 +114,8 @@ Sound : Toshio Shimizm, Tate Norio (Yamate)
 Programmer : Takefumi Yamamoto (Syndicate)
 
 >  Producer: [Yasumi Tozono](https://www.arcade-history.com/index.php?page=person&name=Yasumi+Tozono)
+>  Designers: |[Yoshio Shimizo](https://www.arcade-history.com/index.php?page=person&name=Yoshio+Shimizo)|
+|[Mitsuo Kodama](https://www.arcade-history.com/index.php?page=person&name=Mitsuo+Kodama)|
 
 
 
