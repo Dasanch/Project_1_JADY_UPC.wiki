@@ -9,6 +9,8 @@
 
 > [Market positioning](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#market-positioning)
 
+> [Technical profile](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#technical-profile)
+
 ## Genre
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
@@ -31,6 +33,28 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 
 ## Technical profile
+### SNK Neo-Geo AES
+**CPU**
+
+ Main CPU processor: Motorola 68000 (12 MHz)
+
+ Co-processor: Zilog Z80 4 MHz (also used as an audio controller)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Neomb.jpg" width="548" height="386" />
+
+**RAM**
+
+ It used a 214 KB static random-access memory(SRAM)
+
+     > Main 68000 RAM: 64 KB (32 KB SRAM ×2)
+
+     > Video RAM: 84 KB SRAM
+
+     > Z80 sound RAM: 2 KB SRAM
+ 
+     > Battery-backup save NVRAM: 64 KB SRAM
+
+On-board ROM: 512 KB
 hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game: Original creators, date of release, hardware, history of versions, etc
