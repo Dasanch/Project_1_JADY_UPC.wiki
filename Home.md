@@ -7,10 +7,13 @@ The history of Last Resort takes us to a distant future, where humanity has made
 
 ![Gameplay](http://www.culturaneogeo.com/reviews/last%20resort/333.jpg)
 ## Members
-* Management: [Jaume Montagut Guix](https://github.com/JaumeMontagut)
-* Art/Design: [Aurelio Gamarra Niño](https://github.com/alejandro61299)
-* Code: [Yessica Servin Dominguez](https://github.com/YessicaSD)
-* QA: [Daniel Sanchez Flores](https://github.com/Dasanch)
+>  Management: [Jaume Montagut Guix](https://github.com/JaumeMontagut)
+
+>  Art/Design: [Aurelio Gamarra Niño](https://github.com/alejandro61299)
+
+>  Code: [Yessica Servin Dominguez](https://github.com/YessicaSD)
+
+>  QA: [Daniel Sanchez Flores](https://github.com/Dasanch)
 
 ## Index
 * [Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art)
