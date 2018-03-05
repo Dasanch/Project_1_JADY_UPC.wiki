@@ -21,14 +21,15 @@ But the way there are other games like X-Multiplay that has almost the same mech
 ![X-Multiplay](https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg)
 
 ## Market positioning
-Neo Geo, the most expensive console in history, the "console for the rich". These and many other labels accompanied the machine that brought the recreational to our homes, as long as we could let it clear. The megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting.
+Neo Geo, the most expensive console in history, the "console for the rich". These and many other labels accompanied the machine that brought the recreational to our homes, as long as we could let it clear. The megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting. In each and every one of his cartridges, no expense was spared or what was left out of a world in two dimensions which, for many years, seemed to have no ceiling.
+
 ## Technical profile: hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game: Original creators, date of release, hardware, history of versions, etc
 
 ## Sources
-http://www.cs.northwestern.edu/~hunicke/MDA.pdf
-https://en.wikipedia.org/wiki/R-Type#Gameplay
-https://vandal.elespanol.com/retro/last-resort
+* http://www.cs.northwestern.edu/~hunicke/MDA.pdf
+* https://en.wikipedia.org/wiki/R-Type#Gameplay
+* https://vandal.elespanol.com/retro/last-resort
 
 [Return to home](Home)
