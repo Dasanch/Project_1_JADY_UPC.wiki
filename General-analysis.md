@@ -79,11 +79,15 @@ Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEI
 
 
 ## History of the game
+<img align="left" width="200" height="200" src="https://www.pachinkovillage.com/news/wp-content/uploads/2015/08/snk_logo-200x200.png">
+Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like an arcade game.
+
+
+
+//WORK IN PROGRESS//
 
 Original creators, date of release, hardware, history of versions, etc
 
-//WORK IN PROGRESS//
-Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like an arcade game.
 
 ## Sources
 * http://www.cs.northwestern.edu/~hunicke/MDA.pdf
