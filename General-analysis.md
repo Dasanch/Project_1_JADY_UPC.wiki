@@ -115,7 +115,7 @@ Programmer : Takefumi Yamamoto (Syndicate)
 
 >  Producer: |[Yasumi Tozono](https://www.arcade-history.com/index.php?page=person&name=Yasumi+Tozono)|
 >  Designers: |[Yoshio Shimizo](https://www.arcade-history.com/index.php?page=person&name=Yoshio+Shimizo)|
-|[Mitsuo Kodama](https://www.arcade-history.com/index.php?page=person&name=Mitsuo+Kodama)|
+|[Mitsuo Kodama](https://www.arcade-history.com/index.php?page=person&name=Mitsuo+Kodama)||[Tatsuya Shinkai](https://www.arcade-history.com/index.php?page=person&name=Tatsuya+Shinkai)||[Toshimi Tanaka](https://www.arcade-history.com/index.php?page=person&name=Toshimi+Tanaka)||[Khozoh Nagashima](https://www.arcade-history.com/index.php?page=person&name=Khozoh+Nagashima)||[Hajime Itoh](https://www.arcade-history.com/index.php?page=person&name=Hajime+Itoh)||[Senaroh Hotta](https://www.arcade-history.com/index.php?page=person&name=Senaroh+Hotta)||[Sahori Etoh](https://www.arcade-history.com/index.php?page=person&name=Sahori+Etoh)||[Eri Kohjitani](https://www.arcade-history.com/index.php?page=person&name=Eri+Kohjitani)|
 
 
 
