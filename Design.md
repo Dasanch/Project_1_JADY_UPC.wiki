@@ -12,7 +12,7 @@ We've created reference names for each enemy, as the real names aren't public.
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | --- | --- | --- | --- | --- | --- |
-| ? | Enemy 01  | ?  | ?  | ?  |  ?  |
+| ![Enemy1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.PNG?raw=true) | Enemy 01  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 02  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 03  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 04  | ?  | ?  | ?  |  ?  |
