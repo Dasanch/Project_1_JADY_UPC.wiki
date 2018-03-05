@@ -7,6 +7,8 @@
 
 > [Webgraphy](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#webgraphy)
 
+> [Market positioning](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#market-positioning)
+
 ## Genre
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
