@@ -34,13 +34,16 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 ## Technical profile
 ### SNK Neo-Geo AES
+The game console uses a joystick control and contains the same four-button layout of the gaming machine.
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/800px-Neo-Geo-AES-Controller-FL.jpg" width=" 320 " height="192" />
+
+
 **CPU**
 
  Main CPU processor: Motorola 68000 (12 MHz)
 
  Co-processor: Zilog Z80 4 MHz (also used as an audio controller)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Neomb.jpg" width="548" height="386" />
 
 **RAM**
 
