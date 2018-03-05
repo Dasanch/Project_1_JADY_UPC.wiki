@@ -35,6 +35,7 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 ## Technical profile
 ### SNK Neo-Geo AES
 The game console uses a joystick control and contains the same four-button layout of the gaming machine.
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/800px-Neo-Geo-AES-Controller-FL.jpg" width=" 320 " height="192" />
 
 
@@ -58,8 +59,14 @@ The game console uses a joystick control and contains the same four-button layou
      > Battery-backup save NVRAM: 64 KB SRAM
 
 On-board ROM: 512 KB
-### Display
 
+### Display
+The SNK custom video chipset allows the system to draw sprites in vertical strips which are 16 pixels wide, and can be 16 to 512 pixels tall; it can draw up to 96 sprites per scanline for a total of 380 sprites on the screen at a time. Unlike most other video game consoles of its time, the Neo Geo does not use scrolling tilemap background layers. Instead, it has a single non-scrolling tilemap layer called the fix layer, while any scrolling layers rely exclusively on drawing sprites to create the scrolling backgrounds (like the Sega Y Board). By laying multiple sprites side by side, the system can simulate a tilemap background layer. The Neo Geo sprite system represents a step between conventional sprites and tilemaps.
+### Sound
+Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
+
+### Console storage
+Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec memory. Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
 hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game
