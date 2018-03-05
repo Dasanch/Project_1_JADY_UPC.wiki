@@ -55,13 +55,18 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
      > Battery-backup save NVRAM: 64 KB SRAM
 
 On-board ROM: 512 KB
+### Display
+
 hardware used (spu, memory), original resolution, fps, etc
 
-## History of the game: Original creators, date of release, hardware, history of versions, etc
+## History of the game
+
+Original creators, date of release, hardware, history of versions, etc
 
 ## Sources
 * http://www.cs.northwestern.edu/~hunicke/MDA.pdf
 * https://en.wikipedia.org/wiki/R-Type#Gameplay
 * https://vandal.elespanol.com/retro/last-resort
+* https://en.wikipedia.org/wiki/Neo_Geo_(system)
 
 [Return to home](Home)
