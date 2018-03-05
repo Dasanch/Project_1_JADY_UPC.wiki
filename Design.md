@@ -15,14 +15,14 @@ The images are just a reference to better explain which element are we refering 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | --- | --- | --- | --- | --- | --- |
 | ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Enemy 01  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen.|  1, ?  |
-| ? | Enemy 02  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 03  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 04  | 1  | ?  | They drop a powerup.  |  ?  |
-| ? | Enemy 05  | 1  | ?  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, ?  |
-| ? | Enemy 06  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 07  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 08  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 09  | ?  | ?  | ?  |  ?  |
+| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Enemy 02  | ?  | ?  | ?  |  ?  |
+| ![Enemy03](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy03.png)| Enemy 03  | ?  | ?  | ?  |  ?  |
+| ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy04.png)| Enemy 04  | 1  | ?  | They drop a powerup.  |  ?  |
+| ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy05.png)| Enemy 05  | 1  | ?  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, ?  |
+| ![Enemy06](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy06.png)| Enemy 06  | ?  | ?  | ?  |  ?  |
+| ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy07.png)| Enemy 07  | ?  | ?  | ?  |  ?  |
+| ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Enemy 08  | ?  | ?  | ?  |  ?  |
+| ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy09.png)| Enemy 09  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 10  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 11  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 12  | ?  | ?  | ?  |  ?  |
