@@ -63,8 +63,11 @@ On-board ROM: 512 KB
 hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game
-Last Resort was created by SNK and Hamster Corporation
+
 Original creators, date of release, hardware, history of versions, etc
+
+//WORK IN PROGRESS//
+Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like an arcade game.
 
 ## Sources
 * http://www.cs.northwestern.edu/~hunicke/MDA.pdf
