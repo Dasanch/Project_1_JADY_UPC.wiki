@@ -89,7 +89,6 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 
 
 | System	| Date          | Version Name  |Model          |
-
 | ------------- |:-------------:|:-------------:|:-------------:|
 
 
