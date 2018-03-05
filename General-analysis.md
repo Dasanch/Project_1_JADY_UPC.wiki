@@ -47,15 +47,16 @@ The game console uses a joystick control and contains the same four-button layou
 
 
 **Storage**
-> Ram
+* Ram
 
  It used a 214 KB static random-access memory(SRAM)
+
      > Main 68000 RAM: 64 KB (32 KB SRAM ×2)
      > Video RAM: 84 KB SRAM
      > Z80 sound RAM: 2 KB SRAM
      > Battery-backup save NVRAM: 64 KB SRAM
 
-> Memory cards: 8kb or 68-pin memory specification JEIDA ver.3.
+* Memory cards: 8kb or 68-pin memory specification JEIDA ver.3.
 
 On-board ROM: 512 KB
 
