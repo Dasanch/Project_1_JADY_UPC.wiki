@@ -8,16 +8,17 @@ _Difficulty. Collision layout._
 
 We've created reference names for each enemy, as the real names aren't public.
 The hitpoints have been calculated without any powerups or unit.
+The images are just a reference to better explain which element are we refering to. They aren't in the correct size.
 
 ## Enemies:
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | --- | --- | --- | --- | --- | --- |
-| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Enemy 01  | 1  | 100 | The most basic enemy. Moves in a straight path from the right to the left of the screen.|  1, ?  |
+| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Enemy 01  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen.|  1, ?  |
 | ? | Enemy 02  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 03  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 04  | ?  | ?  | ?  |  ?  |
-| ? | Enemy 05  | ?  | ?  | ?  |  ?  |
+| ? | Enemy 04  | 1  | ?  | They drop a powerup.  |  ?  |
+| ? | Enemy 05  | 1  | ?  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, ?  |
 | ? | Enemy 06  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 07  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 08  | ?  | ?  | ?  |  ?  |
