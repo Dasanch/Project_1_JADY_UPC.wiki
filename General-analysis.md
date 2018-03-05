@@ -113,7 +113,9 @@ Designers : Yoshio Shimizo, Mitsuo Kodama, Tatsuya Shinkai, Toshimi Tanaka, Khoz
 Sound : Toshio Shimizm, Tate Norio (Yamate)
 Programmer : Takefumi Yamamoto (Syndicate)
 
->  Producer: [Yasumi Tozono]
+>  Producer: [Yasumi Tozono](https://www.arcade-history.com/index.php?page=person&name=Yasumi+Tozono)
+
+
 
 
 ## Sources
