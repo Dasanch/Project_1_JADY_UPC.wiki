@@ -7,7 +7,7 @@ Description of the background storyline for the game_
 _Difficulty. Collision layout._
 
 We've created reference names for each enemy, as the real names aren't public.
-The hitpoints have been calculated without any powerups or unit support.
+The hitpoints have been calculated without any powerups or unit.
 
 ## Enemies:
 
