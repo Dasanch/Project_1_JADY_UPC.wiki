@@ -46,17 +46,16 @@ The game console uses a joystick control and contains the same four-button layou
  Co-processor: Zilog Z80 4 MHz (also used as an audio controller)
 
 
-**RAM**
+**Storage**
+> Ram
 
  It used a 214 KB static random-access memory(SRAM)
-
      > Main 68000 RAM: 64 KB (32 KB SRAM ×2)
-
      > Video RAM: 84 KB SRAM
-
      > Z80 sound RAM: 2 KB SRAM
- 
      > Battery-backup save NVRAM: 64 KB SRAM
+
+> Memory cards: 8kb or 68-pin memory specification JEIDA ver.3.
 
 On-board ROM: 512 KB
 
@@ -71,8 +70,8 @@ The SNK custom video chipset allows the system to draw sprites in vertical strip
 Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 
 ### Console storage
-Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec memory. Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
-hardware used (spu, memory), original resolution, fps, etc
+Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
+
 
 ## History of the game
 
