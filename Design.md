@@ -11,7 +11,7 @@ We've created reference names for each enemy, as the real names aren't public.
 ## Enemies:
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | ? | Enemy 01  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 02  | ?  | ?  | ?  |  ?  |
 | ? | Enemy 03  | ?  | ?  | ?  |  ?  |
