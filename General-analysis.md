@@ -60,7 +60,7 @@ On-board ROM: 512 KB
 hardware used (spu, memory), original resolution, fps, etc
 
 ## History of the game
-
+Last Resort was created by SNK and Hamster Corporation
 Original creators, date of release, hardware, history of versions, etc
 
 ## Sources
