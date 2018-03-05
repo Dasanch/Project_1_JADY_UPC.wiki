@@ -17,14 +17,17 @@ During the game, the player can obtain an auxiliary device called a Force. This 
 ![R-Type](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_wii_u_7/H2x1_WiiUVC_RType_image1600w.jpg)
 
 But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter  and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
-
-![X-Multiplay](https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg)
+<p align="center">
+<img src="https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg" width="500" height="664" />
+</p>
 
 ## Market positioning
 Neo Geo, the most expensive console in history, the "console for the rich". These and many other labels accompanied the machine that brought the recreational to our homes, as long as we could let it clear. The Megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting. In each and every one of his cartridges, no expense was spared or what was left out of a world in two dimensions which, for many years, seemed to have no ceiling. I this image of high-quality product is reflected in their ads and in which it was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
+<p align="center">
+<img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="401" height="491" />
 
-<img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="301" height="391" />
-![adNeoman](https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg)
+<img src="https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg" width="394" height="491" />
+</p>
 
 ## Technical profile: hardware used (spu, memory), original resolution, fps, etc
 
