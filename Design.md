@@ -61,12 +61,9 @@ The images are just a reference to better explain which element are we refering 
 
 | Image | Reference name  | Score value | Description | Appears in levels |
 | --- | --- | --- | --- |  --- |
-| ? | Homing missile (H) red  | ?  | ?  |  ?  |
-| ? | Homing missile (H) blue  | ?  | ?  | ?  |  ?  |
-| ? | Ground missile (G) red | ?  | ?  |  ?  |
-| ? | Ground missile (G) blue | ?  | ?  |  ?  |
-| ? | Ground missile (G) red | ?  | ?  |  ?  |
-| ? | Ground missile (G) blue | ?  | ?  |  ?  |
+| ? | Homing missile (H)| ?  | Allows the player to shoot homing missiles.|  ?  |
+| ? | Ground missile (G)| ?  | Allows the player to shoot ground missiles.|  ?  |
+| ? | Laser (L)| ?  | Allows the player to shoot lasers.  |  ?  |
 | ? | Speed (S) | ? | Increases your speed.  |  ?  |
 | ? | De Speed (S) | ? | Decreases your spped. |  ?  |
 
@@ -172,6 +169,8 @@ The powerups are dropped when you kill the following enemies:
 - Walking dropper
 You can upgrade your ship with up to 3 levels of each powerup.
 Each level increases your firepower.
+When a powerup is dropped by an enemy, it will change its color every second from red to blue.
+The color it is when the playr picks it influences how the orbit will behave when he/she shoots it.
 Depending on the color of the capsule from which you got the powerup, the unit will have a different behaviour when you trow it. If the capsule powerup was red, the unit will slide trought the terrrain, if it was blue, it will  bounce on the terrain.
 
 ## Killing enemies
