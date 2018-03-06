@@ -175,15 +175,20 @@ If the player collides against an enemy, the player's ship will be destroyed dea
 
 ## Controls:
 
-Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)_
+To play Last Resort we will use the movement keys/joystick and 2 action buttons (buttons 1 and 2).
+With the joystick or movement keys we can move the ship in 8 axes.
+If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If we keep pressing this button we will accumulate energy and we will throw the drone, if this reaches an enemy it impacts with him and it inflict damage. After that, it will return to his starting position.
+If we press button 2 we can fix the position of the drone. When we press it again, we will unlock it.
+
 
 http://www.culturaneogeo.com/reviews/lastresortrev.htm
 
-|Movimiento | Botones
-| --- | --- |
-|Disparo | A|     
-|Lanzar Drone|Mantener A, luego soltar|
-|Anclar/desanclar Drone |  B|	
+|Action | Button |
+| ----- | ----- |
+|Move   | Joystick/movement keys|     
+|Shoot| 1|
+|Throw the drone |  Keep pressing 1|
+|Block/unlock dron position | 2|	
 
 
 [Return to home](Home)
