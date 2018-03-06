@@ -152,6 +152,7 @@ Each time the player kills en enemy, he/she will increase their score by that en
 
 The player can move on four directions and diagonals.
 The player can shoot different projectiles depending on which powerup he has.
+To understand how this actions are triggered see Design > Gameplay > Controls.
 
 ## Unit
 
