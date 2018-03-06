@@ -90,23 +90,22 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 
 | Region	| System	| Date          | Version Name  |Model          |
 | ------------- |:-------------:|:------------- |:-------------:|:-------------:|
-|               |SNK Neo-Geo MVS|March 23, 1992 |"Last Resort"  |Game ID: NGM-024|
+|               |SNK Neo-Geo MVS|March 23, 1992 |"Last Resort"  |NGM-024|
+|[JP]           |SNK Neo-Geo AES|April 24, 1992 |"Last Resort"  |NGH-024         |
+|[JP]           |SNK Neo-Geo CD|September 9, 1994 |"Last Resort"  |NGCD-024        |
+|[US]          |Sony PS2|May, 05, 2008 |"SNK Arcade Classics Vol.1"  |SLUS-21724   |
+|[US]          |Sony PSP|May, 05, 2008 |"SNK Arcade Classics Vol.1"  |ULUS-10338   |
+|[KO]          |Sony PS2|May, 29, 2008 |"SNK Arcade Classics Vol.1"  |SLKA-25424   |
+|[US]         |Nintendo Wii|July, 29, 2008 |"SNK Arcade Classics Vol.1"  |RVL-P-RNCE   |
+|[EU]         |Sony PSP|October, 17, 2008 |"SNK Arcade Classics Vol.1"  |ULES-01105   |
+|[EU]         |Nintendo Wii|October, 31, 2008 |"SNK Arcade Classics Vol.1"  |RVL-P-RJZP   | 
+|[EU]         |Sony PS2|November, 21, 2008 |"SNK Arcade Classics Vol.1"  |SLES-55232   | 
+|[JP]         |Sony PSP|May, 21, 2009 |"SNK Arcade Classics Vol.1"  |ULJS-193   | 
+|             |Xbox One (Xbox Live)|May, 02, 2017 |ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
+|             |PS4 (PSN)|May, 02, 2017 |ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
+|             |Nintendo Switch (eShop)|June, 01, 2017 |ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 
-SNK Neo-Geo MVS. March 23, 1992; "Last Resort [Game ID: NGM-024]"
 
-[JP] SNK Neo-Geo AES. April 24, 1992; "Last Resort [Model NGH-024]"
-[JP] SNK Neo-Geo CD. September, 9, 1994; "Last Resort [Model NGCD-024]"
-[US] Sony PS2. May, 05, 2008; "SNK Arcade Classics Vol.1 [Model SLUS-21724]"
-[US] Sony PSP. May, 05, 2008; "SNK Arcade Classics Vol.1 [Model ULUS-10338]"
-[KO] Sony PS2. May, 29, 2008; "SNK Arcade Classics Vol.1 [Model SLKA-25424]"
-[US] Nintendo Wii. July, 29, 2008; "SNK Arcade Classics Vol.1 [Model RVL-P-RNCE]"
-[EU] Sony PSP. October, 17, 2008; "SNK Arcade Classics Vol.1 [Model ULES-01105]"
-[EU] Nintendo Wii. October, 31, 2008; "SNK Arcade Classics Vol.1 [Model RVL-P-RJZP]"
-[EU] Sony PS2. November, 21, 2008; "SNK Arcade Classics Vol.1 [Model SLES-55232]"
-[JP] Sony PSP. May, 21, 2009; "SNK Arcade Classics Vol.1 [Model ULJS-193]"
-
-Xbox One (Xbox Live) and PS4 (PSN). May, 02, 2017; "ACA Neo-Geo Last Resort (Publisher Hamster Corp.) 
-Nintendo Switch (eShop). June, 01, 2017; "ACA Neo-Geo Last Resort (Publisher Hamster Corp.)
 
 **Staff**
 
