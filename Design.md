@@ -36,7 +36,7 @@ The images are just a reference to better explain which element are we refering 
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  |  3, ?  |
 | ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | ?  | ?  | ?  |  ?  |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  ?  |
-| ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  ?  |
+| ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Boss lvl 3  | ?  | ?  | You start shooting its legs. When you destroy them, the torso goes down and you can shoot to his eye.  |  3  |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  ?  |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  ?  |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  ?  |
