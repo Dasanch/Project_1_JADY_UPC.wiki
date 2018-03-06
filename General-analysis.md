@@ -105,7 +105,7 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 |             |PS4 (PSN)|May, 02, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 |             |Nintendo Switch (eShop)|June, 01, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 
-_[Taken from Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)_
+_[Original Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)_
 
 
 **Staff**
@@ -116,7 +116,7 @@ _[Taken from Source](https://www.arcade-history.com/?n=last-resort&page=detail&i
 >  Sound: |[Toshio Shimizm](https://www.arcade-history.com/index.php?page=person&name=Toshio+Shimizm)| |[Tate Norio (Yamate)](https://www.arcade-history.com/index.php?page=person&name=Tate+Norio+%28Yamate%29)|
 >  Programmer: |[Takefumi Yamamoto (Syndicate)](https://www.arcade-history.com/index.php?page=person&name=Takefumi+Yamamoto+%28Syndicate%29)|
 
-_[Taken from Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)_
+_[Original Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=1361)_
 
 
 
