@@ -132,7 +132,47 @@ The images are just a reference to better explain which element are we refering 
 
 # Gameplay:
 
-Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc._
+## Game rules
+
+- Advancing stages
+
+To clear a stage and advance to the next stage, the player must kill that stage boss. The player can kill the other enemies to get a higher score, however, that's not necessary to complete the level.
+
+- Health and death
+
+Each time you get shot or an enemy touches you, you lose one life.
+When you lose a life, you restart the game from the last checkpoint you passed. Checkpoints are not a visible entity in this game.
+If you lose a life when you have 0 lives, the player will get to a Continue screen. If he/she starts the game, he/she will continue from the start of the level. If he/she doesn't start the game, he/she will get to the title screen.
+
+
+
+## Scoring
+
+Each time the player kills en enemy, he/she will increase their score by that enemy's score value (See Design > Enemies).
+
+## Player
+
+The player can move on four directions and diagonals.
+The player can shoot different projectiles depending on which powerup he has.
+
+## Unit
+
+Describe how the unit moves.
+Describe how to unit shoots.
+
+The unit cannot be destroyed.
+The player can use their unit to block hits or place it on an enemy to continuously deal damage to him. However, if the enemy touches his/her ship, they die.
+
+## Killing enemies
+
+The player can shoot.
+On collision with an enemy, those projectiles will do damage to the enemy.
+If the player shoots an enemy as much time as the specified hit points (see Design > Enemies), the enemy will die.
+If the player collides against an enemy, the player's ship will be destroyed dealing some damage to the enemy that he/she touched.
+
+
+
+
 
 ## Controls:
 
