@@ -72,33 +72,63 @@ The images are just a reference to better explain which element are we refering 
 
 ## Level 1
 
-- Enemies that appear:
+- Level breakdown:
 
-- Powerups that appear:
+(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
+
+- Collision layout:
+
+- Boss:
+
+(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
 
 ## Level 2
 
-- Enemies that appear:
+- Level breakdown:
 
-- Powerups that appear:
+(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
+
+- Collision layout:
+
+- Boss:
+
+(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
 
 ## Level 3
 
-- Enemies that appear:
+- Level breakdown:
 
-- Powerups that appear:
+(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
+
+- Collision layout:
+
+- Boss:
+
+(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
 
 ## Level 4
 
-- Enemies that appear:
+- Level breakdown:
 
-- Powerups that appear:
+(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
+
+- Collision layout:
+
+- Boss:
+
+(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
 
 ## Level 5
 
-- Enemies that appear:
+- Level breakdown:
 
-- Powerups that appear:
+(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
+
+- Collision layout:
+
+- Boss:
+
+(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
 
 # Gameplay:
 
