@@ -18,6 +18,7 @@ http://vgmrips.net/packs/pack/last-resort-snk-neo-geo
 //WORK IN PROGRESS//
 
 _- FX: List of effects that the game use and the events that fire them (use wav format)._
+https://www.youtube.com/watch?v=8I5TmNHP7mQ&feature=youtu.be
 
 _- Individual links to all the files in wav and ogg format_
 
