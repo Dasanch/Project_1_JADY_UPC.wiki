@@ -59,13 +59,16 @@ The images are just a reference to better explain which element are we refering 
 
 ## Powerups:
 
-
-| Image | Reference name  | Dropped by | Score value | Description | Appears in levels |
-| --- | --- | --- | --- | --- |  --- |
-| ? | Powerup 01  | ?  | ?  | ?  |  ?  |
-| ? | Powerup 02  | ?  | ?  | ?  |  ?  |
-| ? | Powerup 03  | ?  | ?  | ?  |  ?  |
-| ? | Powerup 04  | ?  | ?  | ?  |  ?  |
+| Image | Reference name  | Score value | Description | Appears in levels |
+| --- | --- | --- | --- |  --- |
+| ? | Homing missile (H) red  | ?  | ?  |  ?  |
+| ? | Homing missile (H) blue  | ?  | ?  | ?  |  ?  |
+| ? | Ground missile (G) red | ?  | ?  |  ?  |
+| ? | Ground missile (G) blue | ?  | ?  |  ?  |
+| ? | Ground missile (G) red | ?  | ?  |  ?  |
+| ? | Ground missile (G) blue | ?  | ?  |  ?  |
+| ? | Speed (S) | ? | Increases your speed.  |  ?  |
+| ? | De Speed (S) | ? | Decreases your spped. |  ?  |
 
 
 ## Level 1
@@ -162,6 +165,12 @@ Describe how to unit shoots.
 The unit cannot be destroyed.
 The player can use their unit to block hits or place it on an enemy to continuously deal damage to him. However, if the enemy touches his/her ship, they die.
 
+## Powerups
+
+The powerups are dropped when you kill the following enemies:
+- Dropper
+- Walking dropper
+
 ## Killing enemies
 
 The player can shoot.
@@ -190,5 +199,8 @@ http://www.culturaneogeo.com/reviews/lastresortrev.htm
 |Throw the drone |  Keep pressing 1|
 |Block/unlock dron position | 2|	
 
+# Sources
+Powerups information, https://www.neogeokult.com/versus-us/last-resort-vs-r-type-leo-us/
+Powerups information, https://en.wikipedia.org/wiki/Last_Resort_(video_game)
 
 [Return to home](Home)
