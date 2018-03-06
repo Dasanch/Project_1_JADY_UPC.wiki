@@ -190,14 +190,16 @@ If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If
 If we press button 2 we can fix the position of the drone. When we press it again, we will unlock it.
 
 
-http://www.culturaneogeo.com/reviews/lastresortrev.htm
-
 |Action | Button |
 | ----- | ----- |
 |Move   | Joystick/movement keys|     
 |Shoot| 1|
 |Throw the drone |  Keep pressing 1|
 |Block/unlock dron position | 2|	
+
+
+![Controls](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/controlss.png?raw=true)
+
 
 # Sources
 Powerups information, https://www.neogeokult.com/versus-us/last-resort-vs-r-type-leo-us/
