@@ -59,13 +59,13 @@ The images are just a reference to better explain which element are we refering 
 
 ## Powerups:
 
-| Image | Reference name  | Score value | Description | Appears in levels |
+| Image | Reference name  | Description | Appears in levels |
 | --- | --- | --- | --- |  --- |
-| ? | Homing missile (H)| ?  | Allows the player to shoot homing missiles.|  ?  |
-| ? | Ground missile (G)| ?  | Allows the player to shoot ground missiles.|  ?  |
-| ? | Laser (L)| ?  | Allows the player to shoot lasers.  |  ?  |
-| ? | Speed (S) | ? | Increases your speed.  |  ?  |
-| ? | De Speed (S) | ? | Decreases your spped. |  ?  |
+| ? | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
+| ? | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
+| ? | Laser (L)| Allows the player to shoot lasers.  |  ?  |
+| ? | Speed (S) | Increases your speed.  |  ?  |
+| ? | De Speed (S) | Decreases your spped. |  ?  |
 
 
 ## Level 1
