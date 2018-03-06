@@ -104,7 +104,7 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 |             |Xbox One (Xbox Live)|May, 02, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 |             |PS4 (PSN)|May, 02, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 |             |Nintendo Switch (eShop)|June, 01, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
-
+_Taken from Source _
 
 
 **Staff**
