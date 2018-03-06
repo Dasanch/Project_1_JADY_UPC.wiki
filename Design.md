@@ -61,11 +61,11 @@ The images are just a reference to better explain which element are we refering 
 
 | Image | Reference name  | Description | Appears in levels |
 | --- | --- | --- | --- |
-| ? | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
-| ? | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
-| ? | Laser (L)| Allows the player to shoot lasers.  |  ?  |
-| ? | Speed (S) | Increases your speed.  |  ?  |
-| ? | De Speed (S) | Decreases your speed. |  ?  |
+| ![H](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/H.png) | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
+| ![G](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/G.png) | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
+| ![L](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/L.png) | Laser (L)| Allows the player to shoot lasers.  |  ?  |
+| ![S+](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/S+.png) | Speed (S) | Increases your speed.  |  ?  |
+| ![S-](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/S-.png) | De Speed (S) | Decreases your speed. |  ?  |
 
 
 ## Level 1
