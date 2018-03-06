@@ -14,50 +14,50 @@ The images are just a reference to better explain which element are we refering 
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen.|  1, 2, ?  |
-| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Miniboss lvl 1  | ?  | ?  | ?  |  1, ?  |
+| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen.| 1, 2 |
+| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Middle boss lvl 1  | ?  | ?  | ?  | 1 |
 | ![Enemy03](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy03.png)| Oscilatory  | ?  | ?  | ?  |  1, 2, 4, 5 |
 | ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy04.png)| Dropper  | 1  | ?  | They drop a powerup. | 1, 2, 3, 4, 5 |
 | ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy05.png)| UFO Rider  | 1  | ?  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, 3, 4, 5 |
-| ![Enemy06](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy06.png)| Tank  | ?  | ?  | ?  |  1, ?  |
+| ![Enemy06](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy06.png)| Tank  | ?  | ?  | ?  | 1 |
 | ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy07.png)| Bee  | ?  | ?  | In level 4 they start dropping bombs.  |  1, 2, 3, 4, 5  |
-| ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Boss lvl 1  | ?  | ?  | ?  |  1, ?  |
+| ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Boss lvl 1  | ?  | ?  | ?  | 1 |
 | ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy09.png)| Shielded UFO Rider  | ?  | ?  | ?  |  1, 3, 4, 5 (Check if it doesn't appear on the lvl 2 boss fight)  |
-| ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy10.png) | Enemy 10  | ?  | ?  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  |  2, ?  |
-| ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy11.png) | Enemy 11  | ?  | ?  | In level 2 they appear from a spawn which can be destroyed.  |  2, ?  |
-| ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy12.png) | Worm  | ?  | ?  | ?  |  2, ?  |
-| ![Enemy13](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy13.png) | Enemy 13  | ?  | ?  | ?  |  2, ?  |
-| ![Enemy14](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy14.png) | Turret  | ?  | ?  | ?  |  2, ?  |
-| ![Enemy15](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy15.png) | Enemy 15  | ?  | ?  | They can be on the floor or on the ceiling. They move in the x axis and shoot missiles.  |  2, 3, ?  |
-| ![Enemy16](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy16.png) | Enemy 16  | ?  | ?  | They pass momentarily in front of you, before getting to the sides of the lvl 2 boss. |  2, ?  |
-| ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Enemy 17  | ?  | ?  | ?  |  2, ?  |
-| ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | ?  | ?  | ?  |  3, ?  |
-| ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | ?  | ?  | ?  |  3, 4, 5  |
-| ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  |  3, ?  |
-| ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | ?  | ?  | ?  |  3, ?  |
-| ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Enemy 22  | ?  | ?  | ?  |  3, ?  |
+| ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy10.png) | Enemy 10  | ?  | ?  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  | 2 |
+| ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy11.png) | Enemy 11  | ?  | ?  | In level 2 they appear from a spawn which can be destroyed.  | 2 |
+| ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy12.png) | Worm  | ?  | ?  | ?  | 2 |
+| ![Enemy13](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy13.png) | Enemy 13  | ?  | ?  | ?  | 2 |
+| ![Enemy14](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy14.png) | Turret  | ?  | ?  | ?  | 2 |
+| ![Enemy15](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy15.png) | Enemy 15  | ?  | ?  | They can be on the floor or on the ceiling. They move in the x axis and shoot missiles.  | 2, 3 |
+| ![Enemy16](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy16.png) | Assist boss lvl 2  | ?  | ?  | They pass momentarily in front of you, before getting to the sides of the lvl 2 boss. | 2 |
+| ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Boss lvl 2  | ?  | ?  | ?  | 2 |
+| ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | ?  | ?  | ?  | 3 |
+| ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | ?  | ?  | ?  | 3, 4, 5 |
+| ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  | 3 |
+| ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | ?  | ?  | ?  | 3 |
+| ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | ?  | 3 |
 | ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy23.png) | Boss lvl 3  | ?  | ?  | You start shooting its legs. When you destroy them, the torso goes down and you can shoot to his eye.  |  3  |
-| ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy24.png) | Walking Dropper  | ?  | ?  | ?  |  4, ?  |
-| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy25.png) | Enemy 25  | ?  | ?  | ?  |  4, ?  |
-| ![Enemy26](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy26.png) | Enemy 26  | ?  | ?  | ?  |  4, ?  |
-| ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy27.png) | Enemy 27  | ?  | ?  | In level 4 they appear in groups, rotating around a ball.  |  4, ?  |
-| ![Enemy28](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy28.png) | Slasher  | ?  | ?  | ?  |  4, ?  |
-| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy29.png) | Big slasher  | ?  | ?  | ?  |  4, ?  |
-| ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy30.png) | Boss lvl 4  | ?  | ?  | ?  |  4  |
-| ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | ?  | ?  | If you destroy all the turrets, that part of the ship will deatach from the spaceship and fall.  |  5  |
-| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | ?  | ?  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  |  5  |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | ?  | ?  | ?  |  5  |
-| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | ?  | ?  | ?  |  5  |
-| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | ?  | ?  |  5  |
-| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | ?  | ?  |  5  |
-| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | ?  | ?  | ?  |  5  |
-| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | ?  | ?  | ?  |  5  |
-| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | ?  | ?  | ?  |  5  |
-| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | ?  | ?  | ?  |  5  |
-| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | ?  | ?  |  5  |
-| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | ?  | ?  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. |  5  |
-| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | ?  | ?  | ? |  5  |
-| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? |  5  |
+| ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy24.png) | Walking Dropper  | ?  | ?  | ?  | 4 |
+| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy25.png) | Enemy 25  | ?  | ?  | ?  | 4 |
+| ![Enemy26](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy26.png) | Shell  | ?  | ?  | ?  | 4 |
+| ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy27.png) | Enemy 27  | ?  | ?  | In level 4 they appear in groups, rotating around a ball.  | 4 |
+| ![Enemy28](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy28.png) | Slasher  | ?  | ?  | ?  | 4 |
+| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy29.png) | Big slasher  | ?  | ?  | ?  | 4 |
+| ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy30.png) | Boss lvl 4  | ?  | ?  | ?  | 4 |
+| ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | ?  | ?  | If you destroy all the turrets, that part of the ship will deatach from the spaceship and fall.  | 5 |
+| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | ?  | ?  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | ?  | ?  | ?  | 5 |
+| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | ?  | ?  | ?  | 5 |
+| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | ?  | ?  | 5 |
+| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | ?  | ?  | 5 |
+| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | ?  | ?  | ?  | 5 |
+| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | ?  | ?  | ?  | 5 |
+| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | ?  | ?  | ?  | 5 |
+| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | ?  | ?  | ?  | 5 |
+| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | ?  | ?  | 5 |
+| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | ?  | ?  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | ?  | ?  | ? | 5 |
+| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? | 5 |
 
 ## Powerups:
 
