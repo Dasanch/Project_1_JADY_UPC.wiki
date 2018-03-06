@@ -170,6 +170,9 @@ The player can use their unit to block hits or place it on an enemy to continuou
 The powerups are dropped when you kill the following enemies:
 - Dropper
 - Walking dropper
+You can upgrade your ship with up to 3 levels of each powerup.
+Each level increases your firepower.
+Depending on the color of the capsule from which you got the powerup, the unit will have a different behaviour when you trow it. If the capsule powerup was red, the unit will slide trought the terrrain, if it was blue, it will  bounce on the terrain.
 
 ## Killing enemies
 
