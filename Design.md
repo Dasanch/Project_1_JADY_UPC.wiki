@@ -188,8 +188,7 @@ If the player collides against an enemy, the player's ship will be destroyed dea
 
 To play Last Resort we will use the movement keys/joystick and 2 action buttons (buttons 1 and 2).
 With the joystick or movement keys we can move the ship in 8 axes.
-If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If we keep pressing this button we will accumulate energy and we will throw the drone, if this reaches an enemy it impacts with him and it inflict damage. After that, it will return to his starting position.
-If we press button 2 we can fix the position of the drone. When we press it again, we will unlock it.
+If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If we keep pressing this button we will accumulate energy and we will throw the drone, if this reaches an enemy it will impact with him and it will inflict damage. After that, it will return to his starting position. If we press button 2 we can fix the position of the drone. When we press it again, we will unfix it.
 
 
 |Action | Button |
