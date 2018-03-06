@@ -80,7 +80,7 @@ Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEI
 
 ## History of the game
 <img align="left" width="200" height="200" src="https://www.pachinkovillage.com/news/wp-content/uploads/2015/08/snk_logo-200x200.png">
-Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like an arcade game.     
+Last Resort was created by SNK and released in March 23, 1992 for Neo Geo MVS (an arcade system). After a while, in April 24, 1992, it was released for Neo Geo AES (Advanced Entertainment System). It was also released for the Neo Geo CD, as well as for the PS2, PSP, Nintendo Wii and  Switch like a port game.     
     
    
 In 1990, the Neo Geo family was created, when the company released a home version of the MVS, a single cartridge unit called the Neo Geo Advanced Entertainment System, or more simply, the Neo Geo AES. Initially, the AES was only available for rent or for use in hotel settings, but SNK quickly began selling the system through stores when customer response indicated that people were willing to spend the money. Several franchises of games derived from it, including Sengoku, The King of Fighters, The Last Blade, Super Sidekicks, Art of Fighting, Metal Slug, Burning Fight, Samurai Shodown and Fatal Fury (the King of Fighters and Metal Slug series are still continued on newer consoles). SNK also helped publish third-party Neo-Geo games including ADK's World Heroes, Noise Factory's Rage of the Dragons and Sengoku 3, Sunsoft's Galaxy Fight: Universal Warriors and Waku Waku 7, and Technōs Japan's 1995 Double Dragon arcade game and Voltage Fighter Gowcaizer. Besides the Neo Geo series of games, it is notable for some stand-alone arcade games and home console ports of them, including Vanguard, Athena, Ikari Warriors, Psycho Soldier, Touch Down Fever, P.O.W.: Prisoners of War and Street Smart.
@@ -104,7 +104,8 @@ In 1990, the Neo Geo family was created, when the company released a home versio
 |             |Xbox One (Xbox Live)|May, 02, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 |             |PS4 (PSN)|May, 02, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
 |             |Nintendo Switch (eShop)|June, 01, 2017 |"ACA Neo-Geo Last Resort"  |(Publisher Hamster Corp.)   | 
-_Taken from Source _
+
+_Taken from Source: https://www.arcade-history.com/?n=last-resort&page=detail&id=1361 _
 
 
 **Staff**
@@ -115,6 +116,7 @@ _Taken from Source _
 >  Sound: |[Toshio Shimizm](https://www.arcade-history.com/index.php?page=person&name=Toshio+Shimizm)| |[Tate Norio (Yamate)](https://www.arcade-history.com/index.php?page=person&name=Tate+Norio+%28Yamate%29)|
 >  Programmer: |[Takefumi Yamamoto (Syndicate)](https://www.arcade-history.com/index.php?page=person&name=Takefumi+Yamamoto+%28Syndicate%29)|
 
+_Taken from Source: https://www.arcade-history.com/?n=last-resort&page=detail&id=1361 _
 
 
 ## Sources
@@ -136,6 +138,7 @@ _Taken from Source _
 * http://www.neo-geo.com/reviews/neo-reviews/last-resort/LastResort.htm
 * http://www.neogeoforlife.com/viewpage.php?page_id=64
 * https://en.wikipedia.org/wiki/Last_Resort_(video_game)
+* https://www.arcade-history.com/?n=last-resort&page=detail&id=1361
 
 
 [Return to home](Home)
