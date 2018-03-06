@@ -108,4 +108,12 @@ Describe the mechanics of how the player actually plays the game. What rules doe
 
 Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)_
 
+http://www.culturaneogeo.com/reviews/lastresortrev.htm
+
+Movimiento ------------> Botones
+Disparo	  --------------->  A      
+Lanzar Drone  ----------->  Mantener A, luego soltar
+Anclar/desanclar Drone -->  B	
+
+
 [Return to home](Home)
