@@ -4,8 +4,6 @@ Description of the background storyline for the game_
 
 # Analysis of each level:
 
-_Difficulty. Collision layout._
-
 We've created reference names for each enemy, as the real names aren't public.
 The hitpoints have been calculated without any powerups or unit.
 The images are just a reference to better explain which element are we refering to. They aren't in the correct size.
