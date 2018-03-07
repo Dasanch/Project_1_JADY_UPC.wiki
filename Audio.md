@@ -11,14 +11,18 @@ _- Music: List of each music track with a screenshot of the area where it plays 
 ![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2002/02%20LastResortTitle.PNG)
 
 **[03_Jack to the Metro [STAGE 1] ~ Vice [BOSS 1] ~ Stage Clear](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/03-JACK-TO-THE-METRO-STAGE-1-_-VICE-BOSS-1-_-STAGE-CLEAR.ogg)**
-03:16-> Vice [BOSS 1]
-05:00-> Stage Clear
+
+JACK TO THE METRO [STAGE 1]:
 
 ![Intro_InsertCoin](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20Intro_InsertCoin_JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
 ![JACK TO THE METRO [STAGE 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
+03:16-> Vice [BOSS 1]
+
 ![VICE [BOSS 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20%20VICE%20%5BBOSS%201%5D%20_%20STAGE1.PNG)
+
+05:00-> Stage Clear:
 
 ![STAGE CLEAR 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20STAGE%20CLEAR%20STAGE1.PNG)
 
