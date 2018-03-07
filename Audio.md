@@ -3,8 +3,10 @@ _- Audio (10%):_
 _- Music: List of each music track with a screenshot of the area where it plays (use ogg format)._ //WORK IN PROGRESS//
 
 [01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)
+Neo-Geo intro music. It starts when we launch the game.
 
 [02_Last Resort Title (Last Resort Original Version begins)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg)
+
 
 [03_Jack to the Metro [STAGE 1] ~ Vice [BOSS 1] ~ Stage Clear](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/03-JACK-TO-THE-METRO-STAGE-1-_-VICE-BOSS-1-_-STAGE-CLEAR.ogg)
 
