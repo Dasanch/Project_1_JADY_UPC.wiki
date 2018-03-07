@@ -4,7 +4,6 @@ _- Music: List of each music track with a screenshot of the area where it plays 
 
 [Jack to the Metro (Last Resort Arrange Version)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-JACK-TO-THE-METRO.ogg)
 
-
 [Last Resort Title (Last Resort Original Version begins)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg)
 
 
