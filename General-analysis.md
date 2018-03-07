@@ -37,7 +37,7 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 
 ## Technical profile
-### SNK Neo-Geo AES
+### Neo-Geo AES
 The game console uses a joystick control and contains the same four-button layout of the gaming machine.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/800px-Neo-Geo-AES-Controller-FL.jpg" width=" 320 " height="192" />
@@ -77,6 +77,7 @@ Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 ### Console storage
 Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
 
+### Neo-Geo AES
 
 ## History of the game
 <img align="left" width="200" height="200" src="https://www.pachinkovillage.com/news/wp-content/uploads/2015/08/snk_logo-200x200.png">
