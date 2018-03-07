@@ -5,7 +5,33 @@ The backgrounds (cities, space colonies...), the enemies (cyborgs, mechas, space
 
 # **Concept Art**
 We could not find images or information about the Last Resort concept art. However, we leave you some versions of the game covers for Neo-Geo consoles where you can appreciate a bit of art and a comparison of the game with the movie Akira that, as we mentioned, had a great influence on its creation.
-<p align="center">
-<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/LastResortGameTitle.png?raw=true" width="304" height="152" />
+
+## Covers
+<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_1.jpg" width="600" height="400" />
+<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_2.jpg" width="600" height="400" />
+<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_3.png" width="600" height="400" />
+
+## Comparison
+<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/comparation.jpg" width="800" height="500" />
+
+# **Level Art**
+
+## Stage 1
+It's composed of 3 different parts. First, at the beginning  of the game, we are in a city with a sci-fi style based on Neo-Tokyo city of Akira. Red tone and moving lights reflect a city plunged into chaos because of the invaders. Following the road we will enter the second part, a Cyberpunk style tunnel with a lot of tubes and cables. Finally, coming out of the tunnel the colors become totally dark and we can see the city destroyed with a huge crater warning that we are in a danger zone.
+
+## Stage 2
+On this level the colors are dull and sad, the sky is gray and it does not stop raining. Up to half we see the city destroyed and flooded more closely and then enter a totally metallic area where the boss hides. The whole level shows how humanity has suffered invaders attack  with great sadness and gloom.
+
+## Stage 3
+In contrast to previous levels, we started inside a cave with a greenish tone due to the humidity of the water and then brown / yellow tones of oxidized metal. Throughout the cave we can see elements of cyberpunk style: lots of tubes of different sizes, structures made with giant tubes and metal. In the end we went outside and see a city with a similar to the first room but more industrial side accompanying the theme of the boss seems to have come out of a factory.
+
+
+## Stage 4
+At the beginning of the level there is lava that means danger in this type of games. Each time the Cyberpunk elements are more and more exaggerated, each part of the map is metallic and they have grotesque shapes. This also happens to the enemies and as that happens the difficulty of the game increases exponentially. The style is combined with the horror at the end of the level along with the style of the boss.
+
+## Stage 5
+We moved to outer space and we found a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss become horrifying showing the biggest challenge of the game.
+
+
 
 [Return to home](Home)
