@@ -14,6 +14,7 @@ CONTINUE ~ GAME OVER ~ Flower Dancing [RANKING]
 
 http://snk.wikia.com/wiki/Fatal_Fury:_King_of_Fighters/Last_Resort_Soundtrack
 http://vgmrips.net/packs/pack/last-resort-snk-neo-geo
+https://downloads.khinsider.com/game-soundtracks/album/last-resort
 
 //WORK IN PROGRESS//
 
