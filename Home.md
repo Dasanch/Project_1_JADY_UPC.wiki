@@ -2,10 +2,11 @@
 <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/last-resort-titre.png?raw=true" width="700" height="280" />
 </p>
 
-Last Resort is an arcade shoot 'em up video game by SNK released in 1992.
-The history of Last Resort takes us to a distant future, where humanity has made a large number of technological procedures that have allowed the colonization of space. A large space station is built, but once finished, a mysterious virus infected by the central computer that controls this colony, heavily armed, and takes control of all the offensive and defensive forces of that station. In addition, its occupants have taken the side of the computer in their intention to invade the planet Earth. While humanity, aware that it faces a tough threat, launches two combat ships in order to reach the powerful computer and destroy it. Of course, before it means ending an army of invading forces that can do everything to turn them into smoky scrap.
+Last Resort game imerses us in a world where the apocalypse is approaching and we will try to stop it. For this, we pilot a space ship with the help of a small drone (we will have to get it). This can move around the us and fix at a point, firing at the same time as the ship does.
+This is an SNK shoot'em up arcade video game released in 1992 and strongly inspired by Irem's R-Type. This game is a great challenge for the player due to its difficulty. However, we can count on the help of a friend to play with us (cooperative mode).
+The game has 5 stagesbut when you "finish" it you have to fly again in each of these stages, with more enemies and more difficulties to complete the game completely.
 
-![Gameplay](http://www.culturaneogeo.com/reviews/last%20resort/333.jpg)
+![Last Resort Cover](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)
 
 ## Members
 >  Management: [Jaume Montagut Guix](https://github.com/JaumeMontagut)
