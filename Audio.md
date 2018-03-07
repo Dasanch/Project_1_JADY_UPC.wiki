@@ -78,13 +78,19 @@ JACK TO THE METRO [STAGE 1]:
 
 ![STAGE CLEAR _ ENDING2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_06to0_28.PNG)
 
+00:28-> ENDING AND CREDITS:
+
 ![ENDING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_28_2ndgame.PNG)
 
 **[09_CONTINUE ~ GAME OVER ~ Flower Dancing [RANKING]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/09-CONTINUE-_-GAME-OVER-_-FLOWER-DANCING-RANKING-.ogg)**
 
 ![CONTINUE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20CONTINUE.PNG)
 
+00:15-> GAME OVER:
+
 ![GAME OVER](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20GAME%20OVER.PNG)
+
+00:26-> RANKING:
 
 ![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
 
