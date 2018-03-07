@@ -3,7 +3,8 @@ _- Audio (10%):_
 _- Music: List of each music track with a screenshot of the area where it plays (use ogg format)._ //WORK IN PROGRESS//
 
 [01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)
-Neo-Geo intro music. It starts when we launch the game.
+![NeoGeoLogo](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2001/01%20NeoGeoLogo.PNG)
+(Neo-Geo intro music) It starts when we launch the game.
 
 [02_Last Resort Title (Last Resort Original Version begins)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg)
 
