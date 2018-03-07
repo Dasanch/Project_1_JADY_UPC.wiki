@@ -2,7 +2,7 @@ _- Audio (10%):_
 
 _- Music: List of each music track with a screenshot of the area where it plays (use ogg format)._ //WORK IN PROGRESS//
 
-[01-NEO-GEO-LOGO-SONG](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)
+[01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)
 
 [02_Last Resort Title (Last Resort Original Version begins)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg)
 
