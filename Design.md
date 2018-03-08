@@ -85,11 +85,9 @@ The images are just a reference to better explain which element are we refering 
 The boss appears from a crater and grow large from the center of the screen to the right side.
 The enemy remains in this position and does small jumps upconstantly (bouncing). Every so often he pounces on the space ship.
 Its weak point is the brownish ball that it has at the height of the pelvis. This sphere have an eyelid that opens and closes in a "random" way (like an eye). When his metal lid is closed the attacks do not affect the monster.
-The main attack of the boss is to launch a large projectile, preceded by another, that comes from its weak point in a straight line. It also has an attack in which it stays still, with the eye exposed, opens its mouth and acomulates energy to shoot its cannon. These bullets, of blue color, fall in parabola and they grow as they approach the ground. In addition, it also attacks us with some fine projectiles with tail (like shooting stars) that go towards the position of the ship. These start from a white point that appears seconds before firing. As has already been mentioned, another of his attacks is pounces to the  position of the ship.
+The main attack of the boss is to launch a large projectile, sometimes preceded by another, that comes from its weak point in a straight line. It also has an attack in which it stays still, with the eye exposed, opens its mouth and acomulates energy to shoot its cannon. These bullets, of blue color, fall in parabola and they grow as they approach the ground. In addition, it also attacks us with some fine projectiles with tail (like shooting stars) that go towards the position of the ship. These start from a white point that appears seconds before firing. As has already been mentioned, another of his attacks is pounces to the  position of the ship.
 If we are hit by one of his attacks we will die instantly.
 This boss dies after receiving 48 normal shots and gives us 5000 points.
-
-https://ezgif.com/video-to-gif
 
 ## Level 2
 
