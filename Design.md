@@ -89,6 +89,8 @@ The main attack of the boss is to launch a large projectile, preceded by another
 If we are hit by one of his attacks we will die instantly.
 This boss dies after receiving 48 normal shots and gives us 5000 points.
 
+https://ezgif.com/video-to-gif
+
 ## Level 2
 
 - Level breakdown:
