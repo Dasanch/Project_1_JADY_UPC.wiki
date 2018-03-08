@@ -156,7 +156,7 @@ The turrets are endless, if they are destroyed they will appear after approximat
 
 This boss has only one type of attack, a kind of laser that begins to form in the mouth, then goes off to the left side of the screen to finally divide into 8 missiles that go in a straight line to all directions. It is accompanied by 12 turrets that fire from time to time missiles that pursue your position and are the real difficulty of the level. By defeating him they will give us 5000 points. (60 normal hits)
 
-![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss1/spawn.gif)
+![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignGIFS/boss5.gif?raw=true)
 
 
 # Gameplay:
