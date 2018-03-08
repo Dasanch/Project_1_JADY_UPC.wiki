@@ -148,7 +148,15 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 - Boss:
 
-(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
+At the end of the level we will find a room where the boss is sealed inside a metal structure and since he appears he keeps moving his inner mouth from top to bottom. After this structure breaks down progressively we will begin to attack together with the turrets of the roof and the ground.
+
+The inner mouth is its weak point. The only difficulty is that it moves slightly because it does not have defenses to be indestructible like other bosses.
+The turrets are endless, if they are destroyed they will appear after approximately 6 seconds.
+
+This boss has only one type of attack, a kind of laser that begins to form in the mouth, then goes off to the left side of the screen to finally divide into 8 missiles that go in a straight line to all directions. It is accompanied by 12 turrets that fire from time to time missiles that pursue your position and are the real difficulty of the level. By defeating him they will give us 5000 points. (60 normal hits)
+
+![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss1/spawn.gif)
+
 
 # Gameplay:
 
