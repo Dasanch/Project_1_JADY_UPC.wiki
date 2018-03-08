@@ -1,6 +1,4 @@
-_- Audio (10%):_
-
-_- Music: List of each music track with a screenshot of the area where it plays (use ogg format)._ //WORK IN PROGRESS//
+##Music: 
 
 **[01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)**
 
@@ -94,15 +92,16 @@ JACK TO THE METRO [STAGE 1]:
 
 ![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
 
+_- FX: List of effects that the game use and the events that fire them (use wav format)._
+
+
+_- Individual links to all the files in wav and ogg format_
+
+## Sources
+
 http://snk.wikia.com/wiki/Fatal_Fury:_King_of_Fighters/Last_Resort_Soundtrack
 http://vgmrips.net/packs/pack/last-resort-snk-neo-geo
 https://downloads.khinsider.com/game-soundtracks/album/last-resort
-
-//WORK IN PROGRESS//
-
-_- FX: List of effects that the game use and the events that fire them (use wav format)._
 https://www.youtube.com/watch?v=8I5TmNHP7mQ&feature=youtu.be
-
-_- Individual links to all the files in wav and ogg format_
 
 [Return to home](Home)
