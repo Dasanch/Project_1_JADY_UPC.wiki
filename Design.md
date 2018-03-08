@@ -124,8 +124,9 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 - Boss:
 
-(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
-
+We are facing a giant robot that falls directly from the sky. We can only see his feet and what appears to be his chest. In the knee is its weak point, a mechanical eye. Under the eye it has a hatch that, after being opened, shoots us with remote-controlled missiles. In addition, it also shoots us mini-bombs. These come from a mini-space ship that the robot pulls out of the chest. This mini-ship launches mini-bombs from the highest point falling to the ground describing a slight parabola. The monster also shoots from the eye a flash that will destroy us.
+If we do a certain amount of damage we will break his legs, completing the first phase.
+Now the robot levitates and moves to the left, throwing everything in its path. Once he reaches the end, and after attacking us with his weapons and without turning, he goes back. In this phase his weak point, the eye, is in his face, hiding and showing intermittently. From the chest it launches a projectile, in a straight line above the ground, which leaves in its wake 5 static circles that turn and turn into ascending bullets. The guided missiles are now fired from the shoulder of the front. In addition, from the back of the shoulder, when it goes back, shoots blue circles that seems  shurikens. Any attack received or minimal contact with it will destroy us.
 ## Level 4
 
 - Level breakdown:
