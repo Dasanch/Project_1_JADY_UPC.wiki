@@ -1,4 +1,4 @@
-##Music: 
+## Music
 
 **[01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)**
 
