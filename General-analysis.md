@@ -1,5 +1,5 @@
 
-| [Return to home](Home)|
+| [Return to home](Home) |
 ------------------------
 ## Page index
 > [Genre](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#genre)
