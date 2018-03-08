@@ -39,7 +39,7 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 ## Technical profile
 ### Neo-Geo AES
-The game console uses a joystick control and contains the same four-button layout of the gaming machine.
+It has two inputs for controls, which use a joystick and the same 4 buttons as an arcade machine.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/800px-Neo-Geo-AES-Controller-FL.jpg" width=" 320 " height="192" />
 
