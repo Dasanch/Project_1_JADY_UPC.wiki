@@ -96,8 +96,8 @@ _- FX: List of effects that the game use and the events that fire them (use wav 
 
 |  |Test|
 |---| --- |
-|--- | |
-|--- |Test1 |
+| | |
+|**yyy** |Test1 |
 
 _- Individual links to all the files in wav and ogg format_
 
