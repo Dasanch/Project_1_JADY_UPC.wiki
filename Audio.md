@@ -94,9 +94,9 @@ JACK TO THE METRO [STAGE 1]:
 
 _- FX: List of effects that the game use and the events that fire them (use wav format)._
 
-|  |Test|
+|  |SFX|
 |---| --- |
-|**yyy** |Test1 |
+|**LVL/Character** |Name Linked |
 
 _- Individual links to all the files in wav and ogg format_
 
