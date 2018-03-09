@@ -38,11 +38,15 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 
 ## Technical profile
-### Neo-Geo AES
+### Neo-Geo CD
+The neo geo cd is a console that came out after the aes, to try to reduce costs. However, they are mostly similar.
+![neogeocd](http://www.retromaquinitas.com/images/retromaquinitas/Articles/Consoles/Quinta/NGCD/NGCDArticle.jpg)
+_Neo-Geo CD_
+
+### Neo-Geo AES 
 It has two inputs for controls, which use a joystick and the same 4 buttons as an arcade machine.
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/800px-Neo-Geo-AES-Controller-FL.jpg" width=" 320 " height="192" />
-
+<img src="http://www.retromaquinitas.com/images/retromaquinitas/Articles/Consoles/Cuarta/Neo%20Geo/DSC01830.JPG" width=" 320 " height="192" />
+_Neo-Geo AES_
 
 **CPU**
 
@@ -77,9 +81,10 @@ Instead, it has a single non-scrolling tilemap layer called the fixed layer. Neo
 Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 
 ### Console storage
+The Neo Geo is the first home game console to feature a removable memory card for saved games.
 Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
 
-### Neo-Geo AES
+
 
 ## History of the game
 <img align="left" width="200" height="200" src="https://www.pachinkovillage.com/news/wp-content/uploads/2015/08/snk_logo-200x200.png">
