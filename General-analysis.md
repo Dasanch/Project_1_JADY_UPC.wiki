@@ -39,13 +39,20 @@ Neo Geo, the most expensive console in history, the "console for the rich". Thes
 
 ## Technical profile
 ### Neo-Geo CD
-The neo geo cd is a console that came out after the aes, to try to reduce costs. However, they are mostly similar.
+The neo geo cd is a console that came out after the AES, to try to reduce costs. However, they are mostly similar.
+
 ![neogeocd](http://www.retromaquinitas.com/images/retromaquinitas/Articles/Consoles/Quinta/NGCD/NGCDArticle.jpg)
 _Neo-Geo CD_
 
+### Some differences
+* It has a CD reading format.
+* The Neo-Geo CD replaces the Memory Card of the AES with an internal memory to the console itself.
+* The "old stick" arcade command was replaced by a PAD much more similar to the extended Mega Drive and Super Nintendo. However, the Neo-Geo CD PAD joystick is especially convenient, and only repeated in the Neo-Geo Pocket. And the Old Stick can be connected equally.
+
 ### Neo-Geo AES 
 It has two inputs for controls, which use a joystick and the same 4 buttons as an arcade machine.
-<img src="http://www.retromaquinitas.com/images/retromaquinitas/Articles/Consoles/Cuarta/Neo%20Geo/DSC01830.JPG" width=" 320 " height="192" />
+
+![neogeoaes](http://www.retromaquinitas.com/images/retromaquinitas/Articles/Consoles/Cuarta/Neo%20Geo/DSC01830.JPG)
 _Neo-Geo AES_
 
 **CPU**
