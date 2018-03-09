@@ -93,10 +93,12 @@ JACK TO THE METRO [STAGE 1]:
 ![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
 
 _- FX: List of effects that the game use and the events that fire them (use wav format)._
+
 |  |Test|
 |---| --- |
 |--- | |
 |--- |Test1 |
+
 _- Individual links to all the files in wav and ogg format_
 
 ## Sources
