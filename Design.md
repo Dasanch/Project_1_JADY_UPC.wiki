@@ -71,8 +71,8 @@ In order of appearance.
 | :---: | --- | --- | --- | --- | --- |
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
-| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | - | 5 |
-| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | 5 |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship just above the spawn | 5 |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | It is inside the ship. | 5 |
 
 ## Destructible elements
 
