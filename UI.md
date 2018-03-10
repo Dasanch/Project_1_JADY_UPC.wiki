@@ -10,19 +10,20 @@ The game has the following menus;
 
 - READY SCREEN
 ![ReadyScreen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/ReadyScreen.PNG)
-- CONTINUE SCREEN
 
+- CONTINUE SCREEN
+![continuscreen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/ContinueScreen.PNG?raw=true)
 - GAME OVER SCREEN
 
 - HIGHSCORES SCREEN
 
-All this screens transition betwen each other in the follwing way:
+All this screens transition between each other in the following way:
 
-In the tiltle screen, pressing any the start button having inserted credits will bring the player to the game screen.
-In the game screeen, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
-In the game screeen, in two player mode, if both reach die with 0 lives, the game will transition to the continue screen.
+In the title screen, pressing the start button having inserted credits will bring the player to the game screen.
+In the game screen, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
+In the game screen, in two player mode, if both reaches die with 0 lives, the game will transition to the continue screen.
 If the timer on the continue screen runs out, it will transition to the game over screen.
-After some seconds, it will transition to the highscores screen.
+After some seconds, it will transition to the high scores screen.
 
 (Diagram)
 
