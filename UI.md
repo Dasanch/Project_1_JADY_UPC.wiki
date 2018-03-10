@@ -9,7 +9,7 @@ The game has the following menus;
 - GAME SCREEN
 
 - READY SCREEN
-
+![ReadyScreen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/ReadyScreen.PNG)
 - CONTINUE SCREEN
 
 - GAME OVER SCREEN
