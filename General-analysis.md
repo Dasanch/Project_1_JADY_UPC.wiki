@@ -20,12 +20,11 @@
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
 ## Similar games
-Last Resort's gameplay was heavily inspired by R-Type and its system of pod attached to the player's ship. As Last Resort, it is a side scrolling shoot-em-up arcade game produced by Irem in 1987. The player controls a space fighter named the R-9 to defend humanity against a mysterious powerful alien life-form, "Bydo".
-During the game, the player can obtain an auxiliary device called a Force. This resembles a glowing orange ball can be attached to the front or back of the player's spacecraft or detached to fly freely, the Force has a secondary use as a shield; it is completely indestructible and can block most things fired at it, as well as damage or destroy enemies on contact. This Force is just the same as the pod of Last Resort. 
+Last Resort's gameplay was heavily inspired by R-Type. That as Last Resort, it is a side scrolling shoot-em-up arcade game produced by Irem in 1987. The player controls a space fighter named the R-9 to, also, defend humanity against a mysterious powerful alien life-form, "Bydo".  During the game, the player can obtain a ball ,which can be attached to the front or back of the player's spacecraft or detached to fly freely or used as a shield,  this mechanism was clearly implemented in Last resort.
 
 ![R-Type](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_wii_u_7/H2x1_WiiUVC_RType_image1600w.jpg)
 
-But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter  and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
+But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
 <p align="center">
 <img src="https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg" width="500" height="664" />
 </p>
