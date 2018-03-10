@@ -41,7 +41,7 @@ In order of appearance.
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | Appears from the background. It is placed on the ground to the right, then placed to the left and in the center; Repeat this cycle until you reach the boss of Level III. It shoots you shoot red rays.  | 3 |
 | ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy23.png) | Boss lvl 3  | ?  | ?  | [Description of the boss in the level 3 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-3)  |  3  |
 | ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy24.png) | Walking Dropper  | 1  | 100  | After being a while walking, it jumps until reaching the ceiling and fly away. | 4 |
-| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy25.png) | Enemy 25  | 1  | 200 | ?  | 4 |
+| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy25.png) | Enemy 25  | 1  | 200 | It moves from one side to the other and from time to time shoots three orange balls describing a bow.  | 4 |
 | ![Enemy26](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy26.png) | Shell  | ?  | ?  | ?  | 4 |
 | ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy27.png) | Enemy 27  | ?  | ?  | In level 4 they appear in groups, rotating around a ball.  | 4 |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | - | This ball which the ball turrets orbit around. | 4 |
