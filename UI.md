@@ -42,9 +42,9 @@ The HUD has the following parts:
 
 If there isn't a player 2, a "Insert coin" message will appear blinking, instead of the player 2 score and lives.
 
-6- Player's 1 power indicator. It fills as the shooting button for the player 1 is held.
+6- Player's 1 power indicator. It fills as the shooting button for the player 1 is held. When its maxed out, letting go that button will trow the player's 1 unit.
 
-7- Player's 2 power indicator. It fills as the shooting button for the player 2 is held.
+7- Player's 2 power indicator. It fills as the shooting button for the player 2 is held. When its maxed out, letting go that button will trow the player's 2 unit.
 
 8- Number of credits remaining.
 
