@@ -3,8 +3,9 @@
 The game has the following menus;
 
 - TITLE SCREEN
+
 ![NEOGEO Screen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/Neo-Geo.PNG?raw=true)
-![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/Captura.PNG?raw=true)
+![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/LastResortTitle.PNG?raw=true)
 
 - GAME SCREEN
 
