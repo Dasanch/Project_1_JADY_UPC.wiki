@@ -38,7 +38,7 @@ In order of appearance.
 | ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | 1  | 100  | It moves describing a harmonic movement with a small amplitude. | 3, 4, 5 |
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | 5  | 200  | It is a turret that goes on top of a ship and shoots small orange balls.  | 3 |
 | ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | 2  | 200  | They take off from the ground and go towards you while they release small orange balls.  | 3 |
-| ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | ?  | 3 |
+| ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | Appears from the background. It is placed on the ground to the right, then placed to the left and in the center; Repeat this cycle until you reach the boss of Level III. It shoots you shoot red rays.  | 3 |
 | ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy23.png) | Boss lvl 3  | ?  | ?  | You start shooting its legs. When you destroy them, the torso goes down and you can shoot to his eye.  |  3  |
 | ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy24.png) | Walking Dropper  | ?  | ?  | ?  | 4 |
 | ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy25.png) | Enemy 25  | ?  | ?  | ?  | 4 |
