@@ -96,9 +96,6 @@ In order of appearance.
 
 ## Level 1
 
-- Level breakdown:
-
-(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
 
 - Collision layout:
 
@@ -128,9 +125,6 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 ## Level 2
 
-- Level breakdown:
-
-(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
 
 - Collision layout:
 
@@ -145,9 +139,6 @@ If the player collides with the boss it automatically dies.
 
 ## Level 3
 
-- Level breakdown:
-
-(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
 
 - Collision layout:
 
@@ -176,9 +167,7 @@ In addition, from the back of the shoulder, when it goes back, shoots blue circl
 
 ## Level 4
 
-- Level breakdown:
 
-(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
 
 - Collision layout:
 
@@ -188,9 +177,7 @@ In addition, from the back of the shoulder, when it goes back, shoots blue circl
 
 ## Level 5
 
-- Level breakdown:
 
-(Analysis of each section of the level: which enemies appear, when, how many... which powerups they drop...)
 
 - Collision layout:
 
