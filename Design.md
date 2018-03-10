@@ -58,7 +58,7 @@ In order of appearance.
 | ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | It leaves the ship and chase you as it's shooting. | 5 |
 | ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | 2 | 200  | They leave the back of the ship and move horizontally. | 5 |
 | ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
-| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | ?  | 5 |
+| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from above and moves diagonally.  | 5 |
 | ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally.  | 5 |
 | ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
 | ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | 10  | 300  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
