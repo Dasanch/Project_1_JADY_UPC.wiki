@@ -70,8 +70,8 @@ In order of appearance.
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | 2 |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - |  | 3 |
-| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can destroy it also from inside. | 5 |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |
 
 ## Destructible elements
