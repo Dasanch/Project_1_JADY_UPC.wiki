@@ -173,7 +173,18 @@ In addition, from the back of the shoulder, when it goes back, shoots blue circl
 
 - Boss:
 
-(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
+In this case, the boss will appear in its closed form in the center of the screen and immediately begin to follow us. This enemy has a pattern that is constantly repeated. To defeat it we must destroy the two green hemispheres that it has on each side.
+
+![Boss 5 shapes](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss1/main%20attack.gif?raw=true)
+
+Its shape varies in this pattern. First it is closed and while it is closed, he will begin to follow us and is immune to attacks. Then, he opens occupying the entire height of the room and the two hemispheres that have both sides (which are his weak point) change height according to the position of our ship. Finally it returns to its closed form and the cycle is repeated.
+
+Attacks also have their pattern when the boss's form is open. The first attack is always balls that will start to chase us. The amount of balls depends on how many cannons he has on the side of our ship. For example, if we are on the right side and there is only one cannon, only one ball will be fired. These cannons are regenerated from 0 to 4 in each pattern cycle.
+
+The second is random between two types of attacks that come out of their weak points. He can shoot us at once 5 small scattered bullets or 2 large horizontal shots.
+
+Out of the pattern, regardless of whether it form is closed or open, he will throw us 6 balls, 3 up and 3 down, which disappear quickly and have random direction and sense.
+
 
 ## Level 5
 
