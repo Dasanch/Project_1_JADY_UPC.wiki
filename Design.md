@@ -62,7 +62,7 @@ The images are just a reference to better explain which element are we refering 
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | - | This ball which the ball turrets orbit around. | - |
 | ![Front ship part](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship part | - | - | - | - |
-| ![Ship ceiling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ceiling.png) | Ship ceiling | - | - | - | - |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | - | - | - | 5 |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | - |
 | ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | - |
 
