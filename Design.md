@@ -51,8 +51,8 @@ In order of appearance.
 | ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | 12  | 300  | It shoot 3 balls. If you destroy all the turrets,that are attached at the spaceship, that part of the ship will fall.  | 5 |
 | ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship turret| - | 300 | Shoots 4 balls. | 5 |
 | ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | 15  | 300  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | 7  | 300  | ?  | 5 |
-| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | 3  | 200  | ?  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | 7  | 300  | They can shoot or lasers or a small orange ball. They are attached to the walls.  | 5 |
+| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | 3  | 200  | They move from one side to the other shooting balls.  | 5 |
 | ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | 200  | ?  | 5 |
 | ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | 500 | ?  | 5 |
 | ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | ?  | 5 |
