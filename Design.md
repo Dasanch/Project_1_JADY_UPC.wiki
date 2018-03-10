@@ -46,7 +46,7 @@ In order of appearance.
 | ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy27.png) | Enemy 27  | ?  | 200 |This enemy appears in group of 8, rotating around a ball and shooting rays.  | 4 |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | 1000 | This is the ball which the enemies 27 orbit around. | 4 |
 | ![Enemy28](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy28.png) | Slasher  | ?  | ?  | ?  | 4 |
-| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy29.png) | Big slasher  | ?  | ?  | ?  | 4 |
+| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy29.png) | Big slasher  | ?  | ?  | It moves by a rail. It is on the ground or on the roof, it shoots rays. And its weak point is the crystal part.  | 4 |
 | ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy30.png) | Boss lvl 4  | ?  | ?  | ?  | 4 |
 | ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | ?  | ?  | If you destroy all the turrets, that part of the ship will deatach from the spaceship and fall.  | 5 |
 | ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship turret| - | - | - | 5 |
