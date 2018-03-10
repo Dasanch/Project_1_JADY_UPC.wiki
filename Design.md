@@ -24,7 +24,7 @@ The images are just a reference to better explain which element are we refering 
 | ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Boss lvl 1  | ?  | 5000  | [Description of the boss in the level 1 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-1) | 1 |
 | ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy09.png)| Shielded UFO Rider  | ?  | 300  | It appears on the right and chases you.  |  1, 2, 3, 4, 5  |
 | ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy10.png) | Enemy 10  | 1  | 100  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  | 2 |
-| ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy11.png) | Enemy 11  | ?  | ?  | In level 2 they appear from a spawn which can be destroyed.  | 2 |
+| ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy11.png) | Enemy 11  | 1  | 100  | In level 2 they appear from a spawn which can be destroyed.  | 2 |
 | ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy12.png) | Worm  | ?  | ?  | ?  | 2 |
 | ![Enemy13](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy13.png) | Enemy 13  | ?  | ?  | ?  | 2 |
 | ![Enemy14](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy14.png) | Turret  | ?  | ?  | ?  | 2 |
