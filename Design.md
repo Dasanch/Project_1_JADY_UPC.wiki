@@ -9,6 +9,7 @@ The history of Last Resort takes us to a distant future, where humanity has made
 We've created reference names for each element, as the real names aren't public.
 The hitpoints have been calculated without any powerups or unit.
 The images are just a reference to better explain which element are we refering to. They aren't in the original size.
+If you collide with an enemy or a spawn, you'll die.
 
 ## Enemies & enemy spawns:
 
