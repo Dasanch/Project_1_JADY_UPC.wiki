@@ -26,7 +26,6 @@ In order of appearance.
 | ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Boss lvl 1  | ?  | 5000  | [Description of the boss in the level 1 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-1) | 1 |
 | ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy09.png)| Shielded UFO Rider  | ?  | 300  | It appears on the right and chases you.  |  1, 2, 3, 4, 5  |
 | ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy10.png) | Enemy 10  | 1  | 100  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  | 2 |
-| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
 | ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy11.png) | Enemy 11  | 1  | 100  | In level 2 they appear from a spawn which can be destroyed.  | 2 |
 | ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy12.png) | Worm  | ?  | 1000  | It appears from the water, and it moves slowly towards you. Sometimes it stays still for later charge you.  | 2 |
 | ![Enemy13](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy13.png) | Enemy 13  | 2  | 300  | It's like a floating barrels that oscillate slightly in the same place, from this come out a person who fires fire.  | 2 |
@@ -34,7 +33,6 @@ In order of appearance.
 | ![Enemy15](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy15.png) | Enemy 15  | ?  | ?  | They can be on the floor or on the ceiling. They move in the x axis and shoot missiles.  | 2, 3 |
 | ![Enemy16](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy16.png) | Assist boss lvl 2  | ?  | ?  | They pass momentarily in front of you, before getting to the sides of the lvl 2 boss. | 2 |
 | ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Boss lvl 2  | ?  | ?  | ?  | 2 |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
 | ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | ?  | ?  | ?  | 3 |
 | ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | ?  | ?  | ?  | 3, 4, 5 |
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  | 3 |
@@ -64,9 +62,16 @@ In order of appearance.
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? | 5 |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | - | This ball which the ball turrets orbit around. | - |
 | ![Front ship part](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship part | - | - | - | - |
+| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | - |
+
+## Spawns
+
+| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| :---: | --- | --- | --- | --- | --- |
+| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
 | ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | - | - | - | 5 |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | - |
-| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | - |
 
 ## Destructible elements
 
