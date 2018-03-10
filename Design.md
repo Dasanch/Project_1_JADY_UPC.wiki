@@ -72,6 +72,20 @@ There are some elements which can be destroyed but don't attack you, either by m
 | ![]() | Spawn armored enemy | - | - | - | - |
 | ![]() | Missile launcher | - | - | - | - |
 
+## Destructible elements
+
+There are some elements which can be destroyed but don't attack you, either by moving towards you or shooting at you. However if you touch one of them you'll get killed.
+
+| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| :---: | --- | --- | --- | --- | --- |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Car | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png)| Spawn enemy 11 | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Spawn jumping mech | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Front ship part | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Ship ceiling | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Spawn armored enemy | - | - | - | - |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Missile launcher | - | - | - | - |
+
 ## Powerups:
 
 | Image | Reference name  | Description | Appears in levels |
