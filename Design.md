@@ -177,7 +177,7 @@ In this case, the boss will appear in its closed form in the center of the scree
 
 Its shape varies in this pattern. First it is closed and while it is closed, he will begin to follow us and is immune to attacks. Then, he opens occupying the entire height of the room and the two hemispheres that have both sides (which are his weak point) change height according to the position of our ship. Finally it returns to its closed form and the cycle is repeated.
 
-![Boss 5 shapes](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/boss_4.png?raw=true)
+![Boss 4 shapes](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/boss_4.png?raw=true)
 
 Attacks also have their pattern when the boss's form is open. The first attack is always balls that will start to chase us. The amount of balls depends on how many cannons he has on the side of our ship. For example, if we are on the right side and there is only one cannon, only one ball will be fired. These cannons are regenerated from 0 to 4 in each pattern cycle.
 
@@ -208,7 +208,7 @@ The turrets are endless, if they are destroyed they will appear after approximat
 
 This boss has only one type of attack, a kind of laser that begins to form in the mouth, then goes off to the left side of the screen to finally divide into 8 missiles that go in a straight line to all directions. It is accompanied by 12 turrets that fire from time to time missiles that pursue your position and are the real difficulty of the level. By defeating him they will give us 5000 points. (60 normal hits)
 
-![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignGIFS/boss5.gif?raw=true)
+![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss5/boss5.gif?raw=true)
 
 
 # Gameplay:
