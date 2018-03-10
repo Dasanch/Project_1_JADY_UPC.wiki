@@ -15,7 +15,7 @@ The images are just a reference to better explain which element are we refering 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
 | ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen. It does not shot.| 1, 2 |
-| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Middle boss lvl 1  | ?  | ?  | It starts at the center of the screen, moves slowly downwards, it goes back to the center and moves slowly upwards and if you do not destroy it, goes back to the center to leave to the left.  | 1 |
+| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Middle boss lvl 1  | ?  | ?  | It starts at the center of the screen, moves slowly downwards, goes back to the center and moves slowly upwards and if you do not destroy it, goes back to the center to leave to the left.  | 1 |
 | ![Enemy03](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy03.png)| Oscilatory  | ?  | ?  | ?  |  1, 2, 4, 5 |
 | ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy04.png)| Dropper  | 1  | ?  | They drop a powerup. | 1, 2, 3, 4, 5 |
 | ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy05.png)| UFO Rider  | 1  | ?  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, 3, 4, 5 |
