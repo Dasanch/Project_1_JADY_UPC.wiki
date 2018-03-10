@@ -33,7 +33,7 @@ In order of appearance.
 | ![Enemy14](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy14.png) | Turret  | 7  | 200  | It is a turret that could be attached to the ceiling or the ground and it shoots you small orange balls. | 2 |
 | ![Enemy15](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy15.png) | Enemy 15  | 17 | 500 | They can be on the floor or on the ceiling. They move in the x axis and shoot missiles.  | 2, 3 |
 | ![Enemy16](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy16.png) | Assist boss lvl 2  | ?  | ?  | They pass momentarily in front of you, before getting to the sides of the lvl 2 boss. | 2 |
-| ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Boss lvl 2  | ?  | ?  | ?  | 2 |
+| ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Boss lvl 2  | ?  | ?  | [Description of the boss in the level 2 description](fwhbhf)  | 2 |
 | ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | ?  | ?  | ?  | 3 |
 | ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | ?  | ?  | ?  | 3, 4, 5 |
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  | 3 |
