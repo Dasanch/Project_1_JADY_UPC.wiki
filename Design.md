@@ -50,20 +50,20 @@ In order of appearance.
 | ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy30.png) | Boss lvl 4  | ?  | ?  | [Description of the boss in the level 4 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-4)  | 4 |
 | ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | 12  | 300  | It shoot 3 balls. If you destroy all the turrets,that are attached at the spaceship, that part of the ship will fall.  | 5 |
 | ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship turret| - | 300 | Shoots 4 balls. | 5 |
-| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | ?  | ?  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | ?  | ?  | ?  | 5 |
-| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | ?  | ?  | ?  | 5 |
-| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | ?  | ?  | 5 |
-| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | ?  | ?  | 5 |
-| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | ?  | ?  | ?  | 5 |
-| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | ?  | ?  | ?  | 5 |
-| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | 5 |
-| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | ?  | ?  | ?  | 5 |
-| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | ?  | ?  | ?  | 5 |
-| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | ?  | ?  | 5 |
-| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | ?  | ?  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
-| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | ?  | ?  | ? | 5 |
-| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? | 5 |
+| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | 15  | 300  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | 7  | 300  | ?  | 5 |
+| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | 3  | 200  | ?  | 5 |
+| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | 200  | ?  | 5 |
+| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | 500 | ?  | 5 |
+| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | ?  | 5 |
+| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | ?  | 2  | 200  | 5 |
+| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
+| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | ?  | 5 |
+| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | 1  | 100 | ?  | 5 |
+| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | 100  | ?  | 5 |
+| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | 10  | 300  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | 3  | 200  | ? | 5 |
+| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | 3000 | 5 |
 
 ## Spawns
 
