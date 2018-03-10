@@ -14,7 +14,7 @@ The images are just a reference to better explain which element are we refering 
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen. It does not shot. You die with one hit| 1, 2 |
+| ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen. It does not shot. | 1, 2 |
 | ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy02.png)| Middle boss lvl 1  | ?  | ?  | It begins in the middle above, then moves to the center, goes under, returns to the center, at this point it drops 4 rotating balls that aimed you and returns to its initial position. Returns to the center here disappear the balls, and when he is leaving to the left it drops another 4 rotating balls, and when it dispares the balls also do.  | 1 |
 | ![Enemy03](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy03.png)| Oscilatory  | ?  | ?  | This enemy moves by describing a simple harmonic movement, starting on the right and ending on the left. The type of attack is physical.  |  1, 2, 4, 5 |
 | ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy04.png)| Dropper  | 1  | ?  | They drop a powerup. | 1, 2, 3, 4, 5 |
