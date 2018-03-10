@@ -58,14 +58,6 @@ The images are just a reference to better explain which element are we refering 
 | ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | ?  | ?  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | ?  | ?  | ? | 5 |
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? | 5 |
-
-## Destructible elements
-
-There are some elements which can be destroyed but don't attack you, either by moving towards you or shooting at you. However if you touch one of them you'll get killed.
-
-| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
-| :---: | --- | --- | --- | --- | --- |
-| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | - | - | - | - |
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | - | This ball which the ball turrets orbit around. | - |
@@ -73,6 +65,15 @@ There are some elements which can be destroyed but don't attack you, either by m
 | ![Ship ceiling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ceiling.png) | Ship ceiling | - | - | - | - |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | - |
 | ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | - |
+
+## Destructible elements
+
+There is an element that can be destroyed but can't kill you.
+
+| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| :---: | --- | --- | --- | --- | --- |
+| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | - | - | - | - |
+
 
 ## Powerups:
 
