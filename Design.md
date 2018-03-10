@@ -64,13 +64,13 @@ The images are just a reference to better explain which element are we refering 
 There are some elements which can be destroyed but don't attack you, either by moving towards you or shooting at you. However if you touch one of them you'll get killed.
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![]() | Car | - | - | - | - |
-| ![]() | Spawn enemy 11 | - | - | - | - |
-| ![]() | Spawn jumping mech | - | - | - | - |
-| ![]() | Front ship part | - | - | - | - |
-| ![]() | Ship ceiling | - | - | - | - |
-| ![]() | Spawn armored enemy | - | - | - | - |
-| ![]() | Missile launcher | - | - | - | - |
+| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | - | - | They can be in different colors. | - |
+| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png) | Spawn enemy 11 | - | - | - | - |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
+| ![Front ship part](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship part | - | - | - | - |
+| ![Ship ceiling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ceiling.png) | Ship ceiling | - | - | - | - |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | - |
+| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | - | - | - | - |
 
 ## Destructible elements
 
