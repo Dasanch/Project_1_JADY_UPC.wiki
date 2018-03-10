@@ -20,7 +20,7 @@ The images are just a reference to better explain which element are we refering 
 | ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy04.png)| Dropper  | 1  | 100  | They drop a powerup. | 1, 2, 3, 4, 5 |
 | ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy05.png)| UFO Rider  | 1  | 100  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, 3, 4, 5 |
 | ![Enemy06](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy06.png)| Tank  | ?  | 2000  | The tank appears in the tunnel after a series of 7 Oscilatory. Then he chases you to the end of the street shooting two types of bullets.  | 1 |
-| ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy07.png)| Bee  | ?  | ?  | In level 4 they start dropping bombs.  |  1, 2, 3, 4, 5  |
+| ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy07.png)| Bee  | ?  | 300 | In level 4 they start dropping bombs.  |  1, 2, 3, 4, 5  |
 | ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy08.png)| Boss lvl 1  | ?  | ?  | ?  | 1 |
 | ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy09.png)| Shielded UFO Rider  | ?  | ?  | ?  |  1, 3, 4, 5 (Check if it doesn't appear on the lvl 2 boss fight)  |
 | ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy10.png) | Enemy 10  | ?  | ?  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  | 2 |
