@@ -87,9 +87,7 @@ Instead, it has a single non-scrolling tilemap layer called the fixed layer. Neo
 Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 
 ### Console storage
-The Neo Geo is the first home game console to feature a removable memory card for saved games.
-Removable memory card: 2KB or 68-pin JEIDA.  Any 68-pin memory that fits the JEIDA ver. 3 spec will work.
-
+The Neo Geo is the first home game console to feature a removable memory card for saved games, the memory card could be a 2KB card or a 68-pin JEIDA.
 
 
 ## History of the game
