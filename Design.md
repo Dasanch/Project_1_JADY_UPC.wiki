@@ -35,7 +35,7 @@ In order of appearance.
 | ![Enemy16](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy16.png) | Assist boss lvl 2  | ?  | ?  | They pass momentarily in front of you, before getting to the sides of the lvl 2 boss. | 2 |
 | ![Enemy17](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy17.png) | Boss lvl 2  | ?  | ?  | [Description of the boss in the level 2 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-2)  | 2 |
 | ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | 1  | 100  | ?  | 3 |
-| ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | 1  | 100  | They move describing a harmonic movement with a small maximum.  | 3, 4, 5 |
+| ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | 1  | 100  | It moves describing a harmonic movement with a small amplitude. | 3, 4, 5 |
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | ?  | ?  | ?  | 3 |
 | ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | ?  | ?  | ?  | 3 |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | ?  | 3 |
