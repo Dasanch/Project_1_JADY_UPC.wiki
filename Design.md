@@ -55,7 +55,7 @@ In order of appearance.
 | ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | 3  | 200  | They move from one side to the other shooting balls.  | 5 |
 | ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | 200  | They move in an arc while shooting lasers.  | 5 |
 | ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | 500 | It is attached to the back of the ship, is moving slightly from right to left. Shoots 4 bullets.  | 5 |
-| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | ?  | 5 |
+| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | It leaves the ship and chase you as it's shooting. | 5 |
 | ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | ?  | 2  | 200  | 5 |
 | ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
 | ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | ?  | 5 |
