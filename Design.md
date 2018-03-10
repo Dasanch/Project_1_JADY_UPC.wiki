@@ -37,7 +37,7 @@ In order of appearance.
 | ![Enemy18](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy18.png) | Jumping mech  | 1  | 100  | It comes out below a jump and chases you while it shoots red rays  | 3 |
 | ![Enemy19](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy19.png) | Bats  | 1  | 100  | It moves describing a harmonic movement with a small amplitude. | 3, 4, 5 |
 | ![Enemy20](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy20.png) | Ship turret  | 5  | 200  | It is a turret that goes on top of a ship and shoots small orange balls.  | 3 |
-| ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | ?  | ?  | ?  | 3 |
+| ![Enemy21](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy21.png) | Enemy 21  | 2  | 200  | They take off from the ground and go towards you while they release small orange balls.  | 3 |
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | ?  | 3 |
 | ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy23.png) | Boss lvl 3  | ?  | ?  | You start shooting its legs. When you destroy them, the torso goes down and you can shoot to his eye.  |  3  |
 | ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy24.png) | Walking Dropper  | ?  | ?  | ?  | 4 |
