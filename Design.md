@@ -67,7 +67,7 @@ In order of appearance.
 
 ## Spawns
 
-| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| Image | Reference name  | Hit points | Score value | Enemy they spawn | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | 2 |
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |
