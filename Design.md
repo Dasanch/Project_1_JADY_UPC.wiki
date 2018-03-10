@@ -59,6 +59,19 @@ The images are just a reference to better explain which element are we refering 
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | ?  | ?  | ? | 5 |
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | ? | 5 |
 
+## Destructible elements
+
+There are some elements which can be destroyed but don't attack you, either by moving towards you or shooting at you. However if you touch one of them you'll get killed.
+| Image | Reference name  | Hit points | Score value | Description | Appears in levels |
+| :---: | --- | --- | --- | --- | --- |
+| ![]() | Car | - | - | - | - |
+| ![]() | Spawn enemy 11 | - | - | - | - |
+| ![]() | Spawn jumping mech | - | - | - | - |
+| ![]() | Front ship part | - | - | - | - |
+| ![]() | Ship ceiling | - | - | - | - |
+| ![]() | Spawn armored enemy | - | - | - | - |
+| ![]() | Missile launcher | - | - | - | - |
+
 ## Powerups:
 
 | Image | Reference name  | Description | Appears in levels |
