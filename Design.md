@@ -138,7 +138,10 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 The enemy is composed of 3 ships, the main one and two secondaries located at the top and bottom of the screen. These ships are joined to the main one by energy beams which change their position according to the movements of each ship.
 Its weak point is a red sphere hidden in a hatch in the front of the main structure. The sphere comes out and turns back from time to time, it also has a flamethrower that when is activated fills part of the screen with fire and vanishes after a while. At the top and bottom of the central ship, the boss has a cannon that fires a green laser in a wavy form. It also has a large cannon in the lower part that generates a static fireball.
-The only attack with autotarget is made by the secondaries ships which consists in a medium-green bomb that has a similar "atom form".
+The only attack with autotarget is made by the secondaries ships which consists in a medium-green bomb that looks like an atom.
+If the player impacts the boss it automatically dies.
+
+![boss2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss2/boss2.gif)
 
 ## Level 3
 
