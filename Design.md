@@ -68,7 +68,7 @@ There are some elements which can be destroyed but don't attack you, either by m
 | ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | - | - | - | - |
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | - |
-| ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Ball | - | - | This ball which the ball turrets orbit around. | - |
+| ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | - | This ball which the ball turrets orbit around. | - |
 | ![Front ship part](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship part | - | - | - | - |
 | ![Ship ceiling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ceiling.png) | Ship ceiling | - | - | - | - |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | - | - |
