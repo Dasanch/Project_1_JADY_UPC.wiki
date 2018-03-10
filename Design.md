@@ -61,7 +61,7 @@ In order of appearance.
 | ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from above and moves diagonally.  | 5 |
 | ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally.  | 5 |
 | ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
-| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | 10  | 300  | After destroying one of them, the following is activated. This is intdicated by the blue color on their weak spot. | 5 |
+| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | 3  | 200  | ? | 5 |
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | ?  | 3000 | 5 |
 
