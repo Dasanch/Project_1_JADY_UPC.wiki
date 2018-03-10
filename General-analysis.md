@@ -47,7 +47,7 @@ _Neo-Geo CD_
 * It has a CD reading format.
 * The Neo-Geo CD replaces the Memory Card of the AES with an internal memory to the console itself.
 * The "old stick" arcade command was replaced by a PAD much more similar to the extended Mega Drive and Super Nintendo. However, the Neo-Geo CD PAD joystick is especially convenient, and only repeated in the Neo-Geo Pocket. And the Old Stick can be connected equally.
-
+* And obiosly the price.
 ### Neo-Geo AES 
 It has two inputs for controls, which use a joystick and the same 4 buttons as an arcade machine.
 
