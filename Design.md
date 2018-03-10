@@ -136,11 +136,9 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 - Boss:
 
-(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
-
-Enemigo compuesto por 3 naves, una principal y 2 secundarias situadas en la parte superior e inferior de la pantalla. Estas se unen a la principal mediante unos rayos de energía que varían su posición apretándose a los movimientos de cada estructura. 
-Su punto débil, una esfera roja, se encuentra oculta en la parte delantera de la nave principal. La esfera se oculta en una escotilla cada cierto tiempo, además cuenta con un lanzallamas que al activarlo llenará de fuego parte de la pantalla y se disipara al poco rato. En la parte superior e inferior de la nave central, el boss cuenta con un cañón que dispara un láser verde en forma de ~. También cuenta con un gran cañón en la parte baja que genera una bola de fuego estática (no la lanza).
-El único ataque con autotarget es el de las naves secundarias: una bomba mediana verdosa  que recuerda a la "forma de átomo".
+The enemy is composed of 3 ships, the main one and two secondaries located at the top and bottom of the screen. These ships are joined to the main one by energy beams which change their position according to the movements of each ship.
+Its weak point is a red sphere hidden in a hatch in the front of the main structure. The sphere comes out and turns back from time to time, it also has a flamethrower that when is activated fills part of the screen with fire and vanishes after a while. At the top and bottom of the central ship, the boss has a cannon that fires a green laser in a wavy form. It also has a large cannon in the lower part that generates a static fireball.
+The only attack with autotarget is made by the secondaries ships which consists in a medium-green bomb that has a similar "atom form".
 
 ## Level 3
 
