@@ -72,7 +72,7 @@ In order of appearance.
 | ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | - |
 | ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - |  | - |
 | ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can destroy it also from inside. | 5 |
-| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - |  | 5 |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | - | It is in the lower back part of the ship next to the missile luncher. | 5 |
 
 ## Destructible elements
 
@@ -80,7 +80,7 @@ In order of appearance.
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | 1 | - | There is an element that can be destroyed but can't kill you. | 1 |
+| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | 1 | 100 | There is an element that can be destroyed but can't kill you. | 1 |
 
 
 ## Powerups:
