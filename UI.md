@@ -35,7 +35,7 @@ A menu that shows pre-recorded gameplay of the game.
 
 All this screens transition between each other in the following way:
 
-![UI Transitions](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/UI2.png)
+![UI Transitions](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/UI2.png)
 
 When you start the game, you are recieved with the NEO GEO menu.
 
@@ -84,7 +84,7 @@ You can see this cinematic if you complete the game two times in a row. It shows
 
 # HUD Analysis
 
-![Last Resort HUD](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/HUD.jpg)
+![Last Resort HUD](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/HUD.jpg)
 
 The HUD has the following parts:
 
