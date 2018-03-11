@@ -1,5 +1,7 @@
 **Welcome to team JADY's wiki. Here you can find the necessary information to recreate the arcade game Last Resort.**
 
+***
+
 # Game Title:
  <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/last-resort-titre.png?raw=true" width="700" height="280" />
 _Last resort logo_
