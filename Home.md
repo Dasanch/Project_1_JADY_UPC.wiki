@@ -39,3 +39,6 @@ Last Resort game imerses us in a world where the apocalypse is approaching and w
 
 ## **Team photo**
 ![TeamPhoto](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/TeamPhoto.jpg?raw=true)
+
+|[Next page](General-analysis)|
+|---|
