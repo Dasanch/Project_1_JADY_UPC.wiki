@@ -5,24 +5,34 @@
 
 > [Spawns](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#spawns)
 
-> [ Destructible elements](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#destructible-elements)
+> [Destructible elements](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#destructible-elements)
 
 > [Powerups](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#powerupse)
 
-# Narrative structure:
+> [Level 1](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-1)
+
+> [Level 2](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-2)
+
+> [Level 3](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-3)
+
+> [Level 4](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-4)
+
+> [Level 5](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)
+
+# Narrative structure
 
 The history of Last Resort takes us to a distant future, where humanity has made a large number of technical procedures that have allowed the colonization of space. A large space station is built, but once finished, a mysterious virus infected by the central computer that controls this colony, heavily armed, and takes control of all the offensive and defensive forces of that station. In addition, its occupants have taken the side of the computer in their intention to invade the planet Earth. While humanity, aware that it faces a tough threat, launches two combat ships in order to reach the powerful computer and destroy it. Of course, before it means ending an army of invading forces that can do everything to turn them into smoky scrap.
 
 ![Gameplay](http://www.culturaneogeo.com/reviews/last%20resort/333.jpg)
 
-# Analysis of each level:
+# Analysis of each level
 
 We've created reference names for each element, as the real names aren't public.
 The hitpoints have been calculated without any powerups or unit.
 The images are just a reference to better explain which element are we refering to. They aren't in the original size.
 If you collide with an enemy or a spawn, you'll die.
 
-## Enemies & enemy spawns:
+## Enemies & enemy spawns
 
 In order of appearance.
 
