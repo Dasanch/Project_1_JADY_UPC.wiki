@@ -67,14 +67,14 @@ In contrast to previous levels, we start inside a cave with a greenish tone due 
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 ## Stage 4
-At the beginning of the level there is lava that means danger in this type of games. Each time the Cyberpunk elements are more and more exaggerated, each part of the map is metallic and they have grotesque shapes. This also happens to the enemies and as that happens the difficulty of the game increases exponentially. The style is combined with the horror at the end of the level along with the style of the boss.
+At the beginning of the level there is lava which is related to danger in this type of games. Each time the Cyberpunk elements are more and more exaggerated, each part of the map is metallic and they have grotesque shapes. This also happens to the enemies and as that happens the difficulty of the game increases exponentially. The style is combined with the horror vibes at the end of the level along with the style of the boss.
 ### Captures
 ![4-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_1.png?raw=true)
 ![4-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_2.png?raw=true)
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 ## Stage 5
-We moved to outer space and we found a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss become horrifying showing the biggest challenge of the game.
+We move to outer space and we find a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss becomes horrifying, showing the biggest challenge of the game.
 ### Captures
 ![5-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_1.png?raw=true)
 ![5-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_3.png?raw=true)
