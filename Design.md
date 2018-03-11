@@ -86,6 +86,8 @@ In order of appearance.
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It is located on the floor and ceiling of the final boss room. It fires missiles which chase you. | 5 |
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | King  | 60  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
 
+* Aproximation. These enemies are intended to be killed with powerups, therefore to be killed without them your bullets are shot so fast that some or them aren't rendered.
+
 ## Spawns
 
 These destructible elements spawn an enemy periodically.
