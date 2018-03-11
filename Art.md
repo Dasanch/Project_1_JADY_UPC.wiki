@@ -80,6 +80,10 @@ We moved to outer space and we found a giant spaceship that follows the same sty
 
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
+# **Sprites**
+
+> Check Last Resort spritesheets [here](https://github.com/Dasanch/Project_1_JADY_UPC/tree/master/Sprites)
+
 # **Sources**
 >(Spaceship) https://gamingdetritus.com/2016/08/last-resort/ 
 
