@@ -1,5 +1,4 @@
-| [Return to home](Home) |
-------------------------
+
 # **Page index**
 > [Mood analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#mood-analysis)
 
@@ -33,12 +32,12 @@ We could not find images or information about the Last Resort concept art. Howev
 
 
 ## Covers
-<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_1.jpg" width="600" height="400" />
-<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_2.jpg" width="600" height="400" />
-<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_3.png" width="600" height="400" />
+![Cover 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_1.jpg?raw=true)
+<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_2.jpg?raw=true" width="1000" height="600" />
+![Cover 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_3.png?raw=true)
 
 ## Comparison
-<img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/comparation.jpg" width="750" height="450" />
+![Comparison](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/comparation.jpg?raw=true)
 
 # **Level Art**
 
