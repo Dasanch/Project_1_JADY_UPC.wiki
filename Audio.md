@@ -112,8 +112,21 @@ JACK TO THE METRO [STAGE 1]:
 |General|[Boss turn on (Tank-Boss2)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)|
 |General|[Score](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/022.%20Score.WAV)|
 |General|[Score completed](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/023.%20Score%20completed.wav)|
-|General|[]()|
-
+|LVL1|[Iron craw](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/101.%20Iron%20craw%20(mini%20boss).wav)|
+|LVL1|[Lamella](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/102.%20Lamella.wav)|
+|LVL1|[Car explosion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/103.%20Car%20explosion.wav)|
+|LVL1|[Tank - Engine](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)|
+|LVL1|[Tank - Shot](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)|
+|LVL1|[Boss1 - Growing](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)|
+|LVL1|[Boss1 - Attack 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)|
+|LVL1|[Boss1 - Attack 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav)|
+|LVL1|[Boss1 - Attack 3 (charge)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/109.%20Boss1%20-%20Attack%203%20(charge).wav)|
+|LVL1|[Boss1 - Attack 3 (fall)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/110.%20Boss1%20-%20Attack%203%20(fall).wav)|
+|LVL1|[Boss1 - Attack 3 (explosion)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/111.%20Boss1%20-%20Attack%203%20(explosion).wav)|
+|LVL2|[]()|
+|LVL2|[]()|
+|LVL2|[]()|
+|LVL2|[]()|
 
 ## Sources
 
