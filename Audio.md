@@ -14,83 +14,83 @@ JACK TO THE METRO [STAGE 1]:
 
 ![Intro_InsertCoin](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2003/03%20Intro_InsertCoin_JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
-![JACK TO THE METRO [STAGE 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
+![JACK TO THE METRO [STAGE 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2003/03%20JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
 03:16-> Vice [BOSS 1]
 
-![VICE [BOSS 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20%20VICE%20%5BBOSS%201%5D%20_%20STAGE1.PNG)
+![VICE [BOSS 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2003/03%20%20VICE%20%5BBOSS%201%5D%20_%20STAGE1.PNG)
 
 05:00-> Stage Clear:
 
-![STAGE CLEAR 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20STAGE%20CLEAR%20STAGE1.PNG)
+![STAGE CLEAR 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2003/03%20STAGE%20CLEAR%20STAGE1.PNG)
 
-![STAGE CLEAR 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2004/03%20STAGE%20CLEAR%20STAGE2.PNG)
+![STAGE CLEAR 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2004/03%20STAGE%20CLEAR%20STAGE2.PNG)
 
-![STAGE CLEAR 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2005/03%20STAGE%20CLEAR%20STAGE3.PNG)
+![STAGE CLEAR 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2005/03%20STAGE%20CLEAR%20STAGE3.PNG)
 
-![STAGE CLEAR 4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2006/03%20STAGE%20CLEAR%20STAGE4.PNG)
+![STAGE CLEAR 4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2006/03%20STAGE%20CLEAR%20STAGE4.PNG)
 
 **[04_The Ruins of Metro [STAGE 2] ~ Tyrannical [BOSS 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/04-THE-RUINS-OF-METRO-STAGE-2-_-TYRANNICAL-BOSS-2-.ogg)**
 
-![THE RUINS OF METRO [STAGE 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2004/04%20THE%20RUINS%20OF%20METRO%20%5BSTAGE%202%5D_STGE2.PNG)
+![THE RUINS OF METRO [STAGE 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2004/04%20THE%20RUINS%20OF%20METRO%20%5BSTAGE%202%5D_STGE2.PNG)
 
 02:16-> Tyrannical [BOSS 2]:
 
-![TYRANNICAL [BOSS 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2004/04%20TYRANNICAL%20%5BBOSS%202%5D.PNG)
+![TYRANNICAL [BOSS 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2004/04%20TYRANNICAL%20%5BBOSS%202%5D.PNG)
 
 **[05_Sonar [STAGE 3] ~ Cold Machine [BOSS 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/05-SONAR-STAGE-3-_-COLD-MACHINE-BOSS-3-.ogg)**
 
-![ SONAR [STAGE 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2005/05%20SONAR%20%5BSTAGE%203%5D.PNG)
+![ SONAR [STAGE 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2005/05%20SONAR%20%5BSTAGE%203%5D.PNG)
 
 02:15-> Cold Machine [BOSS 3]:
 
-![COLD MACHINE [BOSS 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2005/05%20COLD%20MACHINE%20%5BBOSS%203%5D_STAGE3.PNG)
+![COLD MACHINE [BOSS 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2005/05%20COLD%20MACHINE%20%5BBOSS%203%5D_STAGE3.PNG)
 
 **[06_The Melting Point [STAGE 4] ~ Dusky [BOSS 4]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/06-THE-MELTING-POINT-STAGE-4-_-DUSKY-BOSS-4-.ogg)**
 
-![THE MELTING POINT [STAGE 4]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2006/06%20THE%20MELTING%20POINT%20%5BSTAGE%204%5D.PNG)
+![THE MELTING POINT [STAGE 4]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2006/06%20THE%20MELTING%20POINT%20%5BSTAGE%204%5D.PNG)
 
 02:40-> Dusky [BOSS 4]:
 
-![[BOSS 4]_STAGE4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2006/06%20%5BBOSS%204%5D_STAGE4.PNG)
+![[BOSS 4]_STAGE4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2006/06%20%5BBOSS%204%5D_STAGE4.PNG)
 
 **[07_Don't Touch Me Baby [STAGE 5-1] ~ Fear [STAGE 5-2] ~ Legend of King [BOSS 5]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/07-DON-T-TOUCH-ME-BABY-STAGE-5-1-_-FEAR-STAGE-5-2-_-LEGE.ogg)**
 
-![DON'T TOUCH ME BABY [STAGE 5-1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2007/07%20DON'T%20TOUCH%20ME%20BABY%20%5BSTAGE%205-1%5D.PNG)
+![DON'T TOUCH ME BABY [STAGE 5-1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2007/07%20DON'T%20TOUCH%20ME%20BABY%20%5BSTAGE%205-1%5D.PNG)
 
 02:38-> FEAR [STAGE 5-2]:
 
-![FEAR [STAGE 5-2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2007/07%20FEAR%20%5BSTAGE%205-2%5D.PNG)
+![FEAR [STAGE 5-2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2007/07%20FEAR%20%5BSTAGE%205-2%5D.PNG)
 
 03:39-> Legend of King [BOSS 5]:
 
-![LEGEND OF KING [BOSS 5] ](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2007/07%20LEGEND%20OF%20KING%20%5BBOSS%205%5D%20STAGE5.PNG)
+![LEGEND OF KING [BOSS 5] ](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2007/07%20LEGEND%20OF%20KING%20%5BBOSS%205%5D%20STAGE5.PNG)
 
 **[08_The Sunset Sky Part II [LAST STAGE CLEAR ~ ENDING]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/08-THE-SUNSET-SKY-PART-II-LAST-STAGE-CLEAR-_-ENDING-.ogg)**
 
-![LAST STAGE CLEAR](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_until0_006.PNG)
+![LAST STAGE CLEAR](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_until0_006.PNG)
 
 00:06-> LAST STAGE CLEAR; CONGRATS WORDS:
 
-![LAST STAGE CLEAR WORDS](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_until0_006_2ndgame.PNG)
+![LAST STAGE CLEAR WORDS](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_until0_006_2ndgame.PNG)
 
-![STAGE CLEAR _ ENDING2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_06to0_28.PNG)
+![STAGE CLEAR _ ENDING2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_06to0_28.PNG)
 
 00:28-> ENDING AND CREDITS:
 
-![ENDING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_28_2ndgame.PNG)
+![ENDING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_28_2ndgame.PNG)
 
 **[09_CONTINUE ~ GAME OVER ~ Flower Dancing [RANKING]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/09-CONTINUE-_-GAME-OVER-_-FLOWER-DANCING-RANKING-.ogg)**
 
-![CONTINUE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20CONTINUE.PNG)
+![CONTINUE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2009/09%20CONTINUE.PNG)
 
 00:15-> GAME OVER:
 
-![GAME OVER](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20GAME%20OVER.PNG)
+![GAME OVER](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2009/09%20GAME%20OVER.PNG)
 
 00:26-> RANKING:
 
-![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
+![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
 
 _- FX: List of effects that the game use and the events that fire them (use wav format)._
 
