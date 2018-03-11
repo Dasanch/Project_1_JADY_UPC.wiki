@@ -94,8 +94,8 @@ These destructible elements spawn an enemy periodically.
 
 | Image | Reference name  | Hit points | Score value | Description | Enemy they spawn | Appears in levels |
 | :---: | --- | --- | --- | --- | --- | --- |
-| ![Spawn Spam](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn Spam | 50 | - | It is located on top of some vertical buildings in level 2. | Spam |2 |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | 55 | - | It is located on top of a ship in level 3. The ship emerges from the water periodically and at that moment is when it spawns a jumping mech. | Jumping mech |3 |
+| ![Spawn Spam](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn Spam | 50 | 500 | It is located on top of some vertical buildings in level 2. | Spam |2 |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | 55 | 500 | It is located on top of a ship in level 3. The ship emerges from the water periodically and at that moment is when it spawns a jumping mech. | Jumping mech |3 |
 | ![Spawn intergalactic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It is on the exterior of the ship, but you only destroy it from the inside, in the room where mechs spawn. | Intergalactic fighters |5 |
 | ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | 50 | 500 | It is located in the lower back part of the ship next to the missile launcher. | Armored enemy | 5 |
 
