@@ -30,7 +30,7 @@ X-Multiply is a shooter and a sidescrolling game with a single top-scrolling sta
 </p>
 
 ## Market positioning
-Neo Geo is considered the most expensive console in history and also each game, because of the cartridges‘s mega at an exorbitant price made each new animation, detail or digitized sound effect increase the price and the developers never thought of cutting to keep that high-quality image. This image is reflected in their ads, which was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
+Neo Geo is considered the most expensive console in history and also was their games because every mega of the cartridges was at an exorbitant price and made each new animation, detail or digitized sound effect increase the price and the developers never thought of cutting to keep that high-quality image. This image is reflected in their ads, which was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
 
 <img align="left" img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="401" height="491" />
 <img src="https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg" width="394" height="491" />
