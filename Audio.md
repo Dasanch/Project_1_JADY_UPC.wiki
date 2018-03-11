@@ -135,7 +135,13 @@ JACK TO THE METRO [STAGE 1]:
 |LVL2|[Caterpillar_Spider tank - Attack - 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/210.%20Caterpillar_Spider%20tank%20-%20Attack%20-%202.wav)|
 |LVL2|[Boss 2 - Attack 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)|
 |LVL2|[Boss 2 - Attack 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)|
-|LVL2|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
+|LVL3|[]()|
 
 ## Sources
 
