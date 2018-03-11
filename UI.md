@@ -73,7 +73,7 @@ In the play menu, in two player mode, if both reaches die with 0 lives, the game
 
 9- If the timer runs out, they will be brought to the game over menu.
 
-10- After that, they will be shown the high scores.
+10- After that, they will be shown the high scores. If they finish the game two times, they will be able to insert their scores in the highscores menu.
 
 11- After some seconds of gameplay previews, they will be able to see the high scores of other players.
 
