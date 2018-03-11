@@ -93,18 +93,18 @@ These destructible elements spawn an enemy periodically.
 
 | Image | Reference name  | Hit points | Score value | Description | Enemy they spawn | Appears in levels |
 | :---: | --- | --- | --- | --- | --- | --- |
-| ![Spawn needle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn needle | - | - | - | 2 |--- |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |--- |
-| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |--- |
-| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |--- |
+| ![Spawn needle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn needle | - | - | It is located on top of some vertical buildings in level 2. | Needle |2 |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | Jumping mech |3 |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It is on the exterior of the ship, but you only destroy it from the inside, in the room where mechs spawn. | Intergalactic fighters |5 |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is located in the lower back part of the ship next to the missile launcher. | Armored enemy | 5 |
 
-## Destructible elements
+## Neutral elements
 
-
+There is an element that can be destroyed but can't kill you.
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Car.png) | Car | 1 | 100 | There is an element that can be destroyed but can't kill you. | 1 |
+| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Car.png) | Car | 1 | 100 | It moves fro left to right on the roads behind you in level 1. | 1 |
 
 
 ## Powerups:
