@@ -2,7 +2,7 @@
  <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/last-resort-titre.png?raw=true" width="700" height="280" />
 
 
-### **Introduction**
+## **Introduction**
 
 We are a team of 4 studets of the Game design and developement degree in CITM, UPC. In this project we will recreate the arcade game Last Resort, we will use the sprites of the original game and we will program it from scratch. You can find all the information and necessary material we used to recreate this game.
 
