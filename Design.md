@@ -5,7 +5,7 @@
 
 > [Spawns](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#spawns)
 
-> [Destructible elements](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#neutral-elements)
+> [Neutral elements](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#neutral-elements)
 
 > [Powerups](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#powerupse)
 
