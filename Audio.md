@@ -148,8 +148,29 @@ JACK TO THE METRO [STAGE 1]:
 |LVL3-Battleship|[emerge from the water](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/emerge%20from%20the%20water/EMERGE.wav)|
 |LVL3-Battleship|[grey missiles-explosion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/grey%20missiles/explosion.wav)|
 |LVL3-Battleship|[grey missiles-launch](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/grey%20missiles/launch.wav)|
-|LVL3|[]()|
-|LVL3|[]()|
+|LVL3-jumper enemy zone with out water|[His own explosion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)|
+|LVL3-jumper enemy zone with out water|[jump](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/jumper%20enemy%20zone%20with%20out%20water/jump.wav)|
+|LVL4-Boss|[3_shoots](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Boss4/3_shoots.wav)|
+|LVL4-Boss|[blue spheres](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Boss4/blue%20spheres.wav)|
+|LVL4-Boss|[opening large](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Boss4/opening%20large.wav)|
+|LVL4-Boss|[opening_and_closing](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Boss4/opening_and_closing.wav)|
+|LVL4-Meat ball|[Background noise Levitation](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Meat%20ball_Ball%20with%20laser%20turrets/Background%20noise%20Levitation.wav)|
+|LVL4-Meat ball|[laser](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Meat%20ball_Ball%20with%20laser%20turrets/laser.wav)|
+|LVL4-Shell|[Shooting_Laser](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Shell/Shooting_Laser.wav)|
+|LVL4-Shell|[opening](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Shell/opening.wav)|
+|LVL4-Slasher|[turret glass sphere shot](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Slasher_turret%20glass%20sphere/turret%20glass%20sphere%20shot.wav)|
+|LVL4-Slasher|[turret shot central glass sphere](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Slasher_turret%20glass%20sphere/turret%20shot%20central%20glass%20sphere.wav)|
+|LVL4-Bee|[enemy walking away](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/enemy%20walking%20away_Bee/enemy%20walking%20away.wav)|
+|LVL4-Skewer coming out|[Skewer coming out](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/skewer%20coming%20out/skewer%20coming%20out.wav)|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+|LVL5|[]()|
+
 
 ## Sources
 
