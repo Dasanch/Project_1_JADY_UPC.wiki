@@ -245,6 +245,7 @@ You can move your ship in 8 directions. You can also shoot different kinds of pr
 The powerups are dropped when you kill the following enemies:
 - Dropper
 - Walking dropper
+
 You can upgrade your ship with up to 3 levels of each powerup, each level increases your firepower. Different powerups cannot be stacked. If you get a different powerup from the one you have, you will get to the first level of the powerup you've picked.
 When a powerup is dropped by an enemy, it will change its color every second from red to blue. The color it is when you pick it influences how the orbit will behave when you shoot it. If the capsule powerup was red, the unit will slide trought the terrrain when you shoot it, if it was blue, it will  bounce on the terrain when you shoot it.
 
