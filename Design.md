@@ -27,10 +27,9 @@ Last Resort's story takes us to a distant future, where humanity has made a larg
 
 # Analysis of each level
 
-We've used all the avaliable names which we found on the manual. And we invented the ones that aren't public.
-The hitpoints have been calculated without any powerups or unit.
-The images are just a reference to better explain which element are we refering to. They aren't in the original size.
-If you collide with an enemy or a spawn, you'll die.
+We've used all the avaliable names we found on the manual and we created reference names for the ones that weren't made public.
+The hitpoints have been calculated using the basic shot, without any powerups or unit support.
+The images are just a reference to better explain which element are we mentioning, they aren't in the original size.
 
 ## Enemies & enemy spawns
 
