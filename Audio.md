@@ -1,6 +1,10 @@
 # Page index
 
+> [Music](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Audio#music)
 
+> [Fx](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Audio#fx)
+
+> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Audio#sources)
 
 ## Music
 
