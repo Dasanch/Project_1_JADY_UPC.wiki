@@ -277,7 +277,7 @@ If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If
 |Block/unlock dron position | 2|	
 
 
-![Controls](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/controlss.png?raw=true)
+![Controls](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/controlss.png)
 
 
 # Sources
