@@ -4,7 +4,7 @@
 
 ### Introduction
 
-In this wiki, you will find all the necessary information to develop the arcade game Last resort. All the sprites and audio, in addition to the analysis of the game, from user interfaces, analysis of the enemies, in addition to a little information about the console and history.
+We are a team of 4 studets of the Game design and developement degree in CITM, UPC. In this project we will recreate the arcade game Last Resort, we will use the sprites of the original game and we will program it from scratch. You can find all the information and necessary material we used to recreate this game.
 
 ### Description
 
