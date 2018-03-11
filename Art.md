@@ -72,7 +72,7 @@ At the beginning of the level, there is lava which is related to danger in this 
 ### Captures
 ![4-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_1.png?raw=true)
 ![4-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_2.png?raw=true)
-> Check level tilemap [here]()
+> Check level tilemap [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/4/Backgorund/Tilemap4.png)
 
 ## Stage 5
 We move to outer space and we find a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss becomes horrifying, showing the biggest challenge of the game.
