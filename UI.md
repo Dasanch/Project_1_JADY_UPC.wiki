@@ -97,7 +97,7 @@ Then it shows you your spaceship flying vertically.
 
 ![3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding3.png)
 
-The spaceship will fly upwards and leave the screen for a moemnt and the background will cut in half and open to reveal the credits.
+The spaceship will fly upwards and leave the screen for a moment and the background will cut in half and open to reveal the credits.
 
 ![4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding4.png)
 ![5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding5.png)
