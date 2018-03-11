@@ -94,16 +94,17 @@ You can see this cinematic if you complete the game two times in a row. First of
 ![2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding2.png)
 
 Then it shows you your spaceship flying vertically.
+
 ![3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding3.png)
 
 The spaceship will fly upwards and leave the screen for a moemnt and the background will cut in half and open to reveal the credits.
+
 ![4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding4.png)
 ![5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding5.png)
 ![6](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding6.png)
 ![7](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding7.png)
 ![8](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding8.png)
 ![9](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding9.png)
-![10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding10.png)
 ![11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding11.png)
 
 # HUD Analysis
