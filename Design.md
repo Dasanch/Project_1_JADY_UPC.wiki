@@ -108,13 +108,13 @@ There is an element that can be destroyed but can't kill you.
 
 ## Powerups:
 
-| Image | Reference name  | Description | Appears in levels |
-| --- | --- | --- | --- |
-| ![H](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/H.png) | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
-| ![G](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/G.png) | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
-| ![L](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/L.png) | Laser (L)| Allows the player to shoot lasers.  |  ?  |
-| ![S+](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S+.png) | Speed (S) | Increases your speed.  |  ?  |
-| ![S-](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S-.png) | De Speed (S) | Decreases your speed. |  ?  |
+| Image | Reference name  | Description |
+| --- | --- | --- |
+| ![H](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/H.png) | Homing missile (H)| Allows the player to shoot homing missiles.|
+| ![G](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/G.png) | Ground missile (G)| Allows the player to shoot ground missiles.|
+| ![L](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/L.png) | Laser (L)| Allows the player to shoot lasers. |
+| ![S+](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S+.png) | Speed (S) | Increases your speed. |
+| ![S-](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S-.png) | De Speed (S) | Decreases your speed. |
 
 
 ## Level 1
