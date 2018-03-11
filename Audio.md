@@ -100,7 +100,19 @@ JACK TO THE METRO [STAGE 1]:
 |General|[Coin inserted](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/001.%20Coin%20inserted.wav)|
 |General|[Tutorial](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/002.%20Tutorial.wav)|
 |General|[Intro Cinematic](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/003.%20Cinematic.wav)|
-
+|General|[Explosion 1 - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/006.%20Explosion%201%20-%20center.wav)|
+|General|[Explosion 1 - left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/006.%20Explosion%201%20-%20left.WAV)|
+|General|[Explosion 1 - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/006.%20Explosion%201%20-%20right.WAV)|
+|General|[Explosion 2 - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/007.%20Explosion%202%20-%20center.WAV)|
+|General|[Explosion 2 - left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/007.%20Explosion%202%20-%20left.WAV)|
+|General|[Explosion 2 - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/007.%20Explosion%202%20-%20right.WAV)|
+|General|[Boss explosion - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/020.%20Boss%20explosion%20-%20center.WAV)|
+|General|[Boss explosion - left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/020.%20Boss%20explosion%20-%20left.WAV)|
+|General|[Boss explosion - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/020.%20Boss%20explosion%20-%20right.WAV)|
+|General|[Boss turn on (Tank-Boss2)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)|
+|General|[Score](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/022.%20Score.WAV)|
+|General|[Score completed](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/023.%20Score%20completed.wav)|
+|General|[]()|
 
 
 ## Sources
