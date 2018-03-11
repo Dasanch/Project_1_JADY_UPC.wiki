@@ -122,6 +122,8 @@ There is an element that can be destroyed but can't kill you.
 
 - Collision layout:
 
+At this level there is no collision.
+
 - Boss:
 
 The boss appears from a crater and grows large from the center of the screen to the right side.
@@ -149,6 +151,8 @@ This boss dies after receiving 48 normal shots and gives us 5000 points.
 
 - Collision layout:
 
+![CollLVL2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/ColitionLayers/lvl2.png)
+
 - Boss:
 
 The enemy is composed of 3 ships, the main one and two secondaries located at the top and bottom of the screen. These ships are joined to the main one by energy beams which change their position according to the movements of each ship.
@@ -160,8 +164,9 @@ If the player collides with the boss it automatically dies.
 
 ## Level 3
 
-
 - Collision layout:
+
+![CollLVL3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/ColitionLayers/lvl3.jpg)
 
 - Boss:
 
@@ -190,6 +195,8 @@ In addition, from the back of the shoulder, when it goes back, shoots blue circl
 
 - Collision layout:
 
+![CollLVL4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/ColitionLayers/lvl4.png)
+
 - Boss:
 
 In this case, the boss will appear in its closed form in the center of the screen and immediately begin to follow us. This enemy has a pattern that is constantly repeated. To defeat it we must destroy the two green hemispheres that it has on each side.
@@ -214,9 +221,9 @@ Out of the pattern, regardless of whether its form is closed or open, he will th
 
 ## Level 5
 
-
-
 - Collision layout:
+
+![CollLVL5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/ColitionLayers/lvl5.png)
 
 - Boss:
 
