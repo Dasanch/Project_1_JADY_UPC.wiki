@@ -117,6 +117,7 @@ CONTINUE:
 |  |SFX|
 |---| --- |
 |**LVL/Character** |Description |
+|---| --- |
 |General|[Coin inserted](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/001.%20Coin%20inserted.wav)|
 |General|[Tutorial](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/002.%20Tutorial.wav)|
 |General|[Intro Cinematic](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/003.%20Cinematic.wav)|
