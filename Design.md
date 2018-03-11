@@ -229,6 +229,10 @@ This boss has only one type of attack, a kind of laser that begins to form in th
 
 ![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss5/boss5.gif?raw=true)
 
+## Loop
+
+Once you finish the game, you will get a message and the game will get back to level 1. From that point you will be able to play through the entire game with a higher difficulty.
+If you finish the game a second time, you'll reach the true ending.
 
 # Gameplay:
 
