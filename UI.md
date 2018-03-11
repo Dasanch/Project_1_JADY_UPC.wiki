@@ -67,7 +67,7 @@ In the play menu, in two player mode, if both reaches die with 0 lives, the game
 
 12- If they insert coins while on the previews menu, they will be brought back to the title menu.
 
-13- If they insert coins while in the highscores scene or if they are coming from the game over mennu, they will be brought to the title menu.
+13- If they insert coins while in the highscores scene or if they are coming from the game over menu, they will be brought to the title menu.
 
 14- If after having watched the previews and the highscores they still haven't entered any coins, they will be brought to the neo geo menu.
 
