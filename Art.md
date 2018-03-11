@@ -91,4 +91,6 @@ We moved to outer space and we found a giant spaceship that follows the same sty
 
 >(Manual) https://archive.org/details/Last_Resort_1994_SNK_JP
 
-[Return to home](Home)
+|[Previous page](Audio)|[Return to home](Home)|
+|---|---|
+
