@@ -33,7 +33,7 @@ We could not find images or information about the Last Resort concept art. Howev
 
 ## Covers
 ![Cover 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_1.jpg?raw=true)
-<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_2.jpg?raw=true" width="1000" height="600" />
+<img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_2.jpg?raw=true" width="1000" height="400" />
 ![Cover 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/cover_3.png?raw=true)
 
 ## Comparison
