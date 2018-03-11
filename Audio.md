@@ -2,17 +2,17 @@
 
 **[01_Neo Geo-Logo Song](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/01-NEO-GEO-LOGO-SONG.ogg)**
 
-![NeoGeoLogo](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2001/01%20NeoGeoLogo.PNG)
+![NeoGeoLogo](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2001/01%20NeoGeoLogo.PNG)
 
 **[02_Last Resort Title (Last Resort Original Version begins)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/02-LAST-RESORT-TITLE.ogg)**
 
-![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2002/02%20LastResortTitle.PNG)
+![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2002/02%20LastResortTitle.PNG)
 
 **[03_Jack to the Metro [STAGE 1] ~ Vice [BOSS 1] ~ Stage Clear](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/03-JACK-TO-THE-METRO-STAGE-1-_-VICE-BOSS-1-_-STAGE-CLEAR.ogg)**
 
 JACK TO THE METRO [STAGE 1]:
 
-![Intro_InsertCoin](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20Intro_InsertCoin_JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
+![Intro_InsertCoin](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2003/03%20Intro_InsertCoin_JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
 ![JACK TO THE METRO [STAGE 1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/Images/Track%2003/03%20JACK%20TO%20THE%20METRO%20%5BSTAGE%201%5D.PNG)
 
