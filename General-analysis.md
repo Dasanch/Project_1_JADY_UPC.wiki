@@ -155,7 +155,7 @@ _[Original Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=
 * http://www.neogeoforlife.com/viewpage.php?page_id=64
 * https://en.wikipedia.org/wiki/Last_Resort_(video_game)
 * https://www.arcade-history.com/?n=last-resort&page=detail&id=1361
-
+* https://wiki.neogeodev.org/index.php?title=Framerate
 
 |[Return to home](Home)|[Next page](Design)|
 |---|---|
