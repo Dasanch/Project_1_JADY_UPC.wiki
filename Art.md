@@ -12,6 +12,8 @@
 
 > [Level Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/#level-art)
 
+> [Sprites](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art#sprites)
+
 > [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/#sources)
 
 # **Mood analysis**
