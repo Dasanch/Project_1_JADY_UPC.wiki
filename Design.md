@@ -27,7 +27,7 @@ Last Resort's story takes us to a distant future, where humanity has made a larg
 
 # Analysis of each level
 
-We've created reference names for each element, as the real names aren't public.
+We've used all the avaliable names which we found on the manual. And we invented the ones that aren't public.
 The hitpoints have been calculated without any powerups or unit.
 The images are just a reference to better explain which element are we refering to. They aren't in the original size.
 If you collide with an enemy or a spawn, you'll die.
@@ -39,17 +39,17 @@ In order of appearance.
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
 | ![Enemy01](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy01.png) | Basic enemy  | 1  | 100 | The most basic type of enemy. Moves in a straight path from the right to the left of the screen. It does not shot. | 1, 2 |
-| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy02.png)| Middle boss lvl 1  | ?  | 1000  | It begins in the middle above, then moves to the center, goes under, returns to the center, at this point it drops 4 rotating balls that aimed you and returns to its initial position. Returns to the center here disappear the balls, and when he is leaving to the left it drops another 4 rotating balls, and when it dispares the balls also do.  | 1 |
+| ![Enemy02](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy02.png)| Iron craw  | ?  | 1000  | It begins in the middle above, then moves to the center, goes under, returns to the center, at this point it drops 4 rotating balls that aimed you and returns to its initial position. Returns to the center here disappear the balls, and when he is leaving to the left it drops another 4 rotating balls, and when it dispares the balls also do.  | 1 |
 | ![Enemy03](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy03.png)| Oscilatory  | ?  | 500  | This enemy moves by describing a simple harmonic movement, starting on the right and ending on the left. The type of attack is physical.  |  1, 2, 4, 5 |
 | ![Enemy04](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy04.png)| Dropper  | 1  | 100  | It moves in a straight line, oscillating slightly. They drop a powerup. | 1, 2, 3, 4, 5 |
-| ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy05.png)| UFO Rider  | 1  | 100  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, 3, 4, 5 |
+| ![Enemy05](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy05.png)| Lamella  | 1  | 100  | They spawn from a smoke cloud. Then they all go to the same direction. In level 1 they appear in groups forming different patterns. |  1, 3, 4, 5 |
 | ![Enemy06](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy06.png)| Tank  | ?  | 2000  | The tank appears in the tunnel after a series of 7 Oscilatory. Then he chases you to the end of the street shooting two types of bullets.  | 1 |
-| ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy07.png)| Bee  | 6  | 300 | It moves towards you and shoots small orange balls. In level 4 they start dropping bombs.  |  1, 2, 3, 4, 5  |
-| ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy08.png)| Boss lvl 1  | 50 | 5000  | [Description of the boss in the level 1 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-1) | 1 |
+| ![Enemy07](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy07.png)| Metal bee  | 6  | 300 | It moves towards you and shoots small orange balls. In level 4 they start dropping bombs.  |  1, 2, 3, 4, 5  |
+| ![Enemy08](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy08.png)| Brucken  | 50 | 5000  | [Description of the boss in the level 1 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-1) | 1 |
 | ![Enemy09](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy09.png)| Shielded UFO Rider  | 10  | 300  | It appears on the right and chases you.  |  1, 2, 3, 4, 5  |
 | ![Enemy10](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy10.png) | Enemy 10  | 1  | 100  | The first ones appear in groups in the background, stay a while in front of you and then they go in a straight line.  | 2 |
 | ![Enemy11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy11.png) | Enemy 11  | 1  | 100  | In level 2 they appear from a spawn which can be destroyed.  | 2 |
-| ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy12.png) | Worm  | ?  | 1000  | It appears from the water, and it moves slowly towards you. Sometimes it stays still for later charge you.  | 2 |
+| ![Enemy12](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy12.png) | Gustav  | ?  | 1000  | It appears from the water, and it moves slowly towards you. Sometimes it stays still for later charge you.  | 2 |
 | ![Enemy13](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy13.png) | Barrel | 2  | 300  | It's like a floating barrels that oscillate slightly in the same place, from this come out a person who fires fire.  | 2 |
 | ![Enemy14](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy14.png) | Turret  | 7  | 200  | It is a turret that could be attached to the ceiling or the ground and it shoots you small orange balls. | 2 |
 | ![Enemy15](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy15.png) | Enemy 15  | 17 | 500 | They can be on the floor or on the ceiling. They move in the x axis and shoot missiles.  | 2, 3 |
@@ -62,7 +62,7 @@ In order of appearance.
 | ![Enemy22](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy22.png) | Middle boss lvl 3  | ?  | ?  | Appears from the background. It is placed on the ground to the right, then placed to the left and in the center; Repeat this cycle until you reach the boss of Level III. It shoots you shoot red rays.  | 3 |
 | ![Enemy23](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy23.png) | Boss lvl 3  | ?  | ?  | [Description of the boss in the level 3 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-3)  |  3  |
 | ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy24.png) | Walking Dropper  | 1  | 100  | After being a while walking, it jumps until reaching the ceiling and fly away. | 4 |
-| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy25.png) | Spider  | 1  | 200 | It moves from one side to the other and from time to time shoots three orange balls describing a curve.  | 4 |
+| ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy25.png) | Red bug  | 1  | 200 | It moves from one side to the other and from time to time shoots three orange balls describing a curve.  | 4 |
 | ![Enemy26](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy26.png) | Shell  | 2 (each part)  | 500 (each part)  | It stays still in a place closing and opening to shoot a lacer in straight line.  | 4 |
 | ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy27.png) | Enemy 27  | ?  | 200 |This enemy appears in group of 8, rotating around a ball and shooting rays.  | 4 |
 | ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Ball.png) | Ball | - | 1000 | This is the ball which the enemies 27 orbit around. | 4 |
@@ -84,7 +84,7 @@ In order of appearance.
 | ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
 | ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It's on the walls and it fires missiles that chase you. | 5 |
-| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | Final boss  | ?  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
+| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | Final boss  | 60  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
 
 ## Spawns
 
