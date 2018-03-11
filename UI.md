@@ -1,5 +1,13 @@
 # Workflow of menus
 You can find the UI sprite sheet [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI).
+## Index
+> [Menus](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/UI#menus)
+
+> [Transitions between menus](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/UI#transitions-between-menus)
+
+> [Cinematics](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/UI#cinematics)
+
+> [HUD Analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/UI#hud-analysis)
 
 ## Menus
 
