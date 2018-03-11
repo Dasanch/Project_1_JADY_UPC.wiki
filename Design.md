@@ -72,29 +72,31 @@ In order of appearance.
 the part of the ship where they hang will fall.  | 5 |
 | ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/FrontPart.png) | Front ship turret| - | 300 | Shoots 4 round projectiles. | 5 |
 | ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy32.png) | Outdoor turret  | 15  | 300  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy33.png) | Indoor turret misiles  | 7  | 300  | They can shoot or lasers or a small round orange projectiles. They are attached to the walls.  | 5 |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy33.png) | Indoor turret lasers | 7  | 300  | They can shoot or lasers or a small round orange projectiles. They are attached to the walls.  | 5 |
-| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy34.png) | Mech  | 3  | 200  | They move from one side to the other shooting balls.  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy33.png) | Indoor turret misiles  | 7  | 300  | They shoot missiles. They are attached to the walls.  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy33.png) | Indoor turret lasers | 7  | 300  | They shoot lasers. They are attached to the walls.  | 5 |
+| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy34.png) | Mech  | 3  | 200  | They spawn from a door inside the ship. They move from one side to the other shooting round projectiles.  | 5 |
 | ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy35.png) | Intergalactic fighters  | ?  | 200  | They move in an arc while shooting lasers.  | 5 |
-| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy36.png) | Propulsion turret  | ?  | 500 | It is attached to the back of the ship, is moving slightly from right to left. Shoots 4 bullets.  | 5 |
-| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy37.png) | Armored enemy  | 1  | 300 | It leaves the ship and chase you as it's shooting. | 5 |
-| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy38.png) | Missile  | 2 | 200  | They leave the back of the ship and move horizontally. | 5 |
-| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
-| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from above and moves diagonally.  | 5 |
-| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally.  | 5 |
-| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
-| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
-| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It's on the walls and it fires missiles that chase you. | 5 |
+| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy36.png) | Propulsion turret  | ?  | 500 | It is attached to the back of the ship. It moves slightly from right to left. Shoots 4 bullets and reloads.  | 5 |
+| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy37.png) | Armored enemy  | 1  | 300 | It spawns from the armored enemy spawn, located on the back of the ship. It chases you while it shoots. | 5 |
+| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy38.png) | Missile  | 2 | 200  | They leave the back of the ship and move horizontally to the right. | 5 |
+| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Missile%20launcher.png) | Missile launcher | 35 | 3000 | It doesn't attack you. If you destroy it, all missiles will be destroyed with it. | 5 |
+| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from one of the edges of the screen and moves diagonally. When it reaches its limit position, it explodes. | 5 |
+| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally. When it reaches its limit position, it explodes. | 5 |
+| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally. When it reaches its limit position, it explodes. | 5 |
+| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. It only takes damage when their weak spot is active. | 5 |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It is located on the floor and ceiling of the final boss room. It fires missiles which chase you. | 5 |
 | ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | King  | 60  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
 
 ## Spawns
 
-| Image | Reference name  | Hit points | Score value | Enemy they spawn | Appears in levels |
-| :---: | --- | --- | --- | --- | --- |
-| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | 2 |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |
-| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |
-| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |
+These destructible elements spawn an enemy periodically.
+
+| Image | Reference name  | Hit points | Score value | Description | Enemy they spawn | Appears in levels |
+| :---: | --- | --- | --- | --- | --- | --- |
+| ![Spawn needle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn needle | - | - | - | 2 |--- |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |--- |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |--- |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |--- |
 
 ## Destructible elements
 
