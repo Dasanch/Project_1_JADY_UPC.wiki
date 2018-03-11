@@ -1,34 +1,72 @@
 # Workflow of menus
 
-The game has the following menus;
+## Menus
+The game has the following menus:
+(You can screenshoots of the menus on the diagram at the next section)
 
-- TITLE SCREEN
+- NEO GEO MENU
+A menu with the NEO-GEO LOGO and black background.
 
-![NEOGEO Screen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/Neo-Geo.PNG?raw=true)
-![LastResortTitle](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/LastResortTitle.PNG?raw=true)
+- TITLE MENU
+A menu with the title of the game (Last Resort). It displays behind the title the number of credits the player has inserted.
 
-- GAME SCREEN
+- CONTROLS MENU
+A menu which shows the player the controls of the game.
 
-- READY SCREEN
+- PLAY MENU
+The menu where the player can actually control its spaceship. In this menu he can go through 5 levels. The transition between levels ocurrs when the player kills the final boss of every level.
 
-![ReadyScreen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/ReadyScreen.PNG)
+- READY MENU
+A menu with a "ready" message in the center and black background.
 
-- CONTINUE SCREEN
+- CONTINUE MENU
+A menu with a "continue" message in the center and a counter for how many seconds the player has to insert coins if he/she wants to continue playing. It starts from 9.
 
-![continuscreen](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/WikiUi/ContinueScreen.PNG?raw=true)
-- GAME OVER SCREEN
+- GAME OVER MENU
+A menu indicating that the player has lost.
 
-- HIGHSCORES SCREEN
+- HIGHSCORES MENU
+A menu that displays the best scores of people who have played before.
+
+- PREVIEWS MENU
+A menu that shows pre-recorded gameplay of the game.
+
+## Transitions between menus
 
 All this screens transition between each other in the following way:
 
-In the title screen, pressing the start button having inserted credits will bring the player to the game screen.
-In the game screen, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
-In the game screen, in two player mode, if both reaches die with 0 lives, the game will transition to the continue screen.
-If the timer on the continue screen runs out, it will transition to the game over screen.
-After some seconds, it will transition to the high scores screen.
+![UI Transitions](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/UI2.png)
 
-(Diagram)
+When you start the game, you are recieved with the NEO GEO menu.
+1- When the animation and sound of the NEO GEO menu finishes, the player gets taken to the TITLE menu.
+From the title menu it can go in two different directions
+2- If the player inserts credits and presses the start button or waits for 30 seconds, they will be brought to the Controls menu.
+3- If after 7 seconds, the player doesn't insert any coins, the screen will transition to the preview menu.
+4- After showing the controls to the player, they will be brought to the play menu.
+5- If they are killed, but they have more than 0 lives, they will be brought to the ready menu.
+This transition doesn't ocurr in 2 player mode.
+6- If they are killed, but they have 0 lives, they will be brought to the continue menu.
+In the play menu, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
+In the play menu, in two player mode, if both reaches die with 0 lives, the game will transition to the continue screen.
+7- After some seconds, they will spawn in the latest checkpoint they found.
+8- If they press the start button while having credits, they will be able to go to the ready scene and after that, start from the beggining of the level.
+9- If the timer runs out, they will be brought to the game over menu.
+10- After that, they will be shown the highscores.
+11- After some seconds of gameplay previews, they will be able to see the highscores of other players.
+12- If they insert coins while on the previews menu, they will be brought back to the title menu.
+13- If they insert coins while in the highscores scene or if they are coming from the game over mennu, they will be brought to the title menu.
+14- If after having watched the previews and the highscores they still haven't entered any coins, they will be brought to the neo geo menu.
+
+## Cinematics
+
+A part from all these menus, the play menu features 2 cinematics.
+
+- Beggining cinematic
+You can see this cinematic when you start the game. You can skip it by pressing the attack button. Is shows the spaceship flying over the city's road.
+
+- End cinematic
+
+You can see this cinematic if you complete the game two times in a row. It shows your spaceship flying vertically with bits of story and finally, the credits of the game.
 
 # HUD Analysis
 
