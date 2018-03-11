@@ -151,4 +151,5 @@ _[Original Source](https://www.arcade-history.com/?n=last-resort&page=detail&id=
 * https://www.arcade-history.com/?n=last-resort&page=detail&id=1361
 
 
-[Return to home](Home)
+|[Previous page](Home)|[Return to home](Home)|[Next page](Home)|
+|---|---|---|
