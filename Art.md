@@ -13,7 +13,7 @@
 
 > [Level Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#level-art)
 
-> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#sources)
+> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#sources)
 
 # **Mood analysis**
 Last Resort has a sci-fi art style mostly based on the cyberpunk current that emerged in the 60s combined with a post-apocalyptic touch. This style emphasizes advanced technology, computer science and cyborgs which form a fundamental part of the plot.
@@ -82,5 +82,8 @@ We moved to outer space and we found a giant spaceship that follows the same sty
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 # **Sources**
+>(Spaceship) https://gamingdetritus.com/2016/08/last-resort/ 
+
+>(Manual) https://archive.org/details/Last_Resort_1994_SNK_JP
 
 [Return to home](Home)
