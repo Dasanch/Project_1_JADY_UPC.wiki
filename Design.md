@@ -1,15 +1,13 @@
 # Page index
-> [Genre](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#genre)
+> [Narrative structure](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#narrative-structure)
 
-> [Similar games](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#similar-games)
+> [Analysis of each level](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#analysis-of-each-level)
 
-> [Market positioning](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#market-positioning)
+> [Spawns](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#spawns)
 
-> [ Technical profile](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#technical-profile)
+> [ Destructible elements](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#destructible-elements)
 
-> [History of the game](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
-
-> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+> [Powerups](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#powerupse)
 
 # Narrative structure:
 
