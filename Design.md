@@ -135,7 +135,7 @@ Its weak point is a red sphere hidden in a hatch in the front of the main struct
 The only attack with autotarget is made by the secondaries ships which consists in a medium-green bomb that looks like an atom.
 If the player collides with the boss it automatically dies.
 
-![boss2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss2/boss2.gif)
+![boss2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss2/boss2.gif)
 
 ## Level 3
 
@@ -146,28 +146,26 @@ If the player collides with the boss it automatically dies.
 
 We are facing a giant robot that falls directly from the sky. We can only see his feet and what appears to be his chest.
 
-![Spawn Boss3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss3/Spawn.gif)
+![Spawn Boss3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss3/Spawn.gif)
 
 In the knee is its weak point, a mechanical eye. Under the eye it has a hatch that, after being opened, shoots us with remote-controlled missiles. In addition, it also shoots us mini-bombs. These come from a mini-space ship that the robot pulls out of the chest. This mini-ship launches mini-bombs from the highest point falling to the ground describing a slight parabola. The monster also shoots from the eye a flash that will destroy us.
 
-![attacksphase1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss3/attacksphase1.gif)
+![attacksphase1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss3/attacksphase1.gif)
 
 If we do a certain amount of damage we will break his legs, completing the first phase.
 Now the robot levitates and moves to the left, throwing everything in its path. Once he reaches the end, and after attacking us with his weapons and without turning, he goes back. In this phase his weak point, the eye, is in his face, hiding and showing intermittently.
 
-![phase1endattacksandmovs.](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss3/phase1endattacksandmovs.gif)
+![phase1endattacksandmovs.](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss3/phase1endattacksandmovs.gif)
 
 From the chest it launches a projectile, in a straight line above the ground, which leaves in its wake 5 static circles that turn and turn into ascending bullets. The guided missiles are now fired from the shoulder of the front. 
 
-![attack2phase2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss3/attack2phase2.gif)
+![attack2phase2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss3/attack2phase2.gif)
 
 In addition, from the back of the shoulder, when it goes back, shoots blue circles that seems  shurikens. Any attack received or minimal contact with it will destroy us.
 
-![shurikensphase2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss3/shurikensphase2.gif)
+![shurikensphase2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss3/shurikensphase2.gif)
 
 ## Level 4
-
-
 
 - Collision layout:
 
@@ -177,21 +175,21 @@ In this case, the boss will appear in its closed form in the center of the scree
 
 Its shape varies in this pattern. First it is closed and while it is closed, he will begin to follow us and is immune to attacks. Then, he opens occupying the entire height of the room and the two hemispheres that have both sides (which are his weak point) change height according to the position of our ship. Finally it returns to its closed form and the cycle is repeated.
 
-![Boss 4 shapes](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/boss_4.png?raw=true)
+![Boss 4 shapes](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss4/boss_4.png?raw=true)
 
 Attacks also have their pattern when the boss's form is open. The first attack is always balls that will start to chase us. The amount of balls depends on how many cannons he has on the side of our ship. For example, if we are on the right side and there is only one cannon, only one ball will be fired. These cannons are regenerated from 0 to 4 in each pattern cycle.
 
-![Attack1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/attack1.gif?raw=true)
+![Attack1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss4/attack1.gif?raw=true)
 
 The second is random between two types of attacks that come out of their weak points. He can shoot us at once 5 small scattered bullets or 2 large horizontal shots.
 
-![Attack2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/attack2.gif?raw=true)
+![Attack2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss4/attack2.gif?raw=true)
 
-![Attack3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/attack3.gif?raw=true)
+![Attack3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss4/attack3.gif?raw=true)
 
 Out of the pattern, regardless of whether it form is closed or open, he will throw us 6 balls, 3 up and 3 down, which disappear quickly and have random direction and sense.
 
-![Attack4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss4/attack4.gif?raw=true)
+![Attack4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss4/attack4.gif?raw=true)
 
 ## Level 5
 
@@ -208,7 +206,7 @@ The turrets are endless, if they are destroyed they will appear after approximat
 
 This boss has only one type of attack, a kind of laser that begins to form in the mouth, then goes off to the left side of the screen to finally divide into 8 missiles that go in a straight line to all directions. It is accompanied by 12 turrets that fire from time to time missiles that pursue your position and are the real difficulty of the level. By defeating him they will give us 5000 points. (60 normal hits)
 
-![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/GIF/Boss5/boss5.gif?raw=true)
+![Boss 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Bosses/Boss5/boss5.gif?raw=true)
 
 
 # Gameplay:
