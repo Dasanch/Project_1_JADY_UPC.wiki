@@ -18,16 +18,9 @@ The game has 5 stagesbut when you "finish" it you have to fly again in each of t
 
 >  QA: [Daniel Sanchez Flores](https://github.com/Dasanch)
 
-## Index
-* [Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art)
-* [Audio](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Audio)
-* [Design](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design)
-* [General analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis)
-* [How to remove background](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/How-to-remove-background)
-
 
 ## Team photo
-![TeamPhoto](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/TeamPhoto.jpg?raw=true)
+![TeamPhoto](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/TeamPhoto.jpg?raw=true)
 
 
 
