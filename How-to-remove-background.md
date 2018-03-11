@@ -9,7 +9,7 @@ _watch out! You should have nearest neighbour(preserve hard edges) option activa
 2. Go to windows ->actions. 
 3. In the action's window click on the new action symbol. 
 
-![NewActionSymbol](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/ImagesWikiHow/Howto.png?raw=true)
+![NewActionSymbol](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Other/Howto.png)
 
 and press ok, before you can change the name if you want. 
 
@@ -23,19 +23,19 @@ That is to say,
 
 _Delete with range of color preserve the transparensy_
 
-![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/ImagesWikiHow/Howto2.png?raw=true)
+![GreenSelection](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Other/Howto2.png?raw=true)
 * Press delete
 * And finally, save as PNG.
 5. Once you are done stop recording the actions.
 
-![StopRecording](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/ImagesWikiHow/Howto3.png?raw=true) 
+![StopRecording](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Other/Howto3.png?raw=true) 
 
 6. Now we are going to apply this action to every image.
 
 Got to file->automate->batch
 
 
-![automate](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/ImagesWikiHow/Howto4.png?raw=true)
+![automate](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Other/Howto4.png?raw=true)
 
 
 7. Configure the batch window
