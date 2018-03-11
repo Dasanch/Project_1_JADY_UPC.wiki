@@ -1,13 +1,19 @@
 # Page index
 > [Genre](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#genre)
+
 > [Similar games](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#similar-games)
+
 > [Market positioning](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#market-positioning)
+
 > [ Technical profile](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#technical-profile)
+
 > [History of the game](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+
 > [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+
 # Narrative structure:
 
-The history of Last Resort takes us to a distant future, where humanity has made a large number of technological procedures that have allowed the colonization of space. A large space station is built, but once finished, a mysterious virus infected by the central computer that controls this colony, heavily armed, and takes control of all the offensive and defensive forces of that station. In addition, its occupants have taken the side of the computer in their intention to invade the planet Earth. While humanity, aware that it faces a tough threat, launches two combat ships in order to reach the powerful computer and destroy it. Of course, before it means ending an army of invading forces that can do everything to turn them into smoky scrap.
+The history of Last Resort takes us to a distant future, where humanity has made a large number of technical procedures that have allowed the colonization of space. A large space station is built, but once finished, a mysterious virus infected by the central computer that controls this colony, heavily armed, and takes control of all the offensive and defensive forces of that station. In addition, its occupants have taken the side of the computer in their intention to invade the planet Earth. While humanity, aware that it faces a tough threat, launches two combat ships in order to reach the powerful computer and destroy it. Of course, before it means ending an army of invading forces that can do everything to turn them into smoky scrap.
 
 ![Gameplay](http://www.culturaneogeo.com/reviews/last%20resort/333.jpg)
 
