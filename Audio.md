@@ -123,9 +123,18 @@ JACK TO THE METRO [STAGE 1]:
 |LVL1|[Boss1 - Attack 3 (charge)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/109.%20Boss1%20-%20Attack%203%20(charge).wav)|
 |LVL1|[Boss1 - Attack 3 (fall)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/110.%20Boss1%20-%20Attack%203%20(fall).wav)|
 |LVL1|[Boss1 - Attack 3 (explosion)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_1/111.%20Boss1%20-%20Attack%203%20(explosion).wav)|
-|LVL2|[]()|
-|LVL2|[]()|
-|LVL2|[]()|
+|LVL2|[Needle_Kamikaze (spawn](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/201.%20Needle_Kamikaze%20(spawn).wav)|
+|LVL2|[Needle_Kamikaze (combustion)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/202.%20Needle_Kamikaze%20(combustion).wav)|
+|LVL2|[Ship immersion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/203.%20Ship%20immersion.wav)|
+|LVL2|[Ship getting out of the water](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)|
+|LVL2|[Gustav_Snake (emerging)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/205.%20Gustav_Snake%20(emerging).wav)|
+|LVL2|[Gustav_Snake (spawn)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/206.%20Gustav_Snake%20(spawn).wav)|
+|LVL2|[Gustav_Snake (getting into the water)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/207.%20Gustav_Snake%20(getting%20into%20the%20water).wav)|
+|LVL2|[Barrel_Gunner](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/208.%20Barrel_Gunner.wav)|
+|LVL2|[Caterpillar_Spider tank - Attack - 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/209.%20Caterpillar_Spider%20tank%20-%20Attack%20-%201.wav)|
+|LVL2|[Caterpillar_Spider tank - Attack - 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/210.%20Caterpillar_Spider%20tank%20-%20Attack%20-%202.wav)|
+|LVL2|[Boss 2 - Attack 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)|
+|LVL2|[Boss 2 - Attack 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)|
 |LVL2|[]()|
 
 ## Sources
