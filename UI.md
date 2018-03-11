@@ -2,6 +2,7 @@
 
 ## Menus
 You can find the UI sprite sheet [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI).
+
 The game has the following menus:
 (You can see screenshots of the menus on the diagram at the next section)
 
