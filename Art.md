@@ -4,7 +4,10 @@ Last Resort has a sci-fi art style mostly based on the cyberpunk current that em
 The backgrounds (cities, space colonies...), the enemies (cyborgs, mechas, spaceships...), the attacks (lasers, drones ...) even our spaceship have the futuristic and metallic appearance  that characterizes both Cyberpunk as well as the destruction that is in some levels and the nocturnal environment of these suggest that we are in the middle of an apocalypse. Akira, a 1988 Japanese animated post-apocalyptic science fiction film, was a great reference when they created the art, especially the backgrounds.
 
 # **Concept Art**
-We could not find images or information about the Last Resort concept art. However, we leave you some versions of the game covers for Neo-Geo consoles where you can appreciate a bit of art and a comparison of the game with the movie Akira that, as we mentioned, had a great influence on its creation.
+We could not find images or information about the Last Resort concept art. However, we leave you some pages of the 1994 japanese version manua , some versions of the game covers for Neo-Geo consoles where you can appreciate a bit of art and a comparison of the game with the movie Akira that, as we mentioned, had a great influence on its creation.
+
+## Manual
+
 
 ## Covers
 <img src="https://raw.githubusercontent.com/Dasanch/Project_1_JADY_UPC/master/Images/cover_1.jpg" width="600" height="400" />
