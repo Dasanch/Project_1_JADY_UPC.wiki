@@ -1,6 +1,7 @@
  # Welcome:
  <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/last-resort-titre.png?raw=true" width="700" height="280" />
 
+
 In this wiki, you will find all the necessary information to develop the game of last resort. All the sprites and audio, in addition to the analysis of the game (From your user interfaces, analysis of the enemies ...), in addition to a little information about the console and history.
 
 ### Description
