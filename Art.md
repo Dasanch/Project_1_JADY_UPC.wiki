@@ -60,8 +60,9 @@ At the beginning of the level there is lava that means danger in this type of ga
 We moved to outer space and we found a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss become horrifying showing the biggest challenge of the game.
 ### Captures
 ![5-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_1.png?raw=true)
-![5-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_2.png?raw=true)
 ![5-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_3.png?raw=true)
+![5-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_2.png?raw=true)
+
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 [Return to home](Home)
