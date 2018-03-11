@@ -2,7 +2,7 @@
 
 ## Menus
 The game has the following menus:
-(You can screenshoots of the menus on the diagram at the next section)
+(You can see screenshoots of the menus on the diagram at the next section)
 
 **- NEO GEO MENU:**
 A menu with the NEO-GEO LOGO and black background.
