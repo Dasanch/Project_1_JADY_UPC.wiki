@@ -162,15 +162,26 @@ JACK TO THE METRO [STAGE 1]:
 |LVL4-Slasher|[turret shot central glass sphere](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/Slasher_turret%20glass%20sphere/turret%20shot%20central%20glass%20sphere.wav)|
 |LVL4-Bee|[enemy walking away](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/enemy%20walking%20away_Bee/enemy%20walking%20away.wav)|
 |LVL4-Skewer coming out|[Skewer coming out](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_4/skewer%20coming%20out/skewer%20coming%20out.wav)|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-|LVL5|[]()|
-
+|LVL5-Asteroid|[appear](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Asteroid/appear.wav)|
+|LVL5-Asteroid|[destroy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Asteroid/destroy.wav)|
+|LVL5-Boss|[laser](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Boss5/laser_boss_lvl_5.wav)|
+|LVL5-Laser on wall|[shooting laser](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Laser%20on%20wall/shooting%20laser.wav)|
+|LVL5-Lasers_turrets|[lasers spawning](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Lasers_turrets/lasers%20spawning.wav)|
+|LVL5-Lasers_turrets|[lasers traveling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Lasers_turrets/lasers%20traveling.wav)|
+|LVL5-Mech|[Walk](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Mech/walk.wav)|
+|LVL5-Missile|[Missile_torpedo](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Missile_Torpedo/Missile_torpedo.wav)|
+|LVL5-Rocket launcher_Ship|[rocket explosion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Rocket%20launcher_Ship/rocket%20explosion.wav)|
+|LVL5-Rocket launcher_Ship|[rocket](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/Rocket%20launcher_Ship/rocket.wav)|
+|LVL5-Back motor_ship|[back motor shooting](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/back%20motor_ship/back%20motor%20shooting.wav)|
+|LVL5-Eye column|[fireball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/fireball%20glass_Eye%20column/fireball.wav)|
+|LVL5-Structure_Ship|[structure falling](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_5/structure_Ship/structure%20falling.wav)|
+|Main_Char|[Death](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/005.%20Death.wav)|
+|Main_Char|[Charging shot (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/008.%20Charging%20shot%20(unit).wav)|
+|Main_Char|[Releasing charged shot (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/009.%20Releasing%20charged%20shot%20(unit).wav)|
+|Main_Char|[Fixing death ball (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/011.%20Fixing%20death%20ball%20(unit).wav)|
+|Main_Char|[Unfixing death ball (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/012.%20Unfixing%20death%20ball%20(unit).wav)|
+|Main_Char-PowerUps|[]()|
+|Main_Char-Shoots|[]()|
 
 ## Sources
 
