@@ -236,19 +236,11 @@ This boss has only one type of attack, a kind of laser that begins to form in th
 
 ## Game rules
 
-- Advancing stages
-
-To clear a stage and advance to the next stage, you must kill that stage boss. You can kill the other enemies to get a higher score, however, that's not necessary to complete the level.
-
-- Health and death
-
-Each time you get shot or an enemy touches you, you lose one life. When you lose a life, you restart the game from the last checkpoint you passed. Checkpoints are not a visible entity in this game. If you lose a life when you have 0 lives, you will go to a Continue screen (See UI for more information).
-
-## Player's ship
+- Player's ship
 
 You can move your ship in 8 directions. You can also shoot different kinds of projectiles depending on which powerup you've picked.
 
-## Powerups
+- Powerups
 
 The powerups are dropped when you kill the following enemies:
 - Dropper
@@ -256,21 +248,28 @@ The powerups are dropped when you kill the following enemies:
 You can upgrade your ship with up to 3 levels of each powerup, each level increases your firepower. Different powerups cannot be stacked. If you get a different powerup from the one you have, you will get to the first level of the powerup you've picked.
 When a powerup is dropped by an enemy, it will change its color every second from red to blue. The color it is when you pick it influences how the orbit will behave when you shoot it. If the capsule powerup was red, the unit will slide trought the terrrain when you shoot it, if it was blue, it will  bounce on the terrain when you shoot it.
 
-## Unit
+- Unit
 
 The unit moves around the player's ship. By default, it will put itself in the opposing direction in which the player is moving, however, you can lock its position. When the player shoots, it also shoots a projectile which does as much damage as the player's basic shoot.
 
 The unit cannot be destroyed. That is why you can use it to block hits or place it on an enemy to continuously deal damage to it. However, if the enemy touches your ship, you will lose a life.
 
-## Killing enemies & spawns
+- Health and death
+
+Each time you get shot or an enemy touches you, you lose one life. When you lose a life, you restart the game from the last checkpoint you passed. Checkpoints are not a visible entity in this game. If you lose a life when you have 0 lives, you will go to a Continue screen (See UI for more information).
+
+- Killing enemies & spawns
 
 If one of the player's or unit's projectile collides with an enemy or a spawn, it will take out one hit point. If the enemy or spawn reaches 0 hit points, they will die.
 If you collide against an enemy, your ship will be destroyed but it will also deal some damage to the enemy that you touched.
 
-## Scoring
+- Scoring
 
 Each time you kill en enemy or spawn, your score will increase by that enemy's score value.
 
+- Advancing stages
+
+To clear a stage and advance to the next stage, you must kill that stage boss. You can kill the other enemies to get a higher score, however, that's not necessary to complete the level.
 
 ## Controls:
 
