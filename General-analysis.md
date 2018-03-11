@@ -17,17 +17,20 @@
 This game is futuristic, sci-fi, arcade, shoot 'em up. Also, it is considered a scrolling shooter because it develops by an automatically side-scrolling (Horizontally). It's a 3rth person game, fellowship in the cooperative mode and it is classified in the challenging genre, obviously, by its high difficulty and finally but not less its a submission game. 
 
 ## Similar games
-Last Resort's gameplay was heavily inspired by R-Type. That as Last Resort, it is a side scrolling shoot-em-up arcade game produced by Irem in 1987. The player controls a space fighter named the R-9 to, also, defend humanity against a mysterious powerful alien life-form, "Bydo".  During the game, the player can obtain a ball ,which can be attached to the front or back of the player's spacecraft or detached to fly freely or used as a shield,  this mechanism was clearly implemented in Last resort.
+### R-Type
+Last Resort's gameplay was heavily inspired by R-Type. R-Type is a side scrolling shoot'em up arcade game produced by Irem in 1987. The player controls a space fighter named R-9 to defend humanity against a mysterious powerful alien life-form called "Bydo". In the game, the player can obtain a drone ,which can be attached to the front or back of the player's spacecraft, detached to fly freely or used as a shield. This mechanism was implemented in Last resort as the "unit" mechanic.
 
 ![R-Type](https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/virtual_console_wii_u_7/H2x1_WiiUVC_RType_image1600w.jpg)
 
-But the way there are other games like X-Multiplay that has almost the same mechanics as Last Resort.It is a shooter and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two pods (instead of one), they are almost tentacle with which you can attack.
+### X-Multiply
+There are other games like X-Multiply that have almost the same mechanics as Last Resort.
+X-Multiply is a shooter and a sidescrolling game with a single top-scrolling stage. Unlike Last resort, it has two drones (instead of the single unit in Last Resort) which are attached to the spaceship by an object which resembles a tentacle.
 <p align="center">
 <img src="https://1.bp.blogspot.com/-Pibw0zQD_yU/U5HAPLx8ILI/AAAAAAAAJFw/hK_IpkMSy50/s1600/xmultiply+flyer.jpg" width="500" height="664" />
 </p>
 
 ## Market positioning
-Neo Geo considered the most expensive console in history, the console for the rich. These and many other labels accompanied the machine that brought the recreational to our homes. The Megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting, no expense was spared or what was left out of a world in two dimensions, that for a long time seemed to have no end. This image of high-quality products is reflected in their ads and in which was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
+Neo Geo is considered the most expensive console in history, the console for the rich. These and many other labels accompanied the machine that brought the recreational to our homes. The Megas of the cartridges at the price of gold made each new animation, detail on the stage or digitized sound effect shoot the price of the games, which the developers never thought of cutting, no expense was spared or what was left out of a world in two dimensions, that for a long time seemed to have no end. This image of high-quality products is reflected in their ads and in which was shown that the target audience was men (because at this time the players were all men) with great purchasing power.
 
 <img align="left" img src="http://www.theprimaryinvasion.com/wp-content/uploads/2013/04/weenie.jpg" width="401" height="491" />
 <img src="https://i.pinimg.com/originals/68/f2/12/68f212d1355c5086911f70ce73af5f8b.jpg" width="394" height="491" />
