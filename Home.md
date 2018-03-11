@@ -2,7 +2,7 @@
 <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/last-resort-titre.png?raw=true" width="700" height="280" />
 </p>
 
-## Project Description
+### Project Description
 
 Last Resort game imerses us in a world where the apocalypse is approaching and we will try to stop it. For this, we pilot a space ship with the help of a small drone (we will have to get it). This can move around the us and fix at a point, firing at the same time as the ship does.
 This is an SNK shoot'em up arcade video game released in 1992 and strongly inspired by Irem's R-Type. This game is a great challenge for the player due to its difficulty. However, we can count on the help of a friend to play with us (cooperative mode).
