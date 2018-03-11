@@ -59,7 +59,7 @@ On this level the colors are dull and sad, the sky is gray and it does not stop 
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 ## Stage 3
-In contrast to previous levels, we started inside a cave with a greenish tone due to the humidity of the water and then brown / yellow tones of oxidized metal. Throughout the cave we can see elements of cyberpunk style: lots of tubes of different sizes, structures made with giant tubes and metal. In the end we went outside and see a city with a similar to the first room but more industrial side accompanying the theme of the boss seems to have come out of a factory.
+In contrast to previous levels, we start inside a cave with a greenish tone due to the humidity of the water and then brown / yellow tones of oxidized metal. Throughout the cave we can see elements of cyberpunk style: lots of tubes of different sizes, structures made with giant tubes and metal. In the end we went outside and see a city with a similar to the first room but more industrial side accompanying the theme of the boss seems to have come out of a factory.
 ### Captures
 ![3-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/3_1.png?raw=true)
 ![3-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/3_2.png?raw=true)
