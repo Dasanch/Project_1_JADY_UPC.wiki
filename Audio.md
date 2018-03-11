@@ -184,8 +184,28 @@ JACK TO THE METRO [STAGE 1]:
 |Main_Char|[Releasing charged shot (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/009.%20Releasing%20charged%20shot%20(unit).wav)|
 |Main_Char|[Fixing death ball (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/011.%20Fixing%20death%20ball%20(unit).wav)|
 |Main_Char|[Unfixing death ball (unit)](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/012.%20Unfixing%20death%20ball%20(unit).wav)|
-|Main_Char-PowerUps|[]()|
-|Main_Char-Shoots|[]()|
+|Main_Char-PowerUps|[Bomb - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/010.%20Bomb%20-%20center.WAV)|
+|Main_Char-PowerUps|[Bomb - left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/010.%20Bomb%20-%20left.WAV)|
+|Main_Char-PowerUps|[Bomb - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/010.%20Bomb%20-%20right.WAV)|
+|Main_Char-PowerUps|[Damage upgrade](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/018.%20Damage%20upgrade.wav)|
+|Main_Char-PowerUps|[Move speed upgrade](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/019.%20Move%20speed%20upgrade.wav)|
+|Main_Char-PowerUps|[Move speed downgrade](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/PowerUps/024.%20Move%20speed%20downgrade.wav)|
+|Main_Char-Shoots|[Shot - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/004.%20Shot%20-%20center.wav)|
+|Main_Char-Shoots|[Shot - left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/004.%20Shot%20-%20left.WAV)|
+|Main_Char-Shoots|[Shot - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/004.%20Shot%20-%20right.WAV)|
+|Main_Char-Shoots|[Lasser_1-Center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/013.%20Lasser_1-Center.WAV)|
+|Main_Char-Shoots|[Lasser_1-Left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/013.%20Lasser_1-Left.WAV)|
+|Main_Char-Shoots|[Lasser_1-Right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/013.%20Lasser_1-Right.WAV)|
+|Main_Char-Shoots|[Lasser_2-Center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/014.%20Lasser_2-Center.WAV)|
+|Main_Char-Shoots|[Lasser_2-Left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/014.%20Lasser_2-Left.WAV)|
+|Main_Char-Shoots|[Lasser_2-Right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/014.%20Lasser_2-Right.WAV)|
+|Main_Char-Shoots|[Lasser_3-Center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/015.%20Lasser_3-Center.WAV)|
+|Main_Char-Shoots|[Lasser_3-Left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/015.%20Lasser_3-Left.WAV)|
+|Main_Char-Shoots|[Lasser_3-Right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/015.%20Lasser_3-Right.WAV)|
+|Main_Char-Shoots|[Rocket launcher - fire - center](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)|
+|Main_Char-Shoots|[Rocket launcher - fire - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-%20right.WAV)|
+|Main_Char-Shoots|[Rocket launcher - fire -left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-left.WAV)|
+|Main_Char-Shoots|[Rocket launcher - explotding](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/017.%20Rocket%20launcher%20-%20explotding.wav)|
 
 ## Sources
 
