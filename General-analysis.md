@@ -45,7 +45,7 @@ _Neo-Geo CD_
 
 ### Some differences
 * It has a CD reading format.
-* The Neo-Geo CD replaces the Memory Card of the AES with an internal memory to the console itself.
+* The Neo-Geo CD replaces the Memory Card of the AES with an internal memory.
 * The "old stick" arcade command was replaced by a PAD much more similar to the extended Mega Drive and Super Nintendo. However, the Neo-Geo CD PAD joystick is especially convenient and only repeated in the Neo-Geo Pocket. And the Old Stick can be connected equally.
 * And obviously the price, that originally was at 399$ while the Neo-Geo AES was at $649.99.
 ### Neo-Geo AES 
