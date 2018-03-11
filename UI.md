@@ -40,21 +40,34 @@ All this screens transition between each other in the following way:
 When you start the game, you are recieved with the NEO GEO menu.
 1- When the animation and sound of the NEO GEO menu finishes, the player gets taken to the TITLE menu.
 From the title menu it can go in two different directions
+
 2- If the player inserts credits and presses the start button or waits for 30 seconds, they will be brought to the Controls menu.
+
 3- If after 7 seconds, the player doesn't insert any coins, the screen will transition to the preview menu.
+
 4- After showing the controls to the player, they will be brought to the play menu.
+
 5- If they are killed, but they have more than 0 lives, they will be brought to the ready menu.
 This transition doesn't ocurr in 2 player mode.
+
 6- If they are killed, but they have 0 lives, they will be brought to the continue menu.
 In the play menu, in one player mode, if the player dies when he/she is at 0 lives, the game will transition to the continue screen.
 In the play menu, in two player mode, if both reaches die with 0 lives, the game will transition to the continue screen.
+
 7- After some seconds, they will spawn in the latest checkpoint they found.
+
 8- If they press the start button while having credits, they will be able to go to the ready scene and after that, start from the beggining of the level.
+
 9- If the timer runs out, they will be brought to the game over menu.
+
 10- After that, they will be shown the highscores.
+
 11- After some seconds of gameplay previews, they will be able to see the highscores of other players.
+
 12- If they insert coins while on the previews menu, they will be brought back to the title menu.
+
 13- If they insert coins while in the highscores scene or if they are coming from the game over mennu, they will be brought to the title menu.
+
 14- If after having watched the previews and the highscores they still haven't entered any coins, they will be brought to the neo geo menu.
 
 ## Cinematics
