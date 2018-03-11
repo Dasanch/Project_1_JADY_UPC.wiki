@@ -284,4 +284,5 @@ If you press 1 the ship shots. As faster is pressed, more bullets will shoot. If
 Powerups information, https://www.neogeokult.com/versus-us/last-resort-vs-r-type-leo-us/
 Powerups information, https://en.wikipedia.org/wiki/Last_Resort_(video_game)
 
-[Return to home](Home)
+|[Previous page](General Analysis)|[Return to home](Home)|[Next page](UI)|
+|---|---|---|
