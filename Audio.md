@@ -227,8 +227,11 @@ CONTINUE:
 ## Sources
 
 http://snk.wikia.com/wiki/Fatal_Fury:_King_of_Fighters/Last_Resort_Soundtrack
+
 http://vgmrips.net/packs/pack/last-resort-snk-neo-geo
+
 https://downloads.khinsider.com/game-soundtracks/album/last-resort
+
 https://www.youtube.com/watch?v=8I5TmNHP7mQ&feature=youtu.be
 
 |[Previous page](UI)|[Return to home](Home)|[Next page](Art)|
