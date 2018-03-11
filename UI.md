@@ -4,31 +4,31 @@
 The game has the following menus:
 (You can screenshoots of the menus on the diagram at the next section)
 
-**- NEO GEO MENU: **
+**- NEO GEO MENU:**
 A menu with the NEO-GEO LOGO and black background.
 
-**- TITLE MENU: **
+**- TITLE MENU:**
 A menu with the title of the game (Last Resort). It displays behind the title the number of credits the player has inserted.
 
-**- CONTROLS MENU: **
+**- CONTROLS MENU:**
 A menu which shows the player the controls of the game.
 
-**- PLAY MENU: **
+**- PLAY MENU:**
 The menu where the player can actually control its spaceship. In this menu he can go through 5 levels. The transition between levels ocurrs when the player kills the final boss of every level.
 
-**- READY MENU: **
+**- READY MENU:**
 A menu with a "ready" message in the center and black background.
 
-**- CONTINUE MENU: **
+**- CONTINUE MENU:**
 A menu with a "continue" message in the center and a counter for how many seconds the player has to insert coins if he/she wants to continue playing. It starts from 9.
 
-**- GAME OVER MENU: **
+**- GAME OVER MENU:**
 A menu indicating that the player has lost.
 
-**- HIGHSCORES MENU: **
+**- HIGHSCORES MENU:**
 A menu that displays the best scores of people who have played before.
 
-**- PREVIEWS MENU: **
+**- PREVIEWS MENU:**
 A menu that shows pre-recorded gameplay of the game.
 
 ## Transitions between menus
