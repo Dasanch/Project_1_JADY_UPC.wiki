@@ -107,4 +107,5 @@ http://vgmrips.net/packs/pack/last-resort-snk-neo-geo
 https://downloads.khinsider.com/game-soundtracks/album/last-resort
 https://www.youtube.com/watch?v=8I5TmNHP7mQ&feature=youtu.be
 
-[Return to home](Home)
+|[Previous page](UI)|[Return to home](Home)|[Next page](Art)|
+|---|---|---|
