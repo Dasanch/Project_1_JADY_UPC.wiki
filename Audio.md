@@ -40,6 +40,8 @@ JACK TO THE METRO [STAGE 1]:
 
 **[04_The Ruins of Metro [STAGE 2] ~ Tyrannical [BOSS 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/04-THE-RUINS-OF-METRO-STAGE-2-_-TYRANNICAL-BOSS-2-.ogg)**
 
+The Ruins of Metro [STAGE 2]: 
+
 ![THE RUINS OF METRO [STAGE 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2004/04%20THE%20RUINS%20OF%20METRO%20%5BSTAGE%202%5D_STGE2.PNG)
 
 02:16-> Tyrannical [BOSS 2]:
@@ -47,6 +49,8 @@ JACK TO THE METRO [STAGE 1]:
 ![TYRANNICAL [BOSS 2]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2004/04%20TYRANNICAL%20%5BBOSS%202%5D.PNG)
 
 **[05_Sonar [STAGE 3] ~ Cold Machine [BOSS 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/05-SONAR-STAGE-3-_-COLD-MACHINE-BOSS-3-.ogg)**
+
+Sonar [STAGE 3]:
 
 ![ SONAR [STAGE 3]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2005/05%20SONAR%20%5BSTAGE%203%5D.PNG)
 
@@ -56,6 +60,8 @@ JACK TO THE METRO [STAGE 1]:
 
 **[06_The Melting Point [STAGE 4] ~ Dusky [BOSS 4]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/06-THE-MELTING-POINT-STAGE-4-_-DUSKY-BOSS-4-.ogg)**
 
+The Melting Point [STAGE 4]:
+
 ![THE MELTING POINT [STAGE 4]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2006/06%20THE%20MELTING%20POINT%20%5BSTAGE%204%5D.PNG)
 
 02:40-> Dusky [BOSS 4]:
@@ -63,6 +69,8 @@ JACK TO THE METRO [STAGE 1]:
 ![[BOSS 4]_STAGE4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2006/06%20%5BBOSS%204%5D_STAGE4.PNG)
 
 **[07_Don't Touch Me Baby [STAGE 5-1] ~ Fear [STAGE 5-2] ~ Legend of King [BOSS 5]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/07-DON-T-TOUCH-ME-BABY-STAGE-5-1-_-FEAR-STAGE-5-2-_-LEGE.ogg)**
+
+Don't Touch Me Baby [STAGE 5-1]:
 
 ![DON'T TOUCH ME BABY [STAGE 5-1]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2007/07%20DON'T%20TOUCH%20ME%20BABY%20%5BSTAGE%205-1%5D.PNG)
 
@@ -75,6 +83,8 @@ JACK TO THE METRO [STAGE 1]:
 ![LEGEND OF KING [BOSS 5] ](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2007/07%20LEGEND%20OF%20KING%20%5BBOSS%205%5D%20STAGE5.PNG)
 
 **[08_The Sunset Sky Part II [LAST STAGE CLEAR ~ ENDING]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/08-THE-SUNSET-SKY-PART-II-LAST-STAGE-CLEAR-_-ENDING-.ogg)**
+
+LAST STAGE CLEAR:
 
 ![LAST STAGE CLEAR](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_until0_006.PNG)
 
@@ -89,6 +99,8 @@ JACK TO THE METRO [STAGE 1]:
 ![ENDING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2008/08%20THE%20SUNSET%20SKY%20PART%20II%20%5BLAST%20STAGE%20CLEAR%20_%20ENDING%5D_from0_28_2ndgame.PNG)
 
 **[09_CONTINUE ~ GAME OVER ~ Flower Dancing [RANKING]](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/OST/09-CONTINUE-_-GAME-OVER-_-FLOWER-DANCING-RANKING-.ogg)**
+
+CONTINUE:
 
 ![CONTINUE](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2009/09%20CONTINUE.PNG)
 
