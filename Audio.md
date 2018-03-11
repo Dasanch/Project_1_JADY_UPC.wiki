@@ -92,13 +92,16 @@ JACK TO THE METRO [STAGE 1]:
 
 ![RANKING](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Audio/Track%2009/09%20FLOWER%20DANCING%20%5BRANKING%5D.PNG)
 
-_- FX: List of effects that the game use and the events that fire them (use wav format)._
+## FX:
 
 |  |SFX|
 |---| --- |
 |**LVL/Character** |Name Linked |
+|General|[Coin inserted](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/001.%20Coin%20inserted.wav)|
+|General|[Tutorial](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/002.%20Tutorial.wav)|
+|General|[Intro Cinematic](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/003.%20Cinematic.wav)|
 
-_- Individual links to all the files in wav and ogg format_
+
 
 ## Sources
 
