@@ -28,7 +28,9 @@ We could not find images or information about the Last Resort concept art. Howev
 
 ## Stage 1
 It's composed of 3 different parts. First, at the beginning  of the game, we are in a city with a sci-fi style based on Neo-Tokyo city of Akira. Red tone and moving lights reflect a city plunged into chaos because of the invaders. Following the road we will enter the second part, a Cyberpunk style tunnel with a lot of tubes and cables. Finally, coming out of the tunnel the colors become totally dark and we can see the city destroyed with a huge crater warning that we are in a danger zone.
-
+![1-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_1.png?raw=true)
+![1-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_2.png?raw=true)
+![1-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_3.png?raw=true)
 > Check level tileset [here](https://github.com/JaumeMontagut)
 
 ## Stage 2
