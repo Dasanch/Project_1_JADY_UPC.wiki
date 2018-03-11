@@ -1,3 +1,19 @@
+| [Return to home](Home) |
+------------------------
+## Page index
+> [Mood analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#mood-analysis)
+
+> [Concept Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#concept-art)
+
+>> [Manual](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#manual)
+
+>> [Covers](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#covers)
+
+>> [Comparison](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#comparison)
+
+> [Level Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+
+> [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#sources)
 
 # **Mood analysis**
 Last Resort has a sci-fi art style mostly based on the cyberpunk current that emerged in the 60s combined with a post-apocalyptic touch. This style emphasizes advanced technology, computer science and cyborgs which form a fundamental part of the plot.
