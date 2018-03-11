@@ -4,7 +4,7 @@
 
 ### Introduction
 
-In this wiki, you will find all the necessary information to develop the arcade game Last resort. All the sprites and audio, in addition to the analysis of the game (From your user interfaces, analysis of the enemies ...), in addition to a little information about the console and history.
+In this wiki, you will find all the necessary information to develop the arcade game Last resort. All the sprites and audio, in addition to the analysis of the game, from user interfaces, analysis of the enemies, in addition to a little information about the console and history.
 
 ### Description
 
