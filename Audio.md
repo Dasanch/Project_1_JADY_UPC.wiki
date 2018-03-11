@@ -223,6 +223,7 @@ CONTINUE:
 |Main_Char-Shoots|[Rocket launcher - fire - right](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-%20right.WAV)|
 |Main_Char-Shoots|[Rocket launcher - fire -left](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/016.%20Rocket%20launcher%20-%20fire%20-left.WAV)|
 |Main_Char-Shoots|[Rocket launcher - explotding](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/Main_Char/Shoots/017.%20Rocket%20launcher%20-%20explotding.wav)|
+_*In some folders where the FX are there are images to help us_
 
 ## Sources
 
