@@ -12,7 +12,6 @@ Last Resort game imerses us in a world where the apocalypse is approaching and w
 
 
 <p align="center">
-
 ![Last Resort Cover](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)
 </p>
 
