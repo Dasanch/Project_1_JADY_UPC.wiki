@@ -124,8 +124,6 @@ There is an element that can be destroyed but can't kill you.
 
 - Boss:
 
-(Phases, weak spots, attacks...) Basically all the information that we need to create him (except for the one that's on the enemies section)
-
 The boss appears from a crater and grow large from the center of the screen to the right side.
 The enemy remains in this position and does small jumps upconstantly (bouncing). Every so often he pounces on the space ship.
 
