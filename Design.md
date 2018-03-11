@@ -122,7 +122,7 @@ There is an element that can be destroyed but can't kill you.
 
 - Collision layout:
 
-At this level there is no collision.
+In this level there aren't any collisions with the terrain.
 
 - Boss:
 
