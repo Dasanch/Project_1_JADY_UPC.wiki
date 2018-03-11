@@ -9,11 +9,11 @@ We could not find images or information about the Last Resort concept art. Howev
 ## Manual
 ![Manual 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_1.jpg?raw=true)
 ![Manual 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_2.jpg?raw=true)
-![Manual 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_3.jpg?raw=true)
-![Manual 4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_4.jpg?raw=true)
-![Manual 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_5.jpg?raw=true)
-![Manual 6](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_6.jpg?raw=true)
-![Manual 7](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_7.jpg?raw=true)
+![Manual 3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_3.png?raw=true)
+![Manual 4](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_4.png?raw=true)
+![Manual 5](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_5.png?raw=true)
+![Manual 6](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_6.png?raw=true)
+![Manual 7](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/manual_7.png?raw=true)
 
 
 ## Covers
