@@ -48,7 +48,6 @@ _Neo-Geo CD_
 * The Neo-Geo CD replaces the Memory Card of the AES with an internal memory.
 * The "old stick" arcade command was replaced by a PAD much more similar to Mega Drive and Super Nintendo.
 * And obviously the price, that originally was at 399$ while the Neo-Geo AES was at $649.99.
-
 ### Neo-Geo AES 
 It has two inputs for controls, which use a joystick and the same 4 buttons as an arcade machine.
 
@@ -84,6 +83,9 @@ Instead, it has a single non-scrolling tilemap layer called the fixed layer. Neo
              > Minimum sprite size: 16×16 px
              > Maximum sprite size: 16×512 px
              > Static tilemap plane: 1 (512×256 px fix layer)
+### Framerate
+* NTSC AES model: 59.599 frames/second
+* PAL AES model: 50.429 frames/second
 ### Sound
 Sound chip: Yamaha YM2610 ->  gives the system 15 channels of sound.
 
