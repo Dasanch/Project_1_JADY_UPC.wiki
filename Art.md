@@ -50,9 +50,11 @@ It's composed of 3 different parts. First, at the beginning  of the game, we are
 ![1-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_2.png?raw=true)
 ![1-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_3.png?raw=true)
 > Check level tileset [here](https://github.com/JaumeMontagut)
-
+[Tale map here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/1/Backgorund/TileMap1.png)
 ## Stage 2
-On this level the colors are dull and sad, the sky is gray and it does not stop raining. Up to half we see the city destroyed and flooded more closely and then we enter a totally metallic area where the boss hides. The whole level shows how humanity has suffered the invaders attack  with great sadness and gloom.
+On this level the colors are dull and sad, the sky is gray and it does not stop raining. Up to half, we see the city destroyed and flooded more closely and then we enter a totally metallic area where the boss hides. The whole level shows how humanity has suffered the invaders attack  with great sadness and gloom.
+[Tile map here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/2/Backgorund/TileMap2.png)
+
 ### Captures
 ![2-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/2_1.png?raw=true)
 ![2-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/2_2.png?raw=true)
