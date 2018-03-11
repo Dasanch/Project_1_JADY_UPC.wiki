@@ -38,6 +38,7 @@ All this screens transition between each other in the following way:
 ![UI Transitions](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/UI2.png)
 
 When you start the game, you are recieved with the NEO GEO menu.
+
 1- When the animation and sound of the NEO GEO menu finishes, the player gets taken to the TITLE menu.
 From the title menu it can go in two different directions
 
