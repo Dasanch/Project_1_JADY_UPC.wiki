@@ -96,7 +96,7 @@ JACK TO THE METRO [STAGE 1]:
 
 |  |SFX|
 |---| --- |
-|**LVL/Character** |Name Linked |
+|**LVL/Character** |Description |
 |General|[Coin inserted](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/001.%20Coin%20inserted.wav)|
 |General|[Tutorial](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/002.%20Tutorial.wav)|
 |General|[Intro Cinematic](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/General/003.%20Cinematic.wav)|
@@ -135,11 +135,19 @@ JACK TO THE METRO [STAGE 1]:
 |LVL2|[Caterpillar_Spider tank - Attack - 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/210.%20Caterpillar_Spider%20tank%20-%20Attack%20-%202.wav)|
 |LVL2|[Boss 2 - Attack 1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)|
 |LVL2|[Boss 2 - Attack 2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)|
-|LVL3|[]()|
-|LVL3|[]()|
-|LVL3|[]()|
-|LVL3|[]()|
-|LVL3|[]()|
+|LVL3-Caterpillar|[Dark Grey Rocket Launch](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Caterpillar_rocket%20launcher%20with%20a%20chimney/DARK%20GREY%20ROCKET%20LAUNCH.wav)|
+|LVL3-Caterpillar|[Explosion of the Grey Rockets](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Caterpillar_rocket%20launcher%20with%20a%20chimney/EXPLOSION%20OF%20THE%20GREY%20ROCKETS.wav)|
+|LVL3-Boss-1st phase|[Contact with the ground when he fall](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)|
+|LVL3-Boss-2nd phase|[Blue Atack Flying Sound](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)|
+|LVL3-Boss-2nd phase|[when the boss moves himself from right to left and reverse flying](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)|
+|LVL3-Jumping mech_red cabine enemy|[Jump off the water-jump from battleship](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Jumping%20mech_red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20BATTLESHIP.wav)|
+|LVL3-Jumping mech_red cabine enemy|[Jump off the water-jump from water](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Jumping%20mech_red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20WATER.wav)|
+|LVL3-Jumping mech_red cabine enemy|[Shoot](https://github.com/Dasanch/Project_1_JADY_UPC/tree/master/Audio/SFX/LVL_3/Jumping%20mech_red%20cabine%20enemy/SHOOT)|
+|LVL3-Middle boss|[Appear, disappear and jump](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Laser%20shoot's%20mini%20boss%20(Middle%20boss%20)/APPEAR%2C%20DISAPPEAR%20AND%20JUMP.wav)|
+|LVL3-Middle boss|[Open+laser](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/Laser%20shoot's%20mini%20boss%20(Middle%20boss%20)/OPEN%20%2B%20LASER.wav)|
+|LVL3-Battleship|[emerge from the water](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/emerge%20from%20the%20water/EMERGE.wav)|
+|LVL3-Battleship|[grey missiles-explosion](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/grey%20missiles/explosion.wav)|
+|LVL3-Battleship|[grey missiles-launch](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Audio/SFX/LVL_3/battleship/grey%20missiles/launch.wav)|
 |LVL3|[]()|
 |LVL3|[]()|
 
