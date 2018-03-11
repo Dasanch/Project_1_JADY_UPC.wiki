@@ -43,36 +43,36 @@ In order of appearance.
 | ![Enemy24](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy24.png) | Walking Dropper  | 1  | 100  | After being a while walking, it jumps until reaching the ceiling and fly away. | 4 |
 | ![Enemy25](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy25.png) | Spider  | 1  | 200 | It moves from one side to the other and from time to time shoots three orange balls describing a curve.  | 4 |
 | ![Enemy26](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy26.png) | Shell  | 2 (each part)  | 500 (each part)  | It stays still in a place closing and opening to shoot a lacer in straight line.  | 4 |
-| ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy27.png) | Enemy 27  | ?  | 200 |This enemy appears in group of 8, rotating around a ball and shooting rays.  | 4 |
-| ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Ball.png) | Ball | - | 1000 | This is the ball which the enemies 27 orbit around. | 4 |
-| ![Enemy28](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy28.png) | Slasher  | ?  | 500 (each part) | It moves together with the Big Slasher separating and approaching constantly. Shoot rays vertically. You can damage it just the same as the Big slasher  | 4 |
-| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy29.png) | Big slasher  | ?  | 900 | It moves by a rail. It is on the ground or on the ceiling, it shoots rays vertically. You can damage it shooting to it glass part or hitting with the orbit.  | 4 |
-| ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy30.png) | Boss lvl 4  | ?  | ?  | [Description of the boss in the level 4 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-4)  | 4 |
-| ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy31.png) | Spaceship turret  | 12  | 300  | It shoot 3 balls. If you destroy all the turrets,that are attached at the spaceship, that part of the ship will fall.  | 5 |
-| ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/FrontPart.png) | Front ship turret| - | 300 | Shoots 4 balls. | 5 |
-| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy32.png) | Outdoor turret  | 15  | 300  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
-| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy33.png) | Indoor turret  | 7  | 300  | They can shoot or lasers or a small orange ball. They are attached to the walls.  | 5 |
-| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy34.png) | Mech  | 3  | 200  | They move from one side to the other shooting balls.  | 5 |
-| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy35.png) | Intergalactic fighters  | ?  | 200  | They move in an arc while shooting lasers.  | 5 |
-| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy36.png) | Propulsion turret  | ?  | 500 | It is attached to the back of the ship, is moving slightly from right to left. Shoots 4 bullets.  | 5 |
-| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy37.png) | Armored enemy  | 1  | 300 | It leaves the ship and chase you as it's shooting. | 5 |
-| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy38.png) | Missile  | 2 | 200  | They leave the back of the ship and move horizontally. | 5 |
-| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
-| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from above and moves diagonally.  | 5 |
-| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally.  | 5 |
-| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
-| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
-| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy43.png) | Assist final boss  | 3  | 200  | It's on the walls and it fires missiles that chase you. | 5 |
-| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Enemy44.png) | Final boss  | ?  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
+| ![Enemy27](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy27.png) | Enemy 27  | ?  | 200 |This enemy appears in group of 8, rotating around a ball and shooting rays.  | 4 |
+| ![Ball](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Ball.png) | Ball | - | 1000 | This is the ball which the enemies 27 orbit around. | 4 |
+| ![Enemy28](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy28.png) | Slasher  | ?  | 500 (each part) | It moves together with the Big Slasher separating and approaching constantly. Shoot rays vertically. You can damage it just the same as the Big slasher  | 4 |
+| ![Enemy29](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy29.png) | Big slasher  | ?  | 900 | It moves by a rail. It is on the ground or on the ceiling, it shoots rays vertically. You can damage it shooting to it glass part or hitting with the orbit.  | 4 |
+| ![Enemy30](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy30.png) | Boss lvl 4  | ?  | ?  | [Description of the boss in the level 4 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-4)  | 4 |
+| ![Enemy31](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy31.png) | Spaceship turret  | 12  | 300  | It shoot 3 balls. If you destroy all the turrets,that are attached at the spaceship, that part of the ship will fall.  | 5 |
+| ![Front ship turret](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/FrontPart.png) | Front ship turret| - | 300 | Shoots 4 balls. | 5 |
+| ![Enemy32](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy32.png) | Outdoor turret  | 15  | 300  | In the first section, they shoot lasers which at a given distance stop and change direction. In the second section, they shoot missiles that follow you.  | 5 |
+| ![Enemy33](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy33.png) | Indoor turret  | 7  | 300  | They can shoot or lasers or a small orange ball. They are attached to the walls.  | 5 |
+| ![Enemy34](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy34.png) | Mech  | 3  | 200  | They move from one side to the other shooting balls.  | 5 |
+| ![Enemy35](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy35.png) | Intergalactic fighters  | ?  | 200  | They move in an arc while shooting lasers.  | 5 |
+| ![Enemy36](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy36.png) | Propulsion turret  | ?  | 500 | It is attached to the back of the ship, is moving slightly from right to left. Shoots 4 bullets.  | 5 |
+| ![Enemy37](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy37.png) | Armored enemy  | 1  | 300 | It leaves the ship and chase you as it's shooting. | 5 |
+| ![Enemy38](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy38.png) | Missile  | 2 | 200  | They leave the back of the ship and move horizontally. | 5 |
+| ![Missile launcher](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Missile%20launcher.png) | Missile launcher | 35 | 3000 | - | 5 |
+| ![Enemy39](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy39.png) | Small asteroid  | 1  | 100 | Appears from above and moves diagonally.  | 5 |
+| ![Enemy40](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy40.png) | Medium asteroid  | 1  | 100 | It moves horizontally.  | 5 |
+| ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
+| ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
+| ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It's on the walls and it fires missiles that chase you. | 5 |
+| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | Final boss  | ?  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
 
 ## Spawns
 
 | Image | Reference name  | Hit points | Score value | Enemy they spawn | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | 2 |
-| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |
-| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |
-| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |
+| ![Spawn enemy 11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnEnemy.png)| Spawn enemy 11 | - | - | - | 2 |
+| ![Spawn jumping mech](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnJumpingEnemy.png) | Spawn jumping mech | - | - | - | 3 |
+| ![Spawn intergalctic fighters](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Spawn%20intergalactic%20fighters.png) | Spawn intergalactic fighters | 310 | 1000 | It's outdoor the ship, but you can also destroy it also from inside. | 5 |
+| ![Spawn armored enemy](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/SpawnArmoredEnemy.png) | Spawn armored enemy | - | 500 | It is in the lower back part of the ship next to the missile luncher. | 5 |
 
 ## Destructible elements
 
@@ -80,18 +80,18 @@ In order of appearance.
 
 | Image | Reference name  | Hit points | Score value | Description | Appears in levels |
 | :---: | --- | --- | --- | --- | --- |
-| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/Car.png) | Car | 1 | 100 | There is an element that can be destroyed but can't kill you. | 1 |
+| ![Car](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Car.png) | Car | 1 | 100 | There is an element that can be destroyed but can't kill you. | 1 |
 
 
 ## Powerups:
 
 | Image | Reference name  | Description | Appears in levels |
 | --- | --- | --- | --- |
-| ![H](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/H.png) | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
-| ![G](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/G.png) | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
-| ![L](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/L.png) | Laser (L)| Allows the player to shoot lasers.  |  ?  |
-| ![S+](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/S+.png) | Speed (S) | Increases your speed.  |  ?  |
-| ![S-](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Images/DesignEnemis/S-.png) | De Speed (S) | Decreases your speed. |  ?  |
+| ![H](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/H.png) | Homing missile (H)| Allows the player to shoot homing missiles.|  ?  |
+| ![G](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/G.png) | Ground missile (G)| Allows the player to shoot ground missiles.|  ?  |
+| ![L](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/L.png) | Laser (L)| Allows the player to shoot lasers.  |  ?  |
+| ![S+](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S+.png) | Speed (S) | Increases your speed.  |  ?  |
+| ![S-](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/S-.png) | De Speed (S) | Decreases your speed. |  ?  |
 
 
 ## Level 1
