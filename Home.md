@@ -1,6 +1,8 @@
  # Welcome:
  <img src="https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Home/last-resort-titre.png?raw=true" width="700" height="280" />
 
+In this wiki, you will find all the necessary information to develop the game of last resort. All the sprites and audio, in addition to the analysis of the game (From your user interfaces, analysis of the enemies ...), in addition to a little information about the console and history.
+
 ### Description
 
 Last Resort game imerses us in a world where the apocalypse is approaching and we will try to stop it. For this, we pilot a space ship with the help of a small drone (we will have to get it). This can move around the us and fix at a point, firing at the same time as the ship does.
