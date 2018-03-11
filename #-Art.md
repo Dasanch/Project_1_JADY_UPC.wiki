@@ -1,6 +1,6 @@
 | [Return to home](Home) |
 ------------------------
-## Page index
+# **Page index**
 > [Mood analysis](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#mood-analysis)
 
 > [Concept Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#concept-art)
@@ -11,7 +11,7 @@
 
 >> [Comparison](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#comparison)
 
-> [Level Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#history-of-the-game)
+> [Level Art](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Art/_edit#level-art)
 
 > [Sources](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#sources)
 
@@ -80,5 +80,7 @@ We moved to outer space and we found a giant spaceship that follows the same sty
 ![5-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_2.png?raw=true)
 
 > Check level tileset [here](https://github.com/JaumeMontagut)
+
+# **Sources**
 
 [Return to home](Home)
