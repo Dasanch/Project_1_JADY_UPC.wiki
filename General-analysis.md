@@ -1,4 +1,4 @@
-## Page index
+# Page index
 > [Genre](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#genre)
 
 > [Similar games](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/General-analysis#similar-games)
