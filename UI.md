@@ -117,7 +117,7 @@ The spaceship will fly upwards and leave the screen for a moment and the backgro
 ![9](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding9.png)
 ![11](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/SecondEnding11.png)
 
-# HUD Analysis
+## HUD Analysis
 
 ![Last Resort HUD](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/UI/HUD.jpg)
 
