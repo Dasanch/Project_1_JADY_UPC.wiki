@@ -106,11 +106,7 @@ If there isn't a player 2, a "Insert coin" message will appear blinking, instead
 
 8- Number of credits remaining.
 
-
-
-
-|         [Previous page](Home)         |         [   Return to home   ](Home)         |         [Next page](Home)         |
-| ------------------------------------ |  ------------------------------------ |  ------------------------------------ |
-
+|[Previous page](Home)|[Return to home](Home)|[Next page](Home)|
+|---|---|---|
 
 
