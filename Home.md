@@ -10,7 +10,10 @@ We are a team of 4 studets of the Game design and developement degree in CITM, U
 
 Last Resort game imerses us in a world where the apocalypse is approaching and we will try to stop it. In order to acomplish our mission, we pilot a spaceship with the help of a small drone , the "unit", and we will defeat all kinds of enemies.
 
+
+<p align="center">
 ![Last Resort Cover](https://upload.wikimedia.org/wikipedia/en/1/14/Last_Resort_Neo_Geo_cover.jpg)
+</p>
 
 ## Members
 >  Management: [Jaume Montagut Guix](https://github.com/JaumeMontagut)
