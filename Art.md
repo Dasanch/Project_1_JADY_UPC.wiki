@@ -49,7 +49,7 @@ It's composed of 3 different parts. First, at the beginning  of the game, we are
 ![1-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_1.png?raw=true)
 ![1-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_2.png?raw=true)
 ![1-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/1_3.png?raw=true)
-> Check level tileset [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/1/Backgorund/TileMap1.png)
+> Check level tilemap [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/1/Backgorund/TileMap1.png)
 
 ## Stage 2
 On this level the colors are dull and sad, the sky is gray and it does not stop raining. Up to half, we see the city destroyed and flooded more closely and then we enter a totally metallic area where the boss hides. The whole level shows how humanity has suffered the invaders attack  with great sadness and gloom.
@@ -57,22 +57,22 @@ On this level the colors are dull and sad, the sky is gray and it does not stop 
 ### Captures
 ![2-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/2_1.png?raw=true)
 ![2-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/2_2.png?raw=true)
-> Check level tileset [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/2/Backgorund/TileMap2.png)
+> Check level tilemap [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/2/Backgorund/TileMap2.png)
 
 ## Stage 3
-In contrast to previous levels, we start inside a cave with a greenish tone due to the humidity of the water and then brown / yellow tones of oxidized metal. Throughout the cave we can see elements of cyberpunk style: lots of tubes of different sizes, structures made with giant tubes and metal. In the end we go outside and we see a city similar to the first room. However, this one is more industrial looking and the theme boss that is accompanied by seems to have come out of a factory.
+In contrast to previous levels, we start inside a cave with a greenish tone due to the humidity of the water and then brown/yellow tones of oxidized metal. Throughout the cave, we can see elements of cyberpunk style: lots of tubes of different sizes, structures made with giant tubes and metal. In the end, we go outside and we see a city similar to the first room. However, this one is more industrial looking and the theme boss that is accompanied by seems to have come out of a factory.
 ### Captures
 ![3-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/3_1.png?raw=true)
 ![3-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/3_2.png?raw=true)
 ![3-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/3_3.png?raw=true)
-> Check level tileset [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/3/Backgorund/TileMap3.png)
+> Check level tilemap [here](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Sprites/Stages/3/Backgorund/TileMap3.png)
 
 ## Stage 4
-At the beginning of the level there is lava which is related to danger in this type of games. Each time the Cyberpunk elements are more and more exaggerated, each part of the map is metallic and they have grotesque shapes. This also happens to the enemies and as that happens the difficulty of the game increases exponentially. The style is combined with the horror vibes at the end of the level along with the style of the boss.
+At the beginning of the level, there is lava which is related to danger in this type of games. Each time the Cyberpunk elements are more and more exaggerated, each part of the map is metallic and they have grotesque shapes. This also happens to the enemies and as that happens the difficulty of the game increases exponentially. The style is combined with the horror vibes at the end of the level along with the style of the boss.
 ### Captures
 ![4-1](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_1.png?raw=true)
 ![4-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/4_2.png?raw=true)
-> Check level tileset [here]()
+> Check level tilemap [here]()
 
 ## Stage 5
 We move to outer space and we find a giant spaceship that follows the same style as the previous levels. Finally, the design of the cave and the boss becomes horrifying, showing the biggest challenge of the game.
@@ -81,7 +81,7 @@ We move to outer space and we find a giant spaceship that follows the same style
 ![5-3](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_3.png?raw=true)
 ![5-2](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Art/5_2.png?raw=true)
 
-> Check level tileset [here](https://github.com/JaumeMontagut)
+> Check level tilemap [here](https://github.com/JaumeMontagut)
 
 # **Sprites**
 
