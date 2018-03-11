@@ -84,7 +84,7 @@ In order of appearance.
 | ![Enemy41](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy41.png) | Big asteroid  | ?  | 100  | It moves horizontally.  | 5 |
 | ![Enemy42](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy42.png) | Eye column  | 10  | 300  | When it is activated it shoots 3 fireballs. This is intdicated by the blue color on their weak spot. | 5 |
 | ![Enemy43](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy43.png) | Assist final boss  | 3  | 200  | It's on the walls and it fires missiles that chase you. | 5 |
-| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | Final boss  | 60  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
+| ![Enemy44](https://github.com/Dasanch/Project_1_JADY_UPC/blob/master/Wiki/Design/Enemies/Enemy44.png) | King  | 60  | 3000 | [Description of the boss in the level 5 description](https://github.com/Dasanch/Project_1_JADY_UPC/wiki/Design#level-5)  | 5 |
 
 ## Spawns
 
